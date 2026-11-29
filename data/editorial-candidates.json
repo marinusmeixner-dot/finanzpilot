@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T08:44:43.746871Z",
+  "updated_at": "2026-11-29T15:43:21.073863Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
@@ -28,6 +28,15 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-anthropic-ipo-ki-100.html",
       "published_at": "2026-11-27T13:44:03Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-202c820f8cf5e599c5",
+      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+      "published_at": "2026-11-27T13:29:43Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
@@ -451,105 +460,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/technologie/nvidia-rueckkehr-huang-boersen-100.html",
       "published_at": "2026-11-25T16:28:08Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-467c7fedf8abed335f",
-      "title": "USA kündigen neue Zölle an - auch gegen EU und China",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-zoelle-124.html",
-      "published_at": "2026-11-25T15:18:25Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-2351340c792ca0f998",
-      "title": "Discounter senken Butterpreis unter einen Euro",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/butter-preis-preiskampf-discounter-bauern-100.html",
-      "published_at": "2026-11-25T14:01:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5939692dc7f21f664b",
-      "title": "Kartenzahlung überholt erstmals Bargeld in Geschäften",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/ezb-zahlungsverhalten-bargeld-kartenzahlung-100.html",
-      "published_at": "2026-11-25T13:32:13Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0f8a99c3a986fa1d48",
-      "title": "Nach Apple-Absprung: Samsung steigt bei AMS-Osram ein",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/samsung-einstieg-osram-100.html",
-      "published_at": "2026-11-25T12:45:06Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-202c820f8cf5e599c5",
-      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
-      "published_at": "2026-11-25T12:26:41Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a7e0d2ef5efa8ff5d3",
-      "title": "Euro-Schwäche: Was der \"KI-Dollar\" für Firmen und Sparer bedeutet",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/euro-dollar-ki-etf-sparer-100.html",
-      "published_at": "2026-11-25T11:47:38Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-1edce4334a1a8ac6c9",
-      "title": "Viele offene Fragen bei Chipkonzern Nvidia",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-offene-fragen-100.html",
-      "published_at": "2026-11-25T11:32:09Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-bdec6f11eb048e3477",
-      "title": "Flixtrain-Tickets bald auch bei Deutscher Bahn buchbar",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/flixtrain-deutsche-bahn-ticketverkauf-100.html",
-      "published_at": "2026-11-25T11:01:33Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-f1d9f7e48a83849040",
-      "title": "Update Wirtschaft vom 25.11.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1689580.html",
-      "published_at": "2026-11-25T09:43:37Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5c586a52e1bfbb1ac3",
-      "title": "Kerzen dürften deutlich teurer werden",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/kerzen-preise-wachs-zoelle-100.html",
-      "published_at": "2026-11-25T09:40:38Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-57d03fc84938ec7b50",
-      "title": "Deutsche Wirtschaft wächst im dritten Quartal nur um 0,1 Prozent",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bip-deutschland-wirtschaftsleistung-100.html",
-      "published_at": "2026-11-25T08:49:01Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
