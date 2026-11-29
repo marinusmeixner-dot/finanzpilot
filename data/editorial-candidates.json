@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T15:43:21.073863Z",
+  "updated_at": "2026-11-29T17:48:15.540059Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-2f376ae5e3558be4b7",
+      "title": "Experten kritisieren vorzeitige Rente",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html",
+      "published_at": "2026-11-29T16:11:15Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-33eabd0c11152ac14c",
       "title": "Warum die Preise wieder stärker steigen könnten",
@@ -433,33 +442,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/video/video-1689964.html",
       "published_at": "2026-11-25T19:49:52Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-fedaf2cd34e98c8e9b",
-      "title": "TK-Gesundheitsreport Weiblich, mittelalt, leistungsstark - öfter krank?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/gesundheit-frauen-wechseljahre-arbeitsplatz-100.html",
-      "published_at": "2026-11-25T17:37:52Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-3210e6c78e77373851",
-      "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-      "published_at": "2026-11-25T17:08:03Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-39bd65e54c4802af4c",
-      "title": "KI-Ernüchterung an den Börsen greift um sich",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/technologie/nvidia-rueckkehr-huang-boersen-100.html",
-      "published_at": "2026-11-25T16:28:08Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
