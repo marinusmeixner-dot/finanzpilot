@@ -1,9 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T03:07:12.373661Z",
+  "updated_at": "2026-12-02T09:00:05.008083Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-710da1bee252feceb7",
+      "title": "Update Wirtschaft vom 02.12.2026",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1693724.html",
+      "published_at": "2026-12-02T08:47:56Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-f5607706fa72e898d2",
+      "title": "42 % der 16- bis 74-Jährigen in Deutschland nutzen 2026 generative KI-Tools",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
+      "published_at": "2026-12-02T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-bb79320240d46d8abf",
+      "title": "US-Investor Buffet ist tot: Bodenständig - und sehr, sehr reich",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
+      "published_at": "2026-12-02T06:46:37Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-181d5926ec46c98f97",
+      "title": "Börsenausblick: Rückenwind für den DAX",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
+      "published_at": "2026-12-02T06:41:12Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-5214ed87601515e834",
+      "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html",
+      "published_at": "2026-12-02T05:06:57Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-3db6d581a8520c9473",
       "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
@@ -397,33 +442,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
       "published_at": "2026-11-28T17:46:10Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-fe7b34cbd529f1dd46",
-      "title": "Was beim Wechsel der Kfz-Versicherung zu beachten ist",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/auto-kfz-versicherung-wechsel-100.html",
-      "published_at": "2026-11-28T07:21:53Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-88ed79ed3bff502bf3",
-      "title": "So einfach kann man schlüssellose Autos mit Keyless Go knacken",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/keyless-cars-sicherheitsluecke-100.html",
-      "published_at": "2026-11-28T07:21:53Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-ec2b251ab5e8e3b54d",
-      "title": "Treibstoffkrise in Malawi: Kaum Geld - und dann der Iran-Krieg",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/ausland/afrika/malawi-treibstoffkrise-100.html",
-      "published_at": "2026-11-28T03:34:41Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
