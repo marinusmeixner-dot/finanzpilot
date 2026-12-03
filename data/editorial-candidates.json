@@ -1,9 +1,108 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T09:00:05.008083Z",
+  "updated_at": "2026-12-03T07:52:24.551994Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-b507892751032ace3e",
+      "title": "2023: Personalausstattung in Pflegeheimen in Westdeutschland höher als in Ostdeutschland",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_419_23.html",
+      "published_at": "2026-12-03T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-9b83b308a8b5187b01",
+      "title": "29 % der Überschuldeten hatten 2025 Schulden bei Onlinehändlern",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_N085_63511.html",
+      "published_at": "2026-12-03T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-f5515a292d75082317",
+      "title": "Marktbericht: Anleger warten auf Impulse vom US-Arbeitsmarkt",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+      "published_at": "2026-12-03T06:34:05Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-729053ed3861c0c726",
+      "title": "<strong>Wirtschaft vor acht vom 02.12.2026</strong>",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/video/video-1694128.html",
+      "published_at": "2026-12-02T18:55:29Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-9388ccf712e2d16b67",
+      "title": "Was Anleger von Warren Buffett lernen können",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
+      "published_at": "2026-12-02T18:06:32Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-e5a8cc065539077060",
+      "title": "Salesforce vor Quartalszahlen: Zuletzt zweistelliges Umsatzwachstum - wallstreetONLINE",
+      "source": "Google News: Finanzen",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGlKTFlwVFlIUFR0dmhaaXAydEdLdGpCRnpqM2lkRUlqeHJQcFJSMGVpRm5WNjJjbVRsbXd3T3VHLU9ZYUFDTHNqWWZ6YVd5aUFSa09xaVRZZDVxckY4S3k4Z2pyQnFqWDVQN2xwTHNzd0k4X2V6alFxU290dE9FQm9BZ2NqUzhsVzRLRE9UcmFRUjFoMHpHVHVxRTRLVDBXSE1PVXlXLWRoQQ?oc=5",
+      "published_at": "2026-12-02T15:55:07Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-7b3f324ce4906d4526",
+      "title": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
+      "published_at": "2026-12-02T14:30:26Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a7467742751d259562",
+      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
+      "published_at": "2026-12-02T13:22:27Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-1e85faf390b8bb1b43",
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "published_at": "2026-12-02T13:21:54Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-0615a61901b2e41448",
+      "title": "Wie Deutschlands Schulden andere Eurostaaten belasten",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html",
+      "published_at": "2026-12-02T12:13:03Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-d885f41f6b399f4ebc",
+      "title": "Haushalte haben 2025 mehr Heizenergie verbraucht",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
+      "published_at": "2026-12-02T09:10:28Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-710da1bee252feceb7",
       "title": "Update Wirtschaft vom 02.12.2026",
@@ -41,6 +140,15 @@
       "status": "needs_primary_source"
     },
     {
+      "id": "rss-07496349eb4f2deb43",
+      "title": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
+      "published_at": "2026-12-02T06:32:51Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
       "id": "rss-5214ed87601515e834",
       "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
       "source": "Tagesschau Wirtschaft",
@@ -64,6 +172,15 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
       "published_at": "2026-12-01T20:39:04Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a1b7f4b9dcdcddcecb",
+      "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
+      "published_at": "2026-12-01T20:21:54Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
@@ -433,15 +550,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/rente-babyboomer-krise-autoindustrie-reformbedarf-100.html",
       "published_at": "2026-11-29T16:11:15Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-33eabd0c11152ac14c",
-      "title": "Warum die Preise wieder stärker steigen könnten",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-preisanstieg-ausblick-2027-100.html",
-      "published_at": "2026-11-28T17:46:10Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
