@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T15:05:36.870064Z",
+  "updated_at": "2026-12-04T16:58:44.476625Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-b503372feec76f1250",
+      "title": "Droht dem Bitcoin jetzt der Crash?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
+      "published_at": "2026-12-04T14:57:25Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-80ffdefa00608be505",
       "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
@@ -622,15 +631,6 @@
       "source": "Google News: EU/Deutschland",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02RVFPcHllb3BySExkZldrVDNETllKNmVwZ21PaGpGXy1xS0Fza05LZDhzeVZZZ21XYS1VQm94XzVwMGV1NlFUUTRiT0R1UmNvQ1dkOTA5ZlJ5YUN3MmRsdFhaZ3MzNjFsWVk0?oc=5",
       "published_at": "2026-11-30T19:25:26Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-91fcbb1468da72c9a2",
-      "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
-      "published_at": "2026-11-30T16:18:03Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
