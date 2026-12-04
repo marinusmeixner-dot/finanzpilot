@@ -1,9 +1,63 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T07:54:41.640319Z",
+  "updated_at": "2026-12-04T15:05:36.870064Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-80ffdefa00608be505",
+      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+      "published_at": "2026-12-04T14:27:31Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-4bfb362b7af917b924",
+      "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+      "published_at": "2026-12-04T13:46:29Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-4ee0e7f4791d3da876",
+      "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+      "published_at": "2026-12-04T13:26:01Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-687c131b70bf9e11b8",
+      "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+      "published_at": "2026-12-04T11:34:42Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-70ba19e6b51d096cf8",
+      "title": "Facharzttermin in sieben Tagen - was ist geplant?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
+      "published_at": "2026-12-04T10:53:33Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-6851ce409c07cc86c7",
+      "title": "Update Wirtschaft vom 04.12.2026",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694992.html",
+      "published_at": "2026-12-04T09:27:52Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-8e1eb22a5142e4b25c",
       "title": "Stromerzeugung im 3. Quartal 2026: 12,2 % mehr Strom aus erneuerbaren Energiequellen",
@@ -577,105 +631,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
       "published_at": "2026-11-30T16:18:03Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5d57e0180ce2c040a3",
-      "title": "Preise und Steuern steigen - der Frust auch",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
-      "published_at": "2026-11-30T14:27:44Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d58f6f4cc19735155c",
-      "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-erste-schaetzung-102.html",
-      "published_at": "2026-11-30T14:27:43Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-09169f4d41c03ef9cb",
-      "title": "Bill Ackman sees a ‘bull run’ to end 2026",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/11/30/bill-ackman-sees-a-bull-run-to-end-2026.html",
-      "published_at": "2026-11-30T13:39:19Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5fb3e7368e19576b87",
-      "title": "Inflation Deutschland: Teuerung fällt im November auf 2,6 Prozent – Kernrate steigt auf 2,2 Prozent – wie viel Spielraum bleibt der EZB? - AktienCheck.de",
-      "source": "Google News: EU/Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHRGUWRYVl9BMVZBYXJfNjV1S2NXVTU5TlMwMnM2eUZ4cVU0QnduOHVTVEd5eWVXUDFsUG9pU2NTck55dW11VGw1VWRfdlJmTUJ6cGtYQldmeUdYZXd6SzJkOElyNjVSdm5rQTJock51TG43VFlTRzJoektNSzlEWTJVTmk2ZmlPdjd6ODgtaEEySnNiaEd5RDRZRlJkdUYwTndWNE1iOVB4V2lLRzRaRw?oc=5",
-      "published_at": "2026-11-30T13:11:35Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-45c4d3785c542e9e48",
-      "title": "Nebenkostenabrechnung, Bahnfahren, Weihnachten – Das ändert sich im Dezember!",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html",
-      "published_at": "2026-11-30T13:04:51Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-f81acda81881f51162",
-      "title": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
-      "published_at": "2026-11-30T13:03:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-25c3e5186b123c49b0",
-      "title": "Inflationsrate im November 2026 voraussichtlich +2,6 %",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_417_611.html",
-      "published_at": "2026-11-30T13:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-3b7d3f1b7b0d978a7a",
-      "title": "Ökonomen kritisieren Schweitzers Rentenkonzept",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
-      "published_at": "2026-11-30T12:49:24Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0cc77311373f611a14",
-      "title": "Inflation Deutschland im November: Bundesländer melden Rückgang - Was bedeutet das für Vonovia, Lufthansa und die EZB-Zinserhöhung? - AktienCheck.de",
-      "source": "Google News: EU/Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOEVVRmtGYktSVEY0REFtSmdMQUQzT3dtbXo0UjhUSUtPQUNhVENjbmhqaUNvZmNZRnZtQlNDanVtaUwxempQeFFYanR1d2xLOWVCVU1QSEJnNWk0N0Q0ZExiQXQ5MjdoSC1EUmpoOUVBT1VuRVdzM0lFX0Z1WWZkQVRzQzk2d1NXcFdHOVluMTFpQXpacTROQjY1UlpYNVR6SjUxQTlPVmJiQVlu?oc=5",
-      "published_at": "2026-11-30T10:00:29Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-44d23c19507bd1a30b",
-      "title": "Update Wirtschaft vom 30.11.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1692366.html",
-      "published_at": "2026-11-30T09:01:48Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-02179e2974050606c3",
-      "title": "Einzelhandel: Umsatz im Oktober real nur plus 0,5 statt 1,5 Prozent, Importpreise plus 12,2 Prozent – was bedeuten die Daten für DAX, EZB und Handelsaktien? - AktienCheck.de",
-      "source": "Google News: EU/Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXBGRGw5OTdkSGRCU2w1R1Zxbmp5ZFhUaFctR2tOZ2tSVkhtT1g2Q0N3OWVSd25zUk9Eb3pHS2RTNGNEWWFSVjRma3JwM1lydVloblMwTWxNWFEzNnlEZXF3X1hoZ2NOVWsySXloTUdmM1hKclVXWk1wdnozSThKai15VkhWMERKckZJSDhlMlV6eUFZZlJTenFpNUdTYzJZTVVSbmlOQmFpQUZr?oc=5",
-      "published_at": "2026-11-30T08:34:14Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
