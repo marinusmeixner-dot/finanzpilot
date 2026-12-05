@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T17:12:35.633271Z",
+  "updated_at": "2026-12-05T23:15:11.551003Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-caac4dc2bb0089c5f6",
+      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+      "published_at": "2026-12-05T17:24:38Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-b36a40aa6da6c3781a",
       "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
@@ -478,42 +487,6 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
       "published_at": "2026-12-02T01:10:27Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-735fd18409db90497f",
-      "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
-      "published_at": "2026-12-01T20:39:04Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a1b7f4b9dcdcddcecb",
-      "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
-      "published_at": "2026-12-01T20:21:54Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-158d019fc48be2e1a3",
-      "title": "Wirtschaft vor acht vom 01.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1693572.html",
-      "published_at": "2026-12-01T20:20:47Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-49a10a04c88fde9bcf",
-      "title": "Was der Produktionsstopp bei Ford für Köln und die Region bedeutet",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-koeln-autoproduktion-stopp-100.html",
-      "published_at": "2026-12-01T18:26:56Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
