@@ -1,62 +1,62 @@
 {
   "schema_version": 1,
-  "date": "2026-11-26",
-  "updated_at": "2026-11-26T10:03:22+01:00",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05",
   "editor": "FinanzPilot Tagesredaktion – Primärquellen und hypothetische Rechenfälle",
   "explanation": "Originalquellen und ausdrücklich hypothetische Modellwerte.",
   "tasks": [
     {
       "kind": "market",
-      "id": "2026-11-26:market:collateral",
-      "title": "Sicherheiten und Liquidität",
-      "context": "Hypothetische Bank: 80 Mio. € Sicherheiten, Abschlag steigt von 10 auf 15 %. Die EZB kündigte Änderungen ihres Sicherheitenrahmens ab 30.11. an; die Modellabschläge sind keine tatsächlichen EZB-Sätze.",
-      "question": "Berechne den beleihbaren Wert vorher und nachher. Warum folgt daraus keine automatische Kreditklemme?",
+      "id": "2026-12-05:market:energy-shock",
+      "title": "Energiepreisschock und Zinsrisiko",
+      "context": "Die EZB hielt am 29.10. ihre Leitzinsen konstant und beschrieb höhere Energiepreise als Inflations- und Wachstumsrisiko. Modellbetrieb: 10 Mio. € Umsatz, 2 Mio. € Energieaufwand, 1 Mio. € EBIT; Energieaufwand steigt um 20 %, alles andere konstant.",
+      "question": "Berechne neues EBIT und Marge. Erkläre, warum eine Zinserhöhung den Energiepreisschock nicht direkt beseitigt.",
       "rubric": [
-        "72 Mio. € vorher",
-        "68 Mio. € nachher; 4 Mio. € weniger",
-        "Alternative Sicherheiten oder Finanzierung",
-        "Gegenargument: tatsächlicher Liquiditätsbedarf entscheidend"
+        "Zusatzkosten 0,4 Mio. €",
+        "EBIT 0,6 Mio. €, Marge 6 %",
+        "Zinsen wirken über Nachfrage und Finanzierung, nicht direkt auf Energieangebot",
+        "Gegenargument: Preiserhöhungen oder Absicherung können den Margenverlust mindern"
       ],
-      "date": "2026-11-26",
-      "source": "EZB, Sicherheitenrahmen, 29.09.2026",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260929~050089e922.en.html",
-      "source_date": "2026-09-29",
+      "date": "2026-12-05",
+      "source": "EZB, Geldpolitische Beschlüsse",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "source_date": "2026-10-29",
       "symbol": ""
     },
     {
       "kind": "research",
-      "id": "2026-11-26:research:arr",
-      "title": "Wiederkehrende Erlöse und Cashflow",
-      "context": "Corero meldete für 2025 ARR von 23,9 Mio. USD (+23 %). Hypothetisches Folgejahr: CFO 5 Mio., Sachinvestitionen 2 Mio., separat aktivierte Entwicklung 1 Mio. USD.",
-      "question": "Berechne Vorjahres-ARR und vereinfachten FCF. Welche Risiken bleiben?",
+      "id": "2026-12-05:research:nvda-concentration",
+      "title": "Wachstum und Umsatzkonzentration",
+      "context": "NVIDIA meldete am 17.11. für Q3 GJ 2027 insgesamt 115,8 Mrd. USD Umsatz, davon 107,6 Mrd. USD Data Center. Modell: Data-Center-Umsatz sinkt um 10 %, übriger Umsatz bleibt konstant.",
+      "question": "Berechne Umsatzanteil und neuen Gesamtumsatz. Welche zusätzliche Evidenz brauchst du für eine Cashflow-Prognose?",
       "rubric": [
-        "23,9 / 1,23 ≈ 19,43 Mio. USD",
-        "5 − 2 − 1 = 2 Mio. USD",
-        "ARR ist kein vereinnahmter Cashflow",
-        "Gegenhypothese: Kundenabwanderung oder steigender Investitionsbedarf"
+        "Anteil rund 92,9 %",
+        "Neuer Umsatz 105,04 Mrd. USD",
+        "Margen, Zahlungsziele, Vorräte und Investitionen prüfen",
+        "Gegenhypothese: andere Segmente oder Produktmix können Rückgang teilweise kompensieren"
       ],
-      "date": "2026-11-26",
-      "source": "Corero, Jahresergebnisse 2025, 24.03.2026",
-      "source_url": "https://www.corero.com/corero-network-security-accelerates-arr-growth/",
-      "source_date": "2026-03-24",
-      "symbol": "CNS"
+      "date": "2026-12-05",
+      "source": "NVIDIA, Q3 GJ 2027",
+      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "source_date": "2026-11-17",
+      "symbol": "NVDA"
     },
     {
       "kind": "learning",
-      "id": "2026-11-26:learning:rating",
-      "title": "Rating und Abschlag",
-      "context": "Die EZB kündigte die Nutzung des zweitbesten Ratings für private Sicherheiten an. Modell: AAA, A, BBB; 250.000 € Marktwert und 12 % hypothetischer Abschlag.",
-      "question": "Bestimme das Rating und den Sicherheitenwert. Warum ist der Abschlag keine Ausfallwahrscheinlichkeit?",
+      "id": "2026-12-05:learning:discount-sensitivity",
+      "title": "Diskontierung und Bewertungsrisiko",
+      "context": "Die EZB beschreibt straffere Finanzierungsbedingungen. Hypothetischer sicherer Zahlungseingang von 121 € in zwei Jahren; Diskontsätze 10 % und 15 % sind reine Modellannahmen.",
+      "question": "Berechne beide Barwerte und erkläre, weshalb ein Leitzins nicht automatisch dem Diskontsatz einer Aktie entspricht.",
       "rubric": [
-        "A",
-        "220.000 €",
-        "Abschlag berücksichtigt Wert- und Verwertungsrisiken",
-        "Weitere Zulässigkeitsbedingungen und Risikofaktoren beachten"
+        "121/1,1² = 100 €",
+        "121/1,15² ≈ 91,49 €",
+        "Risikoprämie, Laufzeit und Kapitalstruktur unterscheiden",
+        "Gegenargument: höhere erwartete Cashflows können einen höheren Diskontsatz ausgleichen"
       ],
-      "date": "2026-11-26",
-      "source": "EZB, Sicherheitenrahmen, 29.09.2026",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260929~050089e922.en.html",
-      "source_date": "2026-09-29",
+      "date": "2026-12-05",
+      "source": "EZB, Geldpolitische Beschlüsse",
+      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
+      "source_date": "2026-10-29",
       "symbol": ""
     }
   ]
