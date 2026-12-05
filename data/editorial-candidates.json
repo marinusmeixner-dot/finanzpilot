@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T07:42:30.767556Z",
+  "updated_at": "2026-12-05T15:47:36.189821Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-b36a40aa6da6c3781a",
+      "title": "Hintergrund: Irrtümer beim Stromsparen - und wie es richtig geht",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/stromsparen-heizen-tipps-100.html",
+      "published_at": "2026-12-05T15:10:56Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-940786033e4ce24a50",
+      "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "published_at": "2026-12-05T13:54:33Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-5e2289b18e1c638774",
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
@@ -523,87 +541,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-322.html",
       "published_at": "2026-12-01T15:49:47Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-e4c4b96be1a1b2bea0",
-      "title": "Sorge vor Flächenbrand: Peking greift in Aktienmärkte ein",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-eingriffe-100.html",
-      "published_at": "2026-12-01T12:52:04Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9c32cb2635d8970458",
-      "title": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
-      "published_at": "2026-12-01T12:00:43Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a769aaad6620630ef0",
-      "title": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
-      "published_at": "2026-12-01T11:27:15Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9ba9a47e3428352b9e",
-      "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
-      "published_at": "2026-12-01T10:51:01Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-18a2f2caea0108a4f6",
-      "title": "US-Autohersteller Ford beendet Autoproduktion in Köln bis 2028",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
-      "published_at": "2026-12-01T10:27:24Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a5b82227d3b1c25449",
-      "title": "Marktbericht: Geldpolitik steht im Fokus der Anleger",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-      "published_at": "2026-12-01T10:08:40Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d022a0354cd42069e5",
-      "title": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
-      "published_at": "2026-12-01T09:21:26Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5772c952ca2e559e07",
-      "title": "Update Wirtschaft vom 01.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1693100.html",
-      "published_at": "2026-12-01T09:15:32Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-97b82c45ff41e8ee1c",
-      "title": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/travel-tuesday-rabatte-urlaubsreisen-100.html",
-      "published_at": "2026-12-01T09:10:38Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
