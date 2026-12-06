@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T13:27:30.823038Z",
+  "updated_at": "2026-12-06T15:49:11.418335Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-099362f894e12b34a8",
+      "title": "Wo die Energiewende gerade in Fahrt kommt",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/energiewende-strom-speicher-100.html",
+      "published_at": "2026-12-06T13:51:20Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-e1bbd8e8b9698f4c72",
       "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
@@ -388,15 +397,6 @@
       "source": "Google News: Finanzen",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTGlKTFlwVFlIUFR0dmhaaXAydEdLdGpCRnpqM2lkRUlqeHJQcFJSMGVpRm5WNjJjbVRsbXd3T3VHLU9ZYUFDTHNqWWZ6YVd5aUFSa09xaVRZZDVxckY4S3k4Z2pyQnFqWDVQN2xwTHNzd0k4X2V6alFxU290dE9FQm9BZ2NqUzhsVzRLRE9UcmFRUjFoMHpHVHVxRTRLVDBXSE1PVXlXLWRoQQ?oc=5",
       "published_at": "2026-12-02T15:55:07Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-7b3f324ce4906d4526",
-      "title": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
-      "published_at": "2026-12-02T14:30:26Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
