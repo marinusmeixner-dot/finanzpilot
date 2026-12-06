@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T03:58:15.927965Z",
+  "updated_at": "2026-12-06T13:27:30.823038Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-e1bbd8e8b9698f4c72",
+      "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+      "published_at": "2026-12-06T07:17:02Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-f82362880d71991580",
       "title": "Wie China den Bau von Rechenzentren vorantreibt",
@@ -388,105 +397,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/dhl-pakete-rekord-100.html",
       "published_at": "2026-12-02T14:30:26Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a7467742751d259562",
-      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "published_at": "2026-12-02T13:22:27Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-1e85faf390b8bb1b43",
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "published_at": "2026-12-02T13:21:54Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-73cfed5e30c26fdce6",
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "published_at": "2026-12-02T13:11:42Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0615a61901b2e41448",
-      "title": "Wie Deutschlands Schulden andere Eurostaaten belasten",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html",
-      "published_at": "2026-12-02T12:13:03Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d885f41f6b399f4ebc",
-      "title": "Haushalte haben 2025 mehr Heizenergie verbraucht",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
-      "published_at": "2026-12-02T09:10:28Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-710da1bee252feceb7",
-      "title": "Update Wirtschaft vom 02.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1693724.html",
-      "published_at": "2026-12-02T08:47:56Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-f5607706fa72e898d2",
-      "title": "42 % der 16- bis 74-Jährigen in Deutschland nutzen 2026 generative KI-Tools",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_418_63.html",
-      "published_at": "2026-12-02T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-bb79320240d46d8abf",
-      "title": "US-Investor Buffet ist tot: Bodenständig - und sehr, sehr reich",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
-      "published_at": "2026-12-02T06:46:37Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-181d5926ec46c98f97",
-      "title": "Börsenausblick: Rückenwind für den DAX",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-nvidia-buffett-100.html",
-      "published_at": "2026-12-02T06:41:12Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-07496349eb4f2deb43",
-      "title": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
-      "published_at": "2026-12-02T06:32:51Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5214ed87601515e834",
-      "title": "Trauer um Börsenlegende: US-Investor Warren Buffett ist tot",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html",
-      "published_at": "2026-12-02T05:06:57Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
