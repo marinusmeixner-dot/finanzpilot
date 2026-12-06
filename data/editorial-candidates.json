@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T23:15:11.551003Z",
+  "updated_at": "2026-12-06T03:58:15.927965Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-f82362880d71991580",
+      "title": "Wie China den Bau von Rechenzentren vorantreibt",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
+      "published_at": "2026-12-06T03:03:55Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-caac4dc2bb0089c5f6",
       "title": "Mercedes-Benz will alle deutschen Werke erhalten",
@@ -478,15 +487,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/warren-buffett-tot-100.html",
       "published_at": "2026-12-02T05:06:57Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-3db6d581a8520c9473",
-      "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "published_at": "2026-12-02T01:10:27Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
