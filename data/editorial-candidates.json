@@ -1,9 +1,45 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T15:16:57.823860Z",
+  "updated_at": "2026-12-07T19:56:33.921388Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-0a5f4c61513d244fe5",
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "published_at": "2026-12-07T19:37:27Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-7dbd2ebbc70eb7f483",
+      "title": "Wirtschaft vor acht vom 07.12.2026",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/video/video-1696930.html",
+      "published_at": "2026-12-07T18:44:45Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a18eaa925ecea399bd",
+      "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+      "published_at": "2026-12-07T18:09:17Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-65eddf811782e3de36",
+      "title": "Marktbericht: DAX gerät aus dem Tritt",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+      "published_at": "2026-12-07T17:19:33Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-d24c316351873f577a",
       "title": "Nvidia-Affäre zieht weitere Kreise",
@@ -82,6 +118,15 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
       "published_at": "2026-12-07T08:08:11Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-015217549795178eb7",
+      "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+      "published_at": "2026-12-07T07:46:13Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
@@ -361,60 +406,6 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
       "published_at": "2026-12-03T20:04:53Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8ad4cf78a02605f439",
-      "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-      "published_at": "2026-12-03T19:08:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-fcc934379e918506ed",
-      "title": "Wirtschaft vor acht vom 03.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1694764.html",
-      "published_at": "2026-12-03T19:04:11Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9dbd7d8cfcfbdfb239",
-      "title": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
-      "published_at": "2026-12-03T16:41:49Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-f4e3f69a33fc03f104",
-      "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "published_at": "2026-12-03T16:13:18Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-3b0ef2c00ff2503e0f",
-      "title": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
-      "published_at": "2026-12-03T16:04:18Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-7071aa16c75fef933f",
-      "title": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
-      "published_at": "2026-12-03T15:53:13Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
