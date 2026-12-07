@@ -3367,6 +3367,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-b2e419d78a5443c",
+      "ticker": "EOAN.DE",
+      "company": "E.ON SE",
+      "date": "2026-12-03",
+      "event_type": "priority_changed",
+      "signal_signature": "B_watchlist|gas-storage-winter-2026|active",
+      "from_priority": "A_research_first",
+      "priority": "B_watchlist",
+      "adjusted_close": 19.06,
+      "currency": "EUR",
+      "benchmark_id": "VWCE",
+      "benchmark_adjusted_return_63d_pct": 1.79,
+      "editorial_story_id": "gas-storage-winter-2026",
+      "evidence_url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-f188066f42c7494",
+      "ticker": "RWE.DE",
+      "company": "RWE AG",
+      "date": "2026-12-03",
+      "event_type": "priority_changed",
+      "signal_signature": "B_watchlist|gas-storage-winter-2026|active",
+      "from_priority": "A_research_first",
+      "priority": "B_watchlist",
+      "adjusted_close": 60.88,
+      "currency": "EUR",
+      "benchmark_id": "VWCE",
+      "benchmark_adjusted_return_63d_pct": 1.79,
+      "editorial_story_id": "gas-storage-winter-2026",
+      "evidence_url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }

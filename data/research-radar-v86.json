@@ -6,21 +6,21 @@
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
   "total_issuers": 79,
   "with_price_history": 77,
-  "research_priority_count": 5,
+  "research_priority_count": 3,
   "missing_quote_count": 2,
   "front_page_candidate_ids": [
     "apple",
     "bayer",
-    "profile-eoan-de",
     "corero-network-security",
-    "profile-rwe-de",
     "costco",
     "walmart",
     "mastercard",
     "nextera",
     "visa",
     "lilly",
-    "munichre"
+    "munichre",
+    "profile-eoan-de",
+    "index-invh"
   ],
   "benchmark_universe": [
     {
@@ -124,7 +124,7 @@
         "source": "Apple Inc., Pressemitteilung zu Q4 des Geschäftsjahres 2026, 2. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 34,
+      "editorial_age_days": 35,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -210,7 +210,7 @@
         "source": "Bayer AG – Quartalsmitteilung Q3 2026, 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 33,
+      "editorial_age_days": 34,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -244,83 +244,6 @@
         "adjusted_return_pct": 0.63,
         "benchmark_return_pct": 0.54,
         "relative_to_benchmark_pp": 0.09,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
-      "id": "profile-eoan-de",
-      "ticker": "EOAN.DE",
-      "company": "E.ON SE",
-      "sector": "Energienetze und Kundenlösungen",
-      "country": "EU",
-      "currency": "EUR",
-      "origin": "published_business_profile",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "A_research_first",
-      "technical_research_score": 76,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-03",
-        "sessions": 253,
-        "adjusted_close": 19.06,
-        "return_21d_pct": 0.95,
-        "return_63d_pct": 7.68,
-        "return_126d_pct": 5.89,
-        "benchmark_63d_pct": 1.79,
-        "relative_63d_pp": 5.89,
-        "ma50": 18.2504,
-        "ma200": 18.3344,
-        "above_ma50": true,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -3.26,
-        "volatility_21d_annualized_pct": 16.6,
-        "currency": "EUR"
-      },
-      "editorial_evidence": {
-        "id": "gas-storage-winter-2026",
-        "title": "Deutsche Gasspeicher starten mit niedrigem Füllstand in den Winter",
-        "date": "2026-11-01",
-        "url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
-        "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 35,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": 1.79,
-          "excess_return_pp": 5.89,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 1.4,
-          "excess_return_pp": 6.28,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "published_profile_needs_ticker_recheck",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-03",
-        "adjusted_return_pct": 0.95,
-        "benchmark_return_pct": 0.54,
-        "relative_to_benchmark_pp": 0.41,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -364,7 +287,7 @@
         "source": "Corero Network Security, Unternehmensmitteilung vom 04.11.2026; Geschäftsbericht 2025 vom 24.03.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 25,
+      "editorial_age_days": 26,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -398,83 +321,6 @@
         "adjusted_return_pct": 1.82,
         "benchmark_return_pct": 2.01,
         "relative_to_benchmark_pp": -0.19,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
-      "id": "profile-rwe-de",
-      "ticker": "RWE.DE",
-      "company": "RWE AG",
-      "sector": "Energieversorgung",
-      "country": "EU",
-      "currency": "EUR",
-      "origin": "published_business_profile",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "A_research_first",
-      "technical_research_score": 68,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-03",
-        "sessions": 253,
-        "adjusted_close": 60.88,
-        "return_21d_pct": 6.25,
-        "return_63d_pct": 2.22,
-        "return_126d_pct": 9.5,
-        "benchmark_63d_pct": 1.79,
-        "relative_63d_pp": 0.43,
-        "ma50": 58.03,
-        "ma200": 57.1411,
-        "above_ma50": true,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": 0.0,
-        "volatility_21d_annualized_pct": 25.1,
-        "currency": "EUR"
-      },
-      "editorial_evidence": {
-        "id": "gas-storage-winter-2026",
-        "title": "Deutsche Gasspeicher starten mit niedrigem Füllstand in den Winter",
-        "date": "2026-11-01",
-        "url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
-        "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 35,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": 1.79,
-          "excess_return_pp": 0.43,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 1.4,
-          "excess_return_pp": 0.82,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "published_profile_needs_ticker_recheck",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-03",
-        "adjusted_return_pct": 6.25,
-        "benchmark_return_pct": 0.54,
-        "relative_to_benchmark_pp": 5.71,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -1023,6 +869,83 @@
         "adjusted_return_pct": -2.46,
         "benchmark_return_pct": 0.54,
         "relative_to_benchmark_pp": -3.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
+      "id": "profile-eoan-de",
+      "ticker": "EOAN.DE",
+      "company": "E.ON SE",
+      "sector": "Energienetze und Kundenlösungen",
+      "country": "EU",
+      "currency": "EUR",
+      "origin": "published_business_profile",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 70,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-03",
+        "sessions": 253,
+        "adjusted_close": 19.06,
+        "return_21d_pct": 0.95,
+        "return_63d_pct": 7.68,
+        "return_126d_pct": 5.89,
+        "benchmark_63d_pct": 1.79,
+        "relative_63d_pp": 5.89,
+        "ma50": 18.2504,
+        "ma200": 18.3344,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -3.26,
+        "volatility_21d_annualized_pct": 16.6,
+        "currency": "EUR"
+      },
+      "editorial_evidence": {
+        "id": "gas-storage-winter-2026",
+        "title": "Deutsche Gasspeicher starten mit niedrigem Füllstand in den Winter",
+        "date": "2026-11-01",
+        "url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
+        "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 36,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 1.79,
+          "excess_return_pp": 5.89,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 1.4,
+          "excess_return_pp": 6.28,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "published_profile_needs_ticker_recheck",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-03",
+        "adjusted_return_pct": 0.95,
+        "benchmark_return_pct": 0.54,
+        "relative_to_benchmark_pp": 0.41,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -1651,6 +1574,83 @@
       }
     },
     {
+      "id": "profile-rwe-de",
+      "ticker": "RWE.DE",
+      "company": "RWE AG",
+      "sector": "Energieversorgung",
+      "country": "EU",
+      "currency": "EUR",
+      "origin": "published_business_profile",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 62,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-03",
+        "sessions": 253,
+        "adjusted_close": 60.88,
+        "return_21d_pct": 6.25,
+        "return_63d_pct": 2.22,
+        "return_126d_pct": 9.5,
+        "benchmark_63d_pct": 1.79,
+        "relative_63d_pp": 0.43,
+        "ma50": 58.03,
+        "ma200": 57.1411,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": 0.0,
+        "volatility_21d_annualized_pct": 25.1,
+        "currency": "EUR"
+      },
+      "editorial_evidence": {
+        "id": "gas-storage-winter-2026",
+        "title": "Deutsche Gasspeicher starten mit niedrigem Füllstand in den Winter",
+        "date": "2026-11-01",
+        "url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
+        "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 36,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 1.79,
+          "excess_return_pp": 0.43,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 1.4,
+          "excess_return_pp": 0.82,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "published_profile_needs_ticker_recheck",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-03",
+        "adjusted_return_pct": 6.25,
+        "benchmark_return_pct": 0.54,
+        "relative_to_benchmark_pp": 5.71,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "deere",
       "ticker": "DE",
       "company": "Deere & Company",
@@ -1768,7 +1768,7 @@
         "source": "Siemens AG, Jahresergebnisse und Ausblick, 12.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 24,
+      "editorial_age_days": 25,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -1845,7 +1845,7 @@
         "source": "CRH plc – Q3-2026-Ergebnisbericht vom 29. Oktober 2026, bei der SEC eingereicht",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 30,
+      "editorial_age_days": 31,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -2200,92 +2200,6 @@
       }
     },
     {
-      "id": "amazon",
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "sector": "Retail & Cloud",
-      "country": "US",
-      "currency": "USD",
-      "origin": "liquid_research_universe",
-      "curated_id": "amazon",
-      "has_curated_dossier": true,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 47,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-04",
-        "sessions": 251,
-        "adjusted_close": 254.52,
-        "return_21d_pct": -4.33,
-        "return_63d_pct": -1.54,
-        "return_126d_pct": 3.45,
-        "benchmark_63d_pct": -6.49,
-        "relative_63d_pp": 4.95,
-        "ma50": 255.7984,
-        "ma200": 247.4703,
-        "above_ma50": false,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -10.39,
-        "volatility_21d_annualized_pct": 39.0,
-        "currency": "USD"
-      },
-      "editorial_evidence": {
-        "id": "tech-ai-capex-story-2026",
-        "title": "KI-Boom trifft auf Investitionskosten: Warum Umsatzwachstum allein nicht reicht",
-        "date": "2026-11-01",
-        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-        "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 35,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "ACWI",
-          "name": "iShares MSCI ACWI ETF",
-          "ticker": "ACWI",
-          "currency": "USD",
-          "return_63d_pct": -6.49,
-          "excess_return_pp": 4.95,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "SPY",
-          "name": "SPDR S&P 500 ETF",
-          "ticker": "SPY",
-          "currency": "USD",
-          "return_63d_pct": -5.23,
-          "excess_return_pp": 3.69,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "QQQ",
-          "name": "Invesco Nasdaq-100 ETF",
-          "ticker": "QQQ",
-          "currency": "USD",
-          "return_63d_pct": -8.88,
-          "excess_return_pp": 7.34,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "AWS-Wachstum, Free Cashflow, Capex und aktuelle Bewertung prüfen.",
-      "risks": "Kapitalintensive KI-Rechenzentren drücken den Free Cashflow trotz steigenden operativen Gewinns.",
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-04",
-        "adjusted_return_pct": -5.27,
-        "benchmark_return_pct": -4.48,
-        "relative_to_benchmark_pp": -0.79,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "iShares MSCI ACWI ETF"
-      }
-    },
-    {
       "id": "index-p",
       "ticker": "P",
       "company": "Everpure",
@@ -2482,7 +2396,7 @@
         "source": "Microsoft Service Health, Statusabfrage 13.11.2026; Microsoft-Statusmeldungen zum Vorfall EX1550543/MO1550821",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 23,
+      "editorial_age_days": 24,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -2679,6 +2593,92 @@
       }
     },
     {
+      "id": "amazon",
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "sector": "Retail & Cloud",
+      "country": "US",
+      "currency": "USD",
+      "origin": "liquid_research_universe",
+      "curated_id": "amazon",
+      "has_curated_dossier": true,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 41,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-04",
+        "sessions": 251,
+        "adjusted_close": 254.52,
+        "return_21d_pct": -4.33,
+        "return_63d_pct": -1.54,
+        "return_126d_pct": 3.45,
+        "benchmark_63d_pct": -6.49,
+        "relative_63d_pp": 4.95,
+        "ma50": 255.7984,
+        "ma200": 247.4703,
+        "above_ma50": false,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -10.39,
+        "volatility_21d_annualized_pct": 39.0,
+        "currency": "USD"
+      },
+      "editorial_evidence": {
+        "id": "tech-ai-capex-story-2026",
+        "title": "KI-Boom trifft auf Investitionskosten: Warum Umsatzwachstum allein nicht reicht",
+        "date": "2026-11-01",
+        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+        "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 36,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -6.49,
+          "excess_return_pp": 4.95,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.23,
+          "excess_return_pp": 3.69,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.88,
+          "excess_return_pp": 7.34,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "AWS-Wachstum, Free Cashflow, Capex und aktuelle Bewertung prüfen.",
+      "risks": "Kapitalintensive KI-Rechenzentren drücken den Free Cashflow trotz steigenden operativen Gewinns.",
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-04",
+        "adjusted_return_pct": -5.27,
+        "benchmark_return_pct": -4.48,
+        "relative_to_benchmark_pp": -0.79,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-sw",
       "ticker": "SW",
       "company": "Smurfit Westrock",
@@ -2796,7 +2796,7 @@
         "source": "BMW Group – Pressemitteilung zur Quartalsmitteilung vom 4. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 32,
+      "editorial_age_days": 33,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3092,7 +3092,7 @@
         "source": "Evonik Industries AG – Ad-hoc-Stellungnahme des Vorstands vom 30. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 37,
+      "editorial_age_days": 38,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3248,7 +3248,7 @@
         "source": "Evonik Industries AG – Ad-hoc-Stellungnahme des Vorstands vom 30. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 37,
+      "editorial_age_days": 38,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3404,7 +3404,7 @@
         "source": "Siemens Energy, Ergebnisveröffentlichung Q4/GJ 2026 vom 11.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 25,
+      "editorial_age_days": 26,
       "unverified_discovery_hint": {
         "id": "rss-940786033e4ce24a50",
         "date": "2026-12-05",
@@ -3726,7 +3726,7 @@
         "source": "Europäische Kommission – Vertretung in Deutschland, Pressemitteilung vom 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 33,
+      "editorial_age_days": 34,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3852,92 +3852,6 @@
         "adjusted_return_pct": 0.12,
         "benchmark_return_pct": -0.65,
         "relative_to_benchmark_pp": 0.77,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "iShares MSCI ACWI ETF"
-      }
-    },
-    {
-      "id": "alphabet",
-      "ticker": "GOOGL",
-      "company": "Alphabet",
-      "sector": "Advertising & Cloud",
-      "country": "US",
-      "currency": "USD",
-      "origin": "liquid_research_universe",
-      "curated_id": "alphabet",
-      "has_curated_dossier": true,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 16,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-04",
-        "sessions": 251,
-        "adjusted_close": 285.39,
-        "return_21d_pct": -1.23,
-        "return_63d_pct": -15.68,
-        "return_126d_pct": -22.46,
-        "benchmark_63d_pct": -6.49,
-        "relative_63d_pp": -9.19,
-        "ma50": 311.3536,
-        "ma200": 335.6037,
-        "above_ma50": false,
-        "above_ma200": false,
-        "drawdown_from_252d_high_pct": -29.03,
-        "volatility_21d_annualized_pct": 44.8,
-        "currency": "USD"
-      },
-      "editorial_evidence": {
-        "id": "tech-ai-capex-story-2026",
-        "title": "KI-Boom trifft auf Investitionskosten: Warum Umsatzwachstum allein nicht reicht",
-        "date": "2026-11-01",
-        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-        "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 35,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "ACWI",
-          "name": "iShares MSCI ACWI ETF",
-          "ticker": "ACWI",
-          "currency": "USD",
-          "return_63d_pct": -6.49,
-          "excess_return_pp": -9.19,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "SPY",
-          "name": "SPDR S&P 500 ETF",
-          "ticker": "SPY",
-          "currency": "USD",
-          "return_63d_pct": -5.23,
-          "excess_return_pp": -10.45,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "QQQ",
-          "name": "Invesco Nasdaq-100 ETF",
-          "ticker": "QQQ",
-          "currency": "USD",
-          "return_63d_pct": -8.88,
-          "excess_return_pp": -6.8,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "TTM-FCF, Cloud-Margen, KI-Suche und Bewertung mit realem Aktienkurs prüfen.",
-      "risks": "Cloud-Wachstum ist nicht gleich Free Cashflow. 51,355 Mrd. USD Quartals-Capex und regulatorische Risiken sind materiell.",
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-04",
-        "adjusted_return_pct": -1.23,
-        "benchmark_return_pct": -4.48,
-        "relative_to_benchmark_pp": 3.25,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -4218,7 +4132,7 @@
         "source": "NVIDIA Newsroom, offizielle Mitteilung vom 23.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 13,
+      "editorial_age_days": 14,
       "unverified_discovery_hint": {
         "id": "rss-5e2289b18e1c638774",
         "date": "2026-12-04",
@@ -4265,6 +4179,92 @@
         "adjusted_return_pct": -32.73,
         "benchmark_return_pct": -4.48,
         "relative_to_benchmark_pp": -28.25,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
+      "id": "alphabet",
+      "ticker": "GOOGL",
+      "company": "Alphabet",
+      "sector": "Advertising & Cloud",
+      "country": "US",
+      "currency": "USD",
+      "origin": "liquid_research_universe",
+      "curated_id": "alphabet",
+      "has_curated_dossier": true,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 10,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-04",
+        "sessions": 251,
+        "adjusted_close": 285.39,
+        "return_21d_pct": -1.23,
+        "return_63d_pct": -15.68,
+        "return_126d_pct": -22.46,
+        "benchmark_63d_pct": -6.49,
+        "relative_63d_pp": -9.19,
+        "ma50": 311.3536,
+        "ma200": 335.6037,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -29.03,
+        "volatility_21d_annualized_pct": 44.8,
+        "currency": "USD"
+      },
+      "editorial_evidence": {
+        "id": "tech-ai-capex-story-2026",
+        "title": "KI-Boom trifft auf Investitionskosten: Warum Umsatzwachstum allein nicht reicht",
+        "date": "2026-11-01",
+        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+        "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 36,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -6.49,
+          "excess_return_pp": -9.19,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.23,
+          "excess_return_pp": -10.45,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.88,
+          "excess_return_pp": -6.8,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "TTM-FCF, Cloud-Margen, KI-Suche und Bewertung mit realem Aktienkurs prüfen.",
+      "risks": "Cloud-Wachstum ist nicht gleich Free Cashflow. 51,355 Mrd. USD Quartals-Capex und regulatorische Risiken sind materiell.",
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-04",
+        "adjusted_return_pct": -1.23,
+        "benchmark_return_pct": -4.48,
+        "relative_to_benchmark_pp": 3.25,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -4387,7 +4387,7 @@
         "source": "Schaeffler Gruppe – Pressemitteilung vom 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 33,
+      "editorial_age_days": 34,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -4933,7 +4933,7 @@
         "source": "Reddit Inc., Q3-2026-Ergebnisveröffentlichung vom 29. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 30,
+      "editorial_age_days": 31,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6160,7 +6160,7 @@
         "source": "BayWa AG – Ad-hoc-Mitteilung vom 16. September 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 81,
+      "editorial_age_days": 82,
       "unverified_discovery_hint": null,
       "benchmarks": [],
       "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
