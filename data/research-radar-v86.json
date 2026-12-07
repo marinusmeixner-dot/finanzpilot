@@ -1448,7 +1448,11 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-42e78eac7471047ea7",
+        "date": "2026-12-07",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -3479,11 +3483,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-15d3fb30af3cc3bf12",
-        "date": "2026-12-03",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -4134,8 +4134,8 @@
       },
       "editorial_age_days": 14,
       "unverified_discovery_hint": {
-        "id": "rss-5e2289b18e1c638774",
-        "date": "2026-12-04",
+        "id": "rss-d24c316351873f577a",
+        "date": "2026-12-07",
         "status": "unverified_headline_only"
       },
       "benchmarks": [
@@ -4302,7 +4302,11 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-9eed0c7359bf0a4574",
+        "date": "2026-12-07",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -5329,7 +5333,11 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-ab4cb8b60e49e75d99",
+        "date": "2026-12-07",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "VWCE",
