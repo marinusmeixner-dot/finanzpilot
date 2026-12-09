@@ -1,10 +1,46 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T16:57:07+01:00",
+  "updated_at": "2026-12-09T20:55:47+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Die neuen Außenhandelsdaten ergänzen die schwachen Industrieindikatoren. SailPoint meldet zugleich wachsende wiederkehrende Erlöse bei höherem Betriebsverlust.",
+  "intro": "TUI meldet rückläufiges Konzernergebnis trotz wachsender Kreuzfahrten. Die Außenhandelsdaten ergänzen die schwachen Industrieindikatoren; SailPoint wächst bei höherem Betriebsverlust.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-09-tui-fy26-cashflow",
+      "title": "TUI: Kreuzfahrten wachsen, Konzerngewinn sinkt",
+      "published": "2026-12-09",
+      "date": "2026-12-09",
+      "category": "Unternehmen",
+      "symbols": [
+        "TUI1.DE"
+      ],
+      "source": "TUI Group, FY26 IR Announcement, 09.12.2026",
+      "url": "https://www.tuigroup.com/en/investors/publications/financial-results/fy26-q4",
+      "why": "Das bereinigte EBIT sank von 1.413 auf 1.279 Mio. Euro; die Prognose für FY27 liegt bei 1,3 bis 1,5 Mrd. Euro zu konstanten Wechselkursen.",
+      "impact": "Die Erholung hängt von Auslastung, Investitionen und Liquidität ab, nicht allein vom Kreuzfahrtwachstum.",
+      "article": {
+        "lead": "Der Reisekonzern TUI verbindet Reisevertrieb und Fluggesellschaften mit Hotels, Kreuzfahrten und Ausflügen. Im Geschäftsjahr bis 30. September 2026 sank der Umsatz auf 23,434 Mrd. Euro.",
+        "sections": [
+          {
+            "heading": "Unterschiedliche Ertragsquellen",
+            "text": "Kreuzfahrten erreichten 520 Mio. Euro bereinigtes EBIT, Vertrieb und Fluggeschäft nur 40 Mio. Euro. Die Kombination eigener Kapazitäten und Reisevermittlung ermöglicht zusätzliche Erlöse, erhöht aber die Fixkostenrisiken bei schwacher Nachfrage."
+          },
+          {
+            "heading": "Gewinn ist nicht Liquidität",
+            "text": "Die IFRS-16-Nettoverschuldung stieg auf 1,569 Mrd. Euro. Weniger Kundenvorauszahlungen können Liquidität binden, auch wenn Reisen später stattfinden. Für die Bewertung sind tatsächliche operative Zahlungsströme, Investitionen und Leasingtilgungen getrennt zu prüfen."
+          },
+          {
+            "heading": "Erholung unter Bedingungen",
+            "text": "Die neue Prognose setzt voraus, dass geopolitische Spannungen nicht wesentlich eskalieren. Gegenhypothese: spätere Buchungen, höhere Treibstoffkosten und Preisdruck verhindern die erwartete Margenerholung. Eine Verbesserung der Buchungslage allein wäre noch kein Beweis für höheren freien Cashflow."
+          },
+          {
+            "heading": "Bewertung und Vergleich",
+            "text": "Ein Vergleich mit einem kapitalärmeren Reisevermittler wie Booking Holdings muss Unterschiede bei eigenen Flugzeugen, Schiffen, Leasing und Beteiligungen berücksichtigen. Alternativ ist ein breit gestreuter Europa-ETF in Euro zu prüfen. Ohne überprüfte Schlusskurse, normalisierte Cashflows und vergleichbare Zeitfenster lässt sich keine relative Unterbewertung ableiten."
+          }
+        ],
+        "conclusion": "Lernfrage: Wie hoch war die bereinigte EBIT-Marge FY26? 1.279 / 23.434 × 100 = rund 5,46 %. Diese Marge ist keine Cashflow-Rendite. Nächster Prüfpunkt: Kapitalflussrechnung und Investitionsbedarf aus dem Jahresbericht."
+      }
+    },
     {
       "id": "2026-12-09-destatis-exports-october",
       "title": "Deutsche Exporte sinken – Außenhandelsüberschuss schrumpft",
