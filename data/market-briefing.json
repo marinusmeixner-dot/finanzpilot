@@ -2,10 +2,15 @@
   "schema_version": 1,
   "date": "2026-12-09",
   "source_updated_at": "2026-12-09",
-  "title": "Exportdynamik schwächer, Identitätssicherheit wächst",
-  "summary": "Deutsche Warenausfuhren sinken im Oktober zum Vormonat, ebenso die Industrieproduktion. SailPoint meldet steigende wiederkehrende Erlöse bei höherem Betriebsverlust.",
-  "interpretation": "Regionale Absatzmärkte und Kostenstruktur sind für Industriefirmen entscheidend. Bei SailPoint muss Vertragswachstum in nachhaltigen Cashflow übersetzt werden. Keine aktuellen Kurs- oder Fair-Value-Behauptungen.",
+  "title": "TUI-Ergebnis unter Druck, Exportdynamik schwächer",
+  "summary": "TUI meldet geringeres bereinigtes EBIT trotz stärkerer Kreuzfahrten. Deutsche Exporte sinken im Oktober zum Vormonat; SailPoint wächst bei höherem Betriebsverlust.",
+  "interpretation": "TUI: Buchungen, Kapitalbindung und Leasing getrennt prüfen. Industrie: regionaler Absatzmix entscheidet. SailPoint: Vertragswachstum muss in Cashflow münden.",
   "highlights": [
+    {
+      "story_id": "2026-12-09-tui-fy26-cashflow",
+      "title": "TUI: Kreuzfahrten wachsen, Konzerngewinn sinkt",
+      "why": "Das bereinigte EBIT sank von 1.413 auf 1.279 Mio. Euro; die Prognose für FY27 liegt bei 1,3 bis 1,5 Mrd. Euro zu konstanten Wechselkursen."
+    },
     {
       "story_id": "2026-12-09-destatis-exports-october",
       "title": "Deutsche Exporte sinken – Außenhandelsüberschuss schrumpft",
@@ -15,13 +20,8 @@
       "story_id": "2026-12-08-sailpoint-q3-fy27-arr-loss",
       "title": "SailPoint wächst mit Identitätssicherheit – operativer Verlust steigt trotzdem",
       "why": "Im Quartal bis 31.10.2026 erreichten die annualisierten wiederkehrenden Erlöse 1,30 Mrd. USD; zugleich nahm der GAAP-Betriebsverlust zu."
-    },
-    {
-      "story_id": "2026-12-08-destatis-industrial-production-october",
-      "title": "Deutsche Produktion fällt im Oktober – Autoindustrie belastet",
-      "why": "Das preisbereinigte Produktionsvolumen fiel im Oktober saison- und kalenderbereinigt gegenüber September um 2,8 %."
     }
   ],
-  "next_watch": "SailPoint (Nasdaq: SAIL): vollständige Kapitalflussrechnung, aktienbasierte Vergütung, Aktienzahl, Verschuldung und überprüfter USD-Schlusskurs vor jeder Wertschätzung. Deutsche Industrie: firmenspezifische Auftragsbestände und Auslastung gegen die amtlichen Oktober-Indizes abgleichen.",
-  "methodology": "Drei verifizierte Artikel mit Originalquellen: Destatis 427 und 426 vom 09./08.12.2026 sowie SEC Exhibit 99.1 vom 08.12.2026. Keine Anlageempfehlung."
+  "next_watch": "TUI: Kapitalflussrechnung, Leasing und Investitionen im FY26-Jahresbericht; SailPoint: Cashflow und Verwässerung; Industrie: Auftragsbestand und Auslastung.",
+  "methodology": "Originalquellen TUI 09.12.2026, Destatis 09.12.2026 und SEC Exhibit 99.1 vom 08.12.2026. Keine Anlageempfehlung."
 }
