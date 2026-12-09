@@ -1,10 +1,44 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T09:09:37+01:00",
+  "updated_at": "2026-12-09T16:57:07+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "SailPoint meldet wachsende wiederkehrende Erlöse bei höherem GAAP-Betriebsverlust. Neue Destatis-Daten zeigen schwächere Oktoberproduktion und Auftragseingänge; Branchen und Vergleichszeiträume unterscheiden sich.",
+  "intro": "Die neuen Außenhandelsdaten ergänzen die schwachen Industrieindikatoren. SailPoint meldet zugleich wachsende wiederkehrende Erlöse bei höherem Betriebsverlust.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-09-destatis-exports-october",
+      "title": "Deutsche Exporte sinken – Außenhandelsüberschuss schrumpft",
+      "published": "2026-12-09",
+      "date": "2026-12-09",
+      "category": "Konjunktur",
+      "symbols": [],
+      "source": "Destatis, Pressemitteilung 427, 09.12.2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
+      "why": "Die saisonbereinigten Warenausfuhren sanken im Oktober um 2,1 % gegenüber September, während die Einfuhren um 0,4 % zunahmen.",
+      "impact": "Ein zusätzlicher Prüfpunkt für exportorientierte Geschäftsmodelle, aber kein unmittelbarer Nachweis sinkender Firmengewinne.",
+      "article": {
+        "lead": "Die vorläufige Außenhandelsstatistik ergänzt das schwache Bild der Oktoberproduktion. Der monatliche Warenüberschuss sank von 15,4 auf 11,9 Mrd. Euro.",
+        "sections": [
+          {
+            "heading": "Monatsrückgang ist kein Jahresrückgang",
+            "text": "Gegenüber dem Vorjahresmonat lagen die bereinigten Ausfuhren noch 4,9 % höher. Die kurzfristige Dynamik und das längerfristige Niveau liefern deshalb unterschiedliche Signale. Die Außenhandelswerte sind Geldbeträge, keine preisbereinigten Produktionsmengen."
+          },
+          {
+            "heading": "Absatzregionen unterscheiden",
+            "text": "Die EU-Ausfuhren gingen gegenüber September um 2,5 % zurück, während die Lieferungen in die USA um 0,5 % zunahmen. Für eine Unternehmensanalyse ist deshalb der tatsächliche regionale Umsatzmix wichtiger als eine pauschale Deutschland-Prognose. Auslandsproduktion kann zudem Umsatz erzeugen, ohne als deutscher Export zu erscheinen."
+          },
+          {
+            "heading": "Vom Export zum freien Cashflow",
+            "text": "Schwächere Nachfrage könnte die Auslastung und damit die Deckung fixer Kosten verschlechtern. Lageraufbau oder längere Zahlungsziele könnten zusätzlich Liquidität binden. Gegenhypothese: Preise, Produktmix, bestehende Auftragsbestände oder sinkende Beschaffungskosten kompensieren den Effekt. Die Statistik belegt keine dieser firmenspezifischen Ursachen."
+          },
+          {
+            "heading": "Bewertung und nächste Prüfung",
+            "text": "Für exportorientierte Industriefirmen sind regionale Auftragseingänge, Auftragsbestand, Margen und operative Kapitalbindung aus dem nächsten Originalbericht zu vergleichen. Erst danach lassen sich Cashflow-Szenarien sinnvoll verändern. Ein einzelner vorläufiger Monatswert begründet weder einen Zielkurs noch eine relative Unterbewertung."
+          }
+        ],
+        "conclusion": "Lernfrage: Um wie viele Milliarden Euro sank der bereinigte Warenüberschuss? Lösung: 15,4 − 11,9 = 3,5 Mrd. Euro. Warum folgt daraus kein gleich hoher Rückgang des Unternehmensgewinns? Handelsströme und Gewinne messen unterschiedliche Größen; Kosten, Preise und Unternehmensabgrenzung fehlen."
+      }
+    },
     {
       "id": "2026-12-08-sailpoint-q3-fy27-arr-loss",
       "title": "SailPoint wächst mit Identitätssicherheit – operativer Verlust steigt trotzdem",
