@@ -59,7 +59,14 @@ assert(fresh.includes('Keine')||fresh.includes('keine')||fresh.includes('noch ke
 assert(fresh.includes('ETF-Alternative')&&fresh.includes('Originalquelle')&&fresh.includes('Eigene Investmentthese'));
 const restored=api.addendum('microsoft');
 assert(restored.includes('Renditevergleich')&&restored.includes('Thesen'));
-assert(api.homePreview().includes('Apple'),'Front page must show actual dynamically discovered name, not hardcoded last-two dossiers');
+// Verify the actual ranked front-page selection, not a historically featured ticker.
+const expectedFront=radar.front_page_candidate_ids.map(id=>radar.candidates.find(c=>c.id===id)).filter(Boolean).slice(0,2);
+assert(expectedFront.length>0,'Radar must supply front-page candidates');
+const preview=api.homePreview();
+const renderedIds=[...preview.matchAll(/data-fp86-open="([^"]+)"/g)].map(m=>m[1]);
+assert.deepEqual(renderedIds,expectedFront.map(c=>c.id),'Front page must render the dynamically selected candidate IDs in ranking order');
+const escHtml=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+for(const c of expectedFront) assert(preview.includes(escHtml(c.company)),'Front page must show the selected company name');
 assert(api.findByTicker('AAPL')?.id==='apple');
 assert(api.findByTicker('NASDAQ:MSFT')?.id==='microsoft');
 const make=(dataset)=>({dataset,addEventListener(type,fn){this.onClick=fn}});
