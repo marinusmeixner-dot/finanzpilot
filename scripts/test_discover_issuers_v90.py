@@ -88,6 +88,44 @@ class DiscoveryTests(unittest.TestCase):
         third,last_meta=mod.build(again,self.records,self.day,lambda ticker: False)
         self.assertEqual(len(third["equities"]),5,"A third daily check cannot exceed the daily cap")
         self.assertEqual(last_meta["new_companies"],[])
+    def test_pending_names_reconciled_without_rewriting_discovery_history(self):
+        pending,meta=mod.build(self.universe,self.records,self.day,lambda t: False)
+        row=pending["equities"][1]
+        ticker=row["ticker"]
+        points=[{"d":(self.day-dt.timedelta(days=i)).isoformat(),"c":100+i} for i in range(1,32)]
+        asset={"ticker":ticker,"currency":"USD","source":"Yahoo Finance (über yfinance)",
+            "price_type":"fully_closed_daily_adjusted_price","asof":(self.day-dt.timedelta(days=1)).isoformat(),
+            "points":points}
+        prices={"assets":{ticker:asset}}
+        promoted,names=mod.reconcile_pending(pending,self.records,self.day,prices)
+        self.assertEqual(names,[ticker])
+        actual=promoted["equities"][1]
+        self.assertEqual(actual["id"],row["id"])
+        self.assertEqual(actual["discovery_date"],row["discovery_date"])
+        self.assertEqual(actual["discovery_class"],"secondary_index_quote_crosscheck")
+        self.assertTrue(actual["quote_crosschecked"])
+        self.assertEqual(actual["quote_verified_asof"],asset["asof"])
+        self.assertEqual(pending["equities"][1]["discovery_class"],"secondary_index_quote_pending")
+        for bad in [{**asset,"currency":"EUR"},{**asset,"ticker":"WRONG"},
+                    {**asset,"asof":self.day.isoformat()},
+                    {**asset,"points":[points[0]]*25},
+                    {**asset,"price_type":"live_quote"}]:
+            _,names=mod.reconcile_pending(pending,self.records,self.day,{"assets":{ticker:bad}})
+            self.assertEqual(names,[])
+        wrong_cik={**self.records,ticker:{**self.records[ticker],"cik":"9999999999"}}
+        _,names=mod.reconcile_pending(pending,wrong_cik,self.day,prices)
+        self.assertEqual(names,[])
+    def test_prior_failed_names_do_not_monopolize_next_shortlist(self):
+        seen=[]
+        def unavailable(t):
+            seen.append(t)
+            return False
+        _,first=mod.build(self.universe,self.records,self.day,unavailable)
+        old=set(first["quote_failures"])
+        seen.clear()
+        _,second=mod.build(self.universe,self.records,self.day,unavailable,prior_failed=old)
+        self.assertTrue(seen)
+        self.assertFalse(old.intersection(seen),"Fresh alternatives must be attempted before repeating failed tickers")
     def test_real_quote_window_cannot_include_today_or_fake_one_candle(self):
         pts=[(self.day-dt.timedelta(days=i),100+i) for i in range(1,32)]
         self.assertTrue(mod.completed_quote_check("CABC",pts,self.day))
