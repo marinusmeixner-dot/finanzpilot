@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "date": "2026-11-23",
-  "source_updated_at": "2026-11-23",
-  "title": "NVIDIA: Jensen Huang wieder CEO – Auswirkungen auf Cashflow offen",
-  "summary": "NVIDIA bestätigt am 23.11.2026 die sofortige Wiedereinsetzung von Jensen Huang als Präsident, CEO und Verwaltungsratsmitglied. Der Verwaltungsrat beschloss dies einstimmig. Eine neue Finanzprognose oder ein quantifizierbarer Cashflow-Effekt ist damit nicht belegt.",
-  "interpretation": "Originalquelle NVIDIA Newsroom, 23.11.2026: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director . Führungsunsicherheit kann abnehmen; Governance-Risiko, Nachfrage, Exportregeln und Bewertung müssen separat geprüft werden. Kein Kaufurteil und kein bestätigter neuer Börsenkurs.",
+  "date": "2026-12-09",
+  "source_updated_at": "2026-12-08",
+  "title": "Identitätssicherheit wächst, deutsche Industrie unter Druck",
+  "summary": "SailPoint meldet mehr wiederkehrende Erlöse bei höherem Betriebsverlust. Die deutsche Oktoberproduktion und die Industrieaufträge sind gefallen; die Dreimonatsdaten und Branchenverteilung mahnen zur Differenzierung.",
+  "interpretation": "SailPoint: Vertragswachstum ist nicht automatisch Cashflow-Wachstum. Industrie: Auftragsbestand, Absatzregionen und Auslastung sind für die Margen einzelner Unternehmen entscheidend. Keine aktuellen Kurs- oder Fair-Value-Behauptungen.",
   "highlights": [
     {
-      "story_id": "2026-11-23-nvidia-huang-reinstated",
-      "title": "NVIDIA: CEO-Wiedereinsetzung bestätigt",
-      "why": "Originalmitteilung vom 23.11.; die Governance-Änderung ist belegt, eine neue Cashflow-Prognose nicht."
+      "story_id": "2026-12-08-sailpoint-q3-fy27-arr-loss",
+      "title": "SailPoint wächst mit Identitätssicherheit – operativer Verlust steigt trotzdem",
+      "why": "Im Quartal bis 31.10.2026 erreichten die annualisierten wiederkehrenden Erlöse 1,30 Mrd. USD; zugleich nahm der GAAP-Betriebsverlust zu."
     },
     {
-      "story_id": "2026-11-20-destatis-producer-prices-october",
-      "title": "Erzeugerpreise Oktober: +8,1 % gegenüber Vorjahr",
-      "why": "Destatis-Originalmeldung vom 20.11.: Energie +18,7 %, Vorleistungsgüter +6,8 %; Margenwirkung branchen- und vertragsspezifisch, keine automatische Verbraucherpreisprognose."
+      "story_id": "2026-12-08-destatis-industrial-production-october",
+      "title": "Deutsche Produktion fällt im Oktober – Autoindustrie belastet",
+      "why": "Das preisbereinigte Produktionsvolumen fiel im Oktober saison- und kalenderbereinigt gegenüber September um 2,8 %."
     },
     {
-      "story_id": "2026-11-18-anthropic-ipo-priced-83",
-      "title": "Anthropic: Nasdaq-Debüt mit Eröffnung bei 111,50 USD",
-      "why": "Nasdaq dokumentiert das Listing am 19.11.; AP und Reuters melden 111,50 USD Eröffnung gegenüber 83 USD IPO-Preis (18.11.). Kein geprüfter Schlusskurs und keine Fair-Value-Aussage."
+      "story_id": "2026-12-07-destatis-industry-orders-october",
+      "title": "Deutsche Industrieaufträge gehen zurück – Großaufträge verzerren das Signal",
+      "why": "Im Oktober fiel der reale Auftragseingang um 3,1 % zum Vormonat; ohne Großaufträge betrug das Minus 5,9 %."
     }
   ],
-  "next_watch": "Parrot SA (Euronext Paris: PARRO; ISIN FR0004038263) – Q3-Mitteilung vom 28.10.2026 anhand des Original-PDF geprüft: Q3-Umsatz 23,7 Mio. EUR (+40 %), Neunmonatsumsatz 81,0 Mio. EUR (+60 %); professionelle Mikrodrohnen Q3 16,6 Mio. EUR (+68 %), 9M 58,7 Mio. EUR (+110 %), Infrastruktursoftware Q3 7,0 Mio. EUR (−1 %), 9M 22,1 Mio. EUR (−2 %). Management erwartet rund 110 Mio. EUR Jahresumsatz. Die Mikrodrohnen-Sparte erreichte nur auf rollierender Zwölfmonatsbasis operativen Break-even, Q3 allein war negativ. Q3-Meldung enthält keine vollständige Konzern-Kapitalflussrechnung, Bilanz oder belastbaren normalisierten FCFE; der ältere H1-CFO von −2,2 Mio. EUR bleibt ein Warnsignal. Vor einer neuen Bewertungsstory: H1-Bilanz/Leasing, Aktienzahl, Börsenkurs und Ausführungsrisiko institutioneller Aufträge verifizieren. Originalquelle 28.10.2026: https://www.parrot.com/assets/s3fs-public/media-public/2026/PARROT_CP_T3-2026_20261028_EN_DEF.pdf. Redaktionsstatus der privaten Watchlist-Queue wird ausschließlich in Supabase geführt und nicht als dauerhafte Aussage im öffentlichen Marktbriefing veröffentlicht.",
-  "methodology": "Primärquelle: Berkshire Hathaway Form 10-Q für neun Monate bis 30.09.2026, veröffentlicht 07.11.2026, konsolidierte Kapitalflussrechnung S. 7 (https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf), CFO 33.914 Mio. USD, Sachanlagen und Leasingausrüstung 16.137 Mio. USD, Rückkäufe 13.757 Mio. USD; Differenz 17.777 Mio. USD. Keine Quartals- oder normalisierte FCFE-Behauptung. Destatis-Pressemitteilung vom 06.11.2026 zur Produktion im Produzierenden Gewerbe (September +0,7 % zum Vormonat, Q3 −0,4 % zum Vorquartal) und Daimler Truck 06.11. bleiben getrennt datierte Quellen. Drei stabile Story-IDs, keine ungeprüften Kurse. Redaktionelle Datumsfortschreibung am 11.11.2026: vorhandene Primärquellen unverändert; keine neue Marktmeldung oder Kursfrische behauptet. Neue Siemens-Energy-Originalquelle vom 11.11.2026 ergänzt; bisherige historische Themen bleiben archivierungsfähig, aber nicht alle als Start-Highlight. Donnerstag 12.11.: Primärquelle Siemens Energy vom 11.11. erneut auf 2027-Prognose und Cashflow-Qualität geprüft; Briefing datiert, ohne einen neuen Bericht oder neue Kursdaten vorzutäuschen. Prüfung 17.11.2026: Siemens-Originalmeldung erneut gegen Berichtsbasis geprüft; 12,1 Mrd. EUR FCF all-in enthält fortgeführte und nicht fortgeführte Aktivitäten. 2027-EPS-Vergleich ausschließlich mit 9,27 EUR fortgeführter Vergleichsbasis. Datumsaktualisierung ist keine neue Unternehmensmeldung. Tageswechsel 18.11.: Die drei bestehenden Originalquellen-Themen wurden ohne neue Tatsachenbehauptung fortgeführt; Aktualität der Emittentenberichte und Kursdaten separat erneut prüfen."
+  "next_watch": "SailPoint (Nasdaq: SAIL): vollständige Kapitalflussrechnung, aktienbasierte Vergütung, Aktienzahl, Verschuldung und überprüfter USD-Schlusskurs vor jeder Wertschätzung. Deutsche Industrie: firmenspezifische Auftragsbestände und Auslastung gegen die amtlichen Oktober-Indizes abgleichen.",
+  "methodology": "Drei verifizierte, stabil verlinkte redaktionelle Artikel mit Originalquellen: SEC Exhibit 99.1 vom 08.12.2026 und Destatis-Pressemitteilungen 423 und 426 vom 07./08.12.2026. Briefing-Datum bezeichnet die redaktionelle Zusammenstellung, nicht den Zeitpunkt der Meldungen. Keine Anlageempfehlung."
 }
