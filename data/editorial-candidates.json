@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T15:57:44.522500Z",
+  "updated_at": "2026-12-09T19:56:39.086067Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-0a84afd1f9f0d611a2",
+      "title": "Wirtschaft vor acht vom 09.12.2026",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/video/video-1698578.html",
+      "published_at": "2026-12-09T18:56:33Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-642810b2557f109768",
       "title": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot",
@@ -514,15 +523,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
       "published_at": "2026-12-06T03:03:55Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-caac4dc2bb0089c5f6",
-      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "published_at": "2026-12-05T17:24:38Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
