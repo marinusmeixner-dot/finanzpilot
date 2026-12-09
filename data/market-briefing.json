@@ -1,11 +1,16 @@
 {
   "schema_version": 1,
   "date": "2026-12-09",
-  "source_updated_at": "2026-12-08",
-  "title": "Identitätssicherheit wächst, deutsche Industrie unter Druck",
-  "summary": "SailPoint meldet mehr wiederkehrende Erlöse bei höherem Betriebsverlust. Die deutsche Oktoberproduktion und die Industrieaufträge sind gefallen; die Dreimonatsdaten und Branchenverteilung mahnen zur Differenzierung.",
-  "interpretation": "SailPoint: Vertragswachstum ist nicht automatisch Cashflow-Wachstum. Industrie: Auftragsbestand, Absatzregionen und Auslastung sind für die Margen einzelner Unternehmen entscheidend. Keine aktuellen Kurs- oder Fair-Value-Behauptungen.",
+  "source_updated_at": "2026-12-09",
+  "title": "Exportdynamik schwächer, Identitätssicherheit wächst",
+  "summary": "Deutsche Warenausfuhren sinken im Oktober zum Vormonat, ebenso die Industrieproduktion. SailPoint meldet steigende wiederkehrende Erlöse bei höherem Betriebsverlust.",
+  "interpretation": "Regionale Absatzmärkte und Kostenstruktur sind für Industriefirmen entscheidend. Bei SailPoint muss Vertragswachstum in nachhaltigen Cashflow übersetzt werden. Keine aktuellen Kurs- oder Fair-Value-Behauptungen.",
   "highlights": [
+    {
+      "story_id": "2026-12-09-destatis-exports-october",
+      "title": "Deutsche Exporte sinken – Außenhandelsüberschuss schrumpft",
+      "why": "Die saisonbereinigten Warenausfuhren sanken im Oktober um 2,1 % gegenüber September, während die Einfuhren um 0,4 % zunahmen."
+    },
     {
       "story_id": "2026-12-08-sailpoint-q3-fy27-arr-loss",
       "title": "SailPoint wächst mit Identitätssicherheit – operativer Verlust steigt trotzdem",
@@ -15,13 +20,8 @@
       "story_id": "2026-12-08-destatis-industrial-production-october",
       "title": "Deutsche Produktion fällt im Oktober – Autoindustrie belastet",
       "why": "Das preisbereinigte Produktionsvolumen fiel im Oktober saison- und kalenderbereinigt gegenüber September um 2,8 %."
-    },
-    {
-      "story_id": "2026-12-07-destatis-industry-orders-october",
-      "title": "Deutsche Industrieaufträge gehen zurück – Großaufträge verzerren das Signal",
-      "why": "Im Oktober fiel der reale Auftragseingang um 3,1 % zum Vormonat; ohne Großaufträge betrug das Minus 5,9 %."
     }
   ],
   "next_watch": "SailPoint (Nasdaq: SAIL): vollständige Kapitalflussrechnung, aktienbasierte Vergütung, Aktienzahl, Verschuldung und überprüfter USD-Schlusskurs vor jeder Wertschätzung. Deutsche Industrie: firmenspezifische Auftragsbestände und Auslastung gegen die amtlichen Oktober-Indizes abgleichen.",
-  "methodology": "Drei verifizierte, stabil verlinkte redaktionelle Artikel mit Originalquellen: SEC Exhibit 99.1 vom 08.12.2026 und Destatis-Pressemitteilungen 423 und 426 vom 07./08.12.2026. Briefing-Datum bezeichnet die redaktionelle Zusammenstellung, nicht den Zeitpunkt der Meldungen. Keine Anlageempfehlung."
+  "methodology": "Drei verifizierte Artikel mit Originalquellen: Destatis 427 und 426 vom 09./08.12.2026 sowie SEC Exhibit 99.1 vom 08.12.2026. Keine Anlageempfehlung."
 }
