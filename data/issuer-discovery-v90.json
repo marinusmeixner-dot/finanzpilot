@@ -3,31 +3,20 @@
   "last_checked_date": "2026-12-09",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [
-    {
-      "ticker": "TRGP",
-      "company": "Targa Resources",
-      "sector": "Energy",
-      "cik": "0001389170"
-    },
-    {
-      "ticker": "VICI",
-      "company": "Vici Properties",
-      "sector": "Real Estate",
-      "cik": "0001705696"
-    }
-  ],
-  "already_known": 74,
+  "new_companies": [],
+  "already_known": 76,
   "total_universe": 76,
-  "quote_checks": 2,
-  "quote_failures": [
+  "quote_checks": 0,
+  "quote_failures": [],
+  "quote_pending_promoted": [
+    "DOW",
+    "ATO",
     "TRGP",
     "VICI"
   ],
-  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 2,
-  "total_quote_pending": 4,
+  "quote_pending_added": 0,
+  "total_quote_pending": 0,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }

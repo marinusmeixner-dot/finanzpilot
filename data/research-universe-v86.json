@@ -1052,14 +1052,15 @@
       "country": "US",
       "market": "US",
       "benchmark_id": "ACWI",
-      "discovery_class": "secondary_index_quote_pending",
-      "verification": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "quote_crosschecked": false,
+      "discovery_class": "secondary_index_quote_crosscheck",
+      "verification": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "quote_crosschecked": true,
       "cik": "0001751788",
       "index_added": "2019-04-01",
       "discovery_date": "2026-12-09",
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "editorial_status": "new_screening_only"
+      "editorial_status": "new_screening_only",
+      "quote_verified_asof": "2026-12-08"
     },
     {
       "id": "index-ato",
@@ -1070,14 +1071,15 @@
       "country": "US",
       "market": "US",
       "benchmark_id": "ACWI",
-      "discovery_class": "secondary_index_quote_pending",
-      "verification": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "quote_crosschecked": false,
+      "discovery_class": "secondary_index_quote_crosscheck",
+      "verification": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "quote_crosschecked": true,
       "cik": "0000731802",
       "index_added": "2019-02-15",
       "discovery_date": "2026-12-09",
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "editorial_status": "new_screening_only"
+      "editorial_status": "new_screening_only",
+      "quote_verified_asof": "2026-12-08"
     },
     {
       "id": "index-trgp",
@@ -1088,14 +1090,15 @@
       "country": "US",
       "market": "US",
       "benchmark_id": "ACWI",
-      "discovery_class": "secondary_index_quote_pending",
-      "verification": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "quote_crosschecked": false,
+      "discovery_class": "secondary_index_quote_crosscheck",
+      "verification": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "quote_crosschecked": true,
       "cik": "0001389170",
       "index_added": "2022-10-12",
       "discovery_date": "2026-12-09",
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "editorial_status": "new_screening_only"
+      "editorial_status": "new_screening_only",
+      "quote_verified_asof": "2026-12-08"
     },
     {
       "id": "index-vici",
@@ -1106,14 +1109,15 @@
       "country": "US",
       "market": "US",
       "benchmark_id": "ACWI",
-      "discovery_class": "secondary_index_quote_pending",
-      "verification": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "quote_crosschecked": false,
+      "discovery_class": "secondary_index_quote_crosscheck",
+      "verification": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "quote_crosschecked": true,
       "cik": "0001705696",
       "index_added": "2022-06-08",
       "discovery_date": "2026-12-09",
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "editorial_status": "new_screening_only"
+      "editorial_status": "new_screening_only",
+      "quote_verified_asof": "2026-12-08"
     }
   ],
   "benchmarks": [
