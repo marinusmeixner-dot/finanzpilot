@@ -22,6 +22,9 @@ on:
       - 'data/daily.json'
       - 'data/editorial-core-v43.json'
       - 'scripts/test_research_quote_refresh_v88.py'
+      - 'scripts/test_market_radar_v86.mjs'
+      - 'scripts/test_investment_decisions_v87.mjs'
+      - 'scripts/test_market_priorities_v89.mjs'
       - 'data/research-universe-v86.json'
   workflow_dispatch:
   schedule:
