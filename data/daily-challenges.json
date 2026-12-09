@@ -1,62 +1,62 @@
 {
   "schema_version": 1,
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09",
   "editor": "FinanzPilot Tagesredaktion – Primärquellen und hypothetische Rechenfälle",
-  "explanation": "Originalquellen und ausdrücklich hypothetische Modellwerte.",
+  "explanation": "Drei offene Aufgaben mit Originalquellen; Modellannahmen sind ausdrücklich gekennzeichnet.",
   "tasks": [
     {
       "kind": "market",
-      "id": "2026-12-05:market:energy-shock",
-      "title": "Energiepreisschock und Zinsrisiko",
-      "context": "Die EZB hielt am 29.10. ihre Leitzinsen konstant und beschrieb höhere Energiepreise als Inflations- und Wachstumsrisiko. Modellbetrieb: 10 Mio. € Umsatz, 2 Mio. € Energieaufwand, 1 Mio. € EBIT; Energieaufwand steigt um 20 %, alles andere konstant.",
-      "question": "Berechne neues EBIT und Marge. Erkläre, warum eine Zinserhöhung den Energiepreisschock nicht direkt beseitigt.",
+      "id": "2026-12-09:market:orders-base-effects",
+      "title": "Auftragseingänge und Basiseffekte",
+      "context": "Destatis meldete am 7. Dezember für Oktober einen realen, saison- und kalenderbereinigten Auftragsrückgang von 3,1 % zum Vormonat. Im September waren die Aufträge nach Revision um 4,9 % gestiegen. Modell: Augustindex = 100.",
+      "question": "Berechne den modellierten Index für September und Oktober. Erkläre, weshalb ein negativer Oktober nicht automatisch bedeutet, dass die Nachfrage unter August liegt. Welche zusätzliche Kennzahl würdest du vor einer Prognose für einen Maschinenbauer prüfen?",
       "rubric": [
-        "Zusatzkosten 0,4 Mio. €",
-        "EBIT 0,6 Mio. €, Marge 6 %",
-        "Zinsen wirken über Nachfrage und Finanzierung, nicht direkt auf Energieangebot",
-        "Gegenargument: Preiserhöhungen oder Absicherung können den Margenverlust mindern"
+        "Septemberindex 104,9",
+        "Oktoberindex 104,9 × 0,969 = 101,6481 bzw. rund 101,65",
+        "Gegen August beträgt die Veränderung +1,65 %, nicht −3,1 % oder einfach +1,8 %",
+        "Auftragsbestand, Book-to-bill oder Dreimonatstrend und Auftragseingänge ohne Großaufträge prüfen; firmenspezifische Daten als Gegenprobe"
       ],
-      "date": "2026-12-05",
-      "source": "EZB, Geldpolitische Beschlüsse",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
-      "source_date": "2026-10-29",
+      "date": "2026-12-09",
+      "source": "Destatis, Pressemitteilung 423",
+      "source_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html?nn=206104",
+      "source_date": "2026-12-07",
       "symbol": ""
     },
     {
       "kind": "research",
-      "id": "2026-12-05:research:nvda-concentration",
-      "title": "Wachstum und Umsatzkonzentration",
-      "context": "NVIDIA meldete am 17.11. für Q3 GJ 2027 insgesamt 115,8 Mrd. USD Umsatz, davon 107,6 Mrd. USD Data Center. Modell: Data-Center-Umsatz sinkt um 10 %, übriger Umsatz bleibt konstant.",
-      "question": "Berechne Umsatzanteil und neuen Gesamtumsatz. Welche zusätzliche Evidenz brauchst du für eine Cashflow-Prognose?",
+      "id": "2026-12-09:research:sailpoint-gaap-gap",
+      "title": "SailPoint: Wachstum und Ergebnisbereinigung",
+      "context": "SailPoint meldete am 8. Dezember für das Quartal 329 Mio. USD Umsatz, 58 Mio. USD GAAP-Betriebsverlust und 62 Mio. USD bereinigten Betriebsgewinn. Vorjahresquartal: 42 Mio. USD GAAP-Verlust.",
+      "question": "Berechne beide operativen Margen und den Abstand der beiden Ergebnisse in USD. Welche Belege brauchst du, um zu beurteilen, ob die Ergebnisbereinigungen für Aktionäre ökonomisch gerechtfertigt sind? Formuliere eine Gegenhypothese.",
       "rubric": [
-        "Anteil rund 92,9 %",
-        "Neuer Umsatz 105,04 Mrd. USD",
-        "Margen, Zahlungsziele, Vorräte und Investitionen prüfen",
-        "Gegenhypothese: andere Segmente oder Produktmix können Rückgang teilweise kompensieren"
+        "GAAP-Marge −58/329 ≈ −17,6 %",
+        "Bereinigte Marge 62/329 ≈ 18,8 %; absolute Differenz 120 Mio. USD",
+        "Überleitungsrechnung mit wiederkehrenden Aufwendungen, aktienbasierter Vergütung, Cashflow und Verwässerung prüfen",
+        "Gegenhypothese: Ein Teil der Bereinigungen könnte nachhaltig sein und die Aktionärsrendite mindern; alternativ können einzelne wirklich einmalige Kosten auslaufen"
       ],
-      "date": "2026-12-05",
-      "source": "NVIDIA, Q3 GJ 2027",
-      "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
-      "source_date": "2026-11-17",
-      "symbol": "NVDA"
+      "date": "2026-12-09",
+      "source": "SailPoint SEC 8-K Exhibit 99.1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+      "source_date": "2026-12-08",
+      "symbol": "SAIL"
     },
     {
       "kind": "learning",
-      "id": "2026-12-05:learning:discount-sensitivity",
-      "title": "Diskontierung und Bewertungsrisiko",
-      "context": "Die EZB beschreibt straffere Finanzierungsbedingungen. Hypothetischer sicherer Zahlungseingang von 121 € in zwei Jahren; Diskontsätze 10 % und 15 % sind reine Modellannahmen.",
-      "question": "Berechne beide Barwerte und erkläre, weshalb ein Leitzins nicht automatisch dem Diskontsatz einer Aktie entspricht.",
+      "id": "2026-12-09:learning:operating-leverage",
+      "title": "Fixkosten und operative Hebelwirkung",
+      "context": "Destatis veröffentlichte am 8. Dezember einen Produktionsrückgang von 2,8 % im Oktober. Unabhängiges Modellunternehmen: Umsatz 100 Mio. €, variable Kosten 60 Mio. €, Fixkosten 30 Mio. €. Die Absatzmenge sinkt um 10 %, Verkaufspreise und variable Stückkosten bleiben konstant.",
+      "question": "Berechne EBIT und Marge vor und nach dem Mengenrückgang sowie den prozentualen EBIT-Rückgang. Erläutere, weshalb sich die amtliche Produktionsänderung nicht direkt in den Gewinn einer einzelnen Firma umrechnen lässt.",
       "rubric": [
-        "121/1,1² = 100 €",
-        "121/1,15² ≈ 91,49 €",
-        "Risikoprämie, Laufzeit und Kapitalstruktur unterscheiden",
-        "Gegenargument: höhere erwartete Cashflows können einen höheren Diskontsatz ausgleichen"
+        "Vorher EBIT 10 Mio. €, Marge 10 %",
+        "Danach Umsatz 90 Mio. €, variable Kosten 54 Mio. €, EBIT 6 Mio. €, Marge rund 6,67 %",
+        "EBIT sinkt um 40 %, weil fixe Kosten kurzfristig unverändert bleiben",
+        "Gegenhypothese: Preiserhöhungen, flexible Kosten, Auslandsgeschäft oder Lagerbewegungen können den Effekt abmildern; Produktionsindex ist keine Firmenumsatzkennzahl"
       ],
-      "date": "2026-12-05",
-      "source": "EZB, Geldpolitische Beschlüsse",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
-      "source_date": "2026-10-29",
+      "date": "2026-12-09",
+      "source": "Destatis, Pressemitteilung 426",
+      "source_url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html?nn=206104",
+      "source_date": "2026-12-08",
       "symbol": ""
     }
   ]
