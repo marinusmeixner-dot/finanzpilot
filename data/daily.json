@@ -1,10 +1,114 @@
 {
-  "date": "2026-11-23",
-  "updated_at": "2026-11-23T21:56:00+01:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T09:09:37+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "NVIDIA bestätigt am 23.11.2026 die sofortige Wiedereinsetzung von Jensen Huang als CEO und Präsident sowie als Verwaltungsratsmitglied. Die Rückkehr reduziert eine Führungsunsicherheit, beweist aber weder zusätzliche Umsätze noch eine günstigere Bewertung.",
+  "intro": "SailPoint meldet wachsende wiederkehrende Erlöse bei höherem GAAP-Betriebsverlust. Neue Destatis-Daten zeigen schwächere Oktoberproduktion und Auftragseingänge; Branchen und Vergleichszeiträume unterscheiden sich.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-08-sailpoint-q3-fy27-arr-loss",
+      "title": "SailPoint wächst mit Identitätssicherheit – operativer Verlust steigt trotzdem",
+      "published": "2026-12-08",
+      "date": "2026-12-08",
+      "category": "Unternehmenszahlen",
+      "symbols": [
+        "SAIL"
+      ],
+      "source": "SailPoint, SEC Form 8-K Exhibit 99.1, 08.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm",
+      "why": "Im Quartal bis 31.10.2026 erreichten die annualisierten wiederkehrenden Erlöse 1,30 Mrd. USD; zugleich nahm der GAAP-Betriebsverlust zu.",
+      "impact": "Das Abo-Geschäft wächst, aber die höhere Verlustmarge und mögliche Verwässerung begrenzen die Aussagekraft des Wachstums.",
+      "article": {
+        "lead": "SailPoint (Nasdaq: SAIL) verkauft Software, mit der Unternehmen Berechtigungen von Mitarbeitern, Anwendungen und automatisierten Systemen kontrollieren. Die Quartalsmeldung vom 8. Dezember liefert einen neuen Anlass zur Recherche: steigende wiederkehrende Erlöse treffen auf ein weiterhin defizitäres Betriebsergebnis.",
+        "sections": [
+          {
+            "heading": "Wachstum und Erlösmodell",
+            "text": "Der Quartalsumsatz beträgt 329 Mio. USD, davon 313 Mio. USD aus Abonnements. Rund 95 % stammen somit aus dieser Erlösart. Der Gesamtumsatz wuchs gegenüber dem Vorjahresquartal um 17 %. Die annualisierte wiederkehrende Erlösbasis (ARR) von 1,30 Mrd. USD lag 25 % höher; ARR ist eine stichtagsbezogene Vertragskennzahl und kein bereits vereinnahmter Jahresumsatz."
+          },
+          {
+            "heading": "Profitabilität und Cashflow",
+            "text": "Der nach US-GAAP ausgewiesene Betriebsverlust beträgt 58 Mio. USD statt 42 Mio. USD im Vorjahresquartal. Das bereinigte Betriebsergebnis lag bei 62 Mio. USD. Diese beiden Kennzahlen dürfen nicht miteinander verwechselt werden. Für die Aktionäre sind insbesondere die Überleitung, aktienbasierte Vergütung, Kapitalbedarf und die Zahlungsmittelentwicklung relevant. Ein positiver bereinigter Gewinn allein ist kein Nachweis nachhaltiger freier Liquidität."
+          },
+          {
+            "heading": "KI-Sicherheit als überprüfbare These",
+            "text": "Laut Unternehmensmitteilung überstieg die KI-bezogene ARR 120 Mio. USD. Sicherheitssoftware könnte von zusätzlichen Maschinenidentitäten profitieren. Die Gegenhypothese: neue Produkte ersetzen vorhandene Verträge, der Vertrieb wird teurer oder größere Anbieter bündeln konkurrierende Funktionen. Zu prüfen sind Vertragsverlängerungen, Kundenbindung, tatsächliche Erlöse aus neuen Produkten und die Entwicklung der Bruttomarge."
+          },
+          {
+            "heading": "Bewertung und Research-Grenzen",
+            "text": "Die Aktie ist ein neuer Rechercheanlass, kein bestätigtes Schnäppchen. Ohne verifizierten Schlusskurs, Aktienzahl, Cashflow-Überleitung, Schulden, aktienbasierte Vergütung und nachhaltige Investitionen lässt sich keine belastbare Wertspanne ableiten. Als Branchenvergleich eignen sich Identitätssicherheitsanbieter; ein in USD notierter Welt-ETF wäre ein diversifizierter Gegenvergleich, sofern identische Zeiträume vorliegen. Eine Renditeberechnung wird hier nicht vorgetäuscht."
+          }
+        ],
+        "conclusion": "SailPoint zeigt eine wachsende Vertragsbasis, aber noch keine nachgewiesene nachhaltige GAAP-Profitabilität. Der nächste Prüfpunkt ist die vollständige Cashflow- und Verwässerungsanalyse. Originalmeldung: https://www.sec.gov/Archives/edgar/data/2030781/000162828026077803/sailpointinc-20261031x991x.htm"
+      }
+    },
+    {
+      "id": "2026-12-08-destatis-industrial-production-october",
+      "title": "Deutsche Produktion fällt im Oktober – Autoindustrie belastet",
+      "published": "2026-12-08",
+      "date": "2026-12-08",
+      "category": "Konjunktur",
+      "symbols": [],
+      "source": "Statistisches Bundesamt, Pressemitteilung 426 vom 08.12.2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html?nn=206104",
+      "why": "Das preisbereinigte Produktionsvolumen fiel im Oktober saison- und kalenderbereinigt gegenüber September um 2,8 %.",
+      "impact": "Eine geringere Auslastung kann Fixkostendruck erhöhen; der Dreimonatsvergleich relativiert den einzelnen Monatswert.",
+      "article": {
+        "lead": "Die deutschen Produktionsdaten für Oktober sind ein Signal für zyklische Unternehmen, aber keine direkte Gewinnwarnung für einzelne Aktien. Der Monatsrückgang konzentriert sich unter anderem auf Fahrzeughersteller.",
+        "sections": [
+          {
+            "heading": "Was gemessen wurde",
+            "text": "Destatis meldet gegenüber September einen Rückgang um 2,8 % und gegenüber Oktober 2025 einen kalenderbereinigten Rückgang um 2,4 %. Die Produktionsstatistik misst reales Outputvolumen, nicht nominale Erlöse oder Gewinne."
+          },
+          {
+            "heading": "Unterschiede zwischen Branchen",
+            "text": "Die Automobilproduktion ging binnen eines Monats um 12,3 % zurück, nach einem starken Anstieg im September. Der Maschinenbau verzeichnete dagegen ein Produktionsplus von 2,5 %. Zulieferer mit hohen deutschen Fertigungsanteilen können anders betroffen sein als global diversifizierte Hersteller."
+          },
+          {
+            "heading": "Mögliche finanzielle Auswirkungen",
+            "text": "Sinkende Stückzahlen können bei unveränderten Fixkosten die Stückkosten erhöhen. Ob operative Margen und freier Cashflow tatsächlich fallen, hängt von Lagerbewegungen, Auslieferungen, Preisvereinbarungen, variablen Kosten und dem Auftragsbestand ab. Eine Produktionszahl ist weder Umsatz noch Zahlungsmittelzufluss."
+          },
+          {
+            "heading": "Gegenprobe und nächste Daten",
+            "text": "Über drei Monate liegt die Gesamtproduktion lediglich 0,1 % unter dem vorherigen Dreimonatszeitraum. Ein einzelner starker Monat nach oben oder unten darf deshalb nicht linear fortgeschrieben werden. Vor einer Unternehmensbewertung sind Mengen, Marktanteile, Regionen und Produktionspläne des Emittenten gesondert zu prüfen."
+          }
+        ],
+        "conclusion": "Die schwächere Monatsproduktion ist ein Anlass, Auslastung und Margen zyklischer Firmen zu überprüfen; sie beweist keine pauschale Verschlechterung sämtlicher Industriewerte. Primärquelle: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_426_421.html?nn=206104"
+      }
+    },
+    {
+      "id": "2026-12-07-destatis-industry-orders-october",
+      "title": "Deutsche Industrieaufträge gehen zurück – Großaufträge verzerren das Signal",
+      "published": "2026-12-07",
+      "date": "2026-12-07",
+      "category": "Konjunktur",
+      "symbols": [],
+      "source": "Statistisches Bundesamt, Pressemitteilung 423 vom 07.12.2026",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html?nn=206104",
+      "why": "Im Oktober fiel der reale Auftragseingang um 3,1 % zum Vormonat; ohne Großaufträge betrug das Minus 5,9 %.",
+      "impact": "Schwächere Neubestellungen können später die Auslastung treffen, sind aber nicht gleichbedeutend mit bereits entgangenem Umsatz.",
+      "article": {
+        "lead": "Der Auftragseingang zeigt, wie viel Nachfrage bei Teilen des verarbeitenden Gewerbes neu ankommt. Der Oktoberwert wirft die Frage auf, wie robust die Auftragsbestände deutscher Industrieunternehmen sind.",
+        "sections": [
+          {
+            "heading": "Monatswert und Vergleichsbasis",
+            "text": "Die preis-, saison- und kalenderbereinigte Monatsveränderung beträgt −3,1 %. Ohne einzelne Großbestellungen beträgt sie −5,9 %. Der September wurde nachträglich auf +4,9 % revidiert. Vorläufige Monatsdaten sind damit kein unveränderliches Fundament für eine Jahresprognose."
+          },
+          {
+            "heading": "Wo Nachfrage fehlt",
+            "text": "Bei Fahrzeugen und Maschinen ging die Zahl beziehungsweise das reale Volumen der neuen Aufträge besonders deutlich zurück. Gleichzeitig entwickelten sich Metallprodukte positiv. Auslandsbestellungen nahmen insgesamt zu, während die inländische Nachfrage nachließ. Für einzelne Firmen zählt daher ihre regionale und produktbezogene Kundenstruktur."
+          },
+          {
+            "heading": "Vom Auftrag zum Cashflow",
+            "text": "Ein Auftrag wird häufig erst bei Lieferung oder Leistungserbringung zum bilanziellen Umsatz. Vorauszahlungen, Abnahmebedingungen, Stornos und Lagerfinanzierung beeinflussen den Cashflow zusätzlich. Ein längerer Auftragsbestand kann den kurzfristigen Umsatz stabilisieren, während schwächere Neugeschäfte die spätere Auslastung gefährden."
+          },
+          {
+            "heading": "Gegenhypothese und Grenzen",
+            "text": "Im Dreimonatsvergleich gingen alle Aufträge um 5,0 % zurück, ohne Großaufträge stiegen sie um 0,7 %. Die Wahl des Zeitfensters und der Umgang mit Großprojekten ändern die Interpretation. Vor einer Bewertung sind firmenspezifische Auftragseingänge, Book-to-bill, Rückstellungen und Margenannahmen wichtiger als eine mechanische Übertragung des Index."
+          }
+        ],
+        "conclusion": "Die Daten sprechen für eine differenzierte Nachfrageprüfung, nicht für ein automatisches Verkaufssignal bei Industrieaktien. Originalquelle: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_423_421.html?nn=206104"
+      }
+    },
     {
       "id": "2026-11-23-nvidia-huang-reinstated",
       "title": "NVIDIA setzt Jensen Huang wieder als CEO ein – Führungsrisiko verändert, Bewertung bleibt offen",
@@ -2118,6 +2222,6 @@
       }
     }
   ],
-  "learning_note": "Zahlen fachlich trennen: nominales und bereinigtes Wachstum, Quartal und Jahr, operatives Ergebnis und Free Cashflow, bereits veröffentlichte Daten und zukünftige Termine.",
+  "learning_note": "Wiederkehrende Vertragskennzahlen, Umsatzerfassung, GAAP-Ergebnis und Cashflow unterscheiden. Monats- und Dreimonatsveränderungen nicht vermischen.",
   "important": "Quellen sind kostenlos zugängliche Behörden- oder Unternehmensseiten. Eigene Einordnung ist keine Anlageempfehlung."
 }
