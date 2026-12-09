@@ -4,10 +4,10 @@
   "methodology_version": 1,
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
-  "total_issuers": 79,
+  "total_issuers": 81,
   "with_price_history": 77,
   "research_priority_count": 1,
-  "missing_quote_count": 2,
+  "missing_quote_count": 4,
   "front_page_candidate_ids": [
     "corero-network-security",
     "apple",
@@ -1087,7 +1087,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-07",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -1166,7 +1166,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-10",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -1245,7 +1245,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-11",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-10",
@@ -1410,7 +1410,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-11",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-09",
@@ -1568,7 +1568,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-06",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-05",
@@ -1805,7 +1805,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-07",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-05",
@@ -1884,7 +1884,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-07",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-05",
@@ -2279,7 +2279,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-06",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-05",
@@ -2358,7 +2358,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-08",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -2593,7 +2593,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-08",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -2742,7 +2742,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-10",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-09",
@@ -2821,7 +2821,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-06",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-05",
@@ -3443,7 +3443,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-09",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -3767,7 +3767,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-07",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -4004,7 +4004,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-09",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -4169,7 +4169,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-09",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -4248,7 +4248,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-11",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-09",
@@ -4334,7 +4334,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-06",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-05",
@@ -4577,7 +4577,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-09",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -4967,7 +4967,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-11",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-10",
@@ -5204,7 +5204,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-08",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -5743,7 +5743,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-10",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-09",
@@ -6054,7 +6054,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-08",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-06",
@@ -6146,6 +6146,41 @@
       }
     },
     {
+      "id": "index-ato",
+      "ticker": "ATO",
+      "company": "Atmos Energy",
+      "sector": "Utilities",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_pending",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "insufficient_data",
+      "technical_research_score": null,
+      "signals": {
+        "status": "needs_price_history",
+        "available_sessions": 0,
+        "asof": null,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": {
+        "id": "rss-940786033e4ce24a50",
+        "date": "2026-12-05",
+        "status": "unverified_headline_only"
+      },
+      "benchmarks": [],
+      "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-09",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": null
+    },
+    {
       "id": "profile-byw-mu",
       "ticker": "BYW.MU",
       "company": "BayWa AG",
@@ -6184,13 +6219,44 @@
       "since_first_screen": null
     },
     {
+      "id": "index-dow",
+      "ticker": "DOW",
+      "company": "Dow Inc.",
+      "sector": "Materials",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_pending",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "insufficient_data",
+      "technical_research_score": null,
+      "signals": {
+        "status": "needs_price_history",
+        "available_sessions": 0,
+        "asof": null,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [],
+      "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-09",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": null
+    },
+    {
       "id": "index-vylr",
       "ticker": "VYLR",
       "company": "Vylor",
       "sector": "Consumer Staples",
       "country": "US",
       "currency": "USD",
-      "origin": "secondary_index_quote_pending",
+      "origin": "secondary_index_quote_crosscheck",
       "curated_id": null,
       "has_curated_dossier": false,
       "lifecycle": "active",
@@ -6210,7 +6276,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-11-10",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": null
     }
