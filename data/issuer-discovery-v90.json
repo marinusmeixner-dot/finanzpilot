@@ -1,36 +1,39 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-10",
+  "last_checked_date": "2026-12-11",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "RKT",
-      "company": "Rocket Companies",
-      "sector": "Financials",
-      "cik": "0001805284"
+      "ticker": "COHR",
+      "company": "Coherent Corp.",
+      "sector": "Information Technology",
+      "cik": "0000820318"
     },
     {
-      "ticker": "SN",
-      "company": "SharkNinja",
-      "sector": "Consumer Discretionary",
-      "cik": "0001957132"
+      "ticker": "VRT",
+      "company": "Vertiv",
+      "sector": "Industrials",
+      "cik": "0001674101"
     }
   ],
-  "already_known": 76,
-  "total_universe": 78,
+  "already_known": 78,
+  "total_universe": 80,
   "quote_checks": 8,
   "quote_failures": [
-    "RKT",
-    "SN",
-    "FERG",
-    "HONA",
-    "FLEX",
-    "MRVL",
-    "FDXF",
-    "CASY"
+    "COHR",
+    "VRT",
+    "TKO",
+    "BG",
+    "PODD",
+    "GEHC",
+    "STLD",
+    "EQT"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "RKT",
+    "SN"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
