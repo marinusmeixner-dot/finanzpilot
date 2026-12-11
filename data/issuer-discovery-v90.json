@@ -5,34 +5,28 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "COHR",
-      "company": "Coherent Corp.",
-      "sector": "Information Technology",
-      "cik": "0000820318"
+      "ticker": "CASY",
+      "company": "Casey's",
+      "sector": "Consumer Staples",
+      "cik": "0000726958"
     },
     {
-      "ticker": "VRT",
-      "company": "Vertiv",
-      "sector": "Industrials",
-      "cik": "0001674101"
+      "ticker": "PCG",
+      "company": "PG&E Corporation",
+      "sector": "Utilities",
+      "cik": "0001004980"
     }
   ],
-  "already_known": 78,
-  "total_universe": 80,
-  "quote_checks": 8,
+  "already_known": 80,
+  "total_universe": 82,
+  "quote_checks": 2,
   "quote_failures": [
-    "COHR",
-    "VRT",
-    "TKO",
-    "BG",
-    "PODD",
-    "GEHC",
-    "STLD",
-    "EQT"
+    "CASY",
+    "PCG"
   ],
   "quote_pending_promoted": [
-    "RKT",
-    "SN"
+    "COHR",
+    "VRT"
   ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
