@@ -47,10 +47,45 @@ await api.load();
 assert.equal(api.candidates.length,radar.total_issuers);
 assert.equal(api.ledger.length,ledger.events.length);
 const list=api.dashboard();
-assert(list.includes('Neue Aktien entdecken')&&list.includes('Apple'));
+assert(list.includes('Neue Aktien entdecken'));
+const dashboardIds=markup=>[...markup.matchAll(/data-fp86-open="([^"]+)"/g)].map(m=>m[1]);
+const rankedDashboardIds=source=>{
+ const selected=new Set(source.front_page_candidate_ids);
+ return source.candidates.filter(c=>selected.has(c.id)&&c.lifecycle!=='archived').slice(0,50).map(c=>c.id);
+};
+assert.deepEqual(dashboardIds(list),rankedDashboardIds(radar),'Radar dashboard must show the live selection in ranking order');
 assert(list.includes(String(radar.total_issuers)));
 assert(list.includes('Recherche-Chancen')&&list.includes('Alle Unternehmen')&&list.includes('Archiv'));
-assert(list.includes('Warum jetzt prüfen?')&&list.includes('Beleg der redaktionellen Meldung'),'Idea cards must show a dated editorial catalyst and real source link');
+// Exercise a ranking without Apple and verify the source link independently of live editorial data.
+const alternateRadar=structuredClone(radar);
+alternateRadar.front_page_candidate_ids=alternateRadar.front_page_candidate_ids.filter(id=>id!=='apple');
+if(!rankedDashboardIds(alternateRadar).length){
+ const eligible=alternateRadar.candidates.find(c=>c.id!=='apple'&&c.lifecycle!=='archived');
+ assert(eligible,'Regression data needs a non-Apple candidate');
+ alternateRadar.front_page_candidate_ids=[eligible.id];
+}
+const alternateIds=rankedDashboardIds(alternateRadar);
+const linked=alternateRadar.candidates.find(c=>c.id===alternateIds[0]);
+const fixtureSource='https://example.org/issuer-filing';
+linked.editorial_evidence={title:'Synthetic issuer filing',date:'2026-12-10',url:fixtureSource};
+linked.editorial_age_days=0;
+const alternateWindow={addEventListener(){}};
+const alternateContext=vm.createContext({
+ window:alternateWindow,document:{readyState:'loading',addEventListener(){}},localStorage,
+ fetch:async url=>({ok:true,json:async()=>String(url).includes('thesis-ledger')?ledger:alternateRadar}),
+ Set,Map,Date,Intl,Math,Array,Number,String,URL,Promise,console
+});
+vm.runInContext(read('market-radar-v86.js'),alternateContext,{filename:'market-radar-v86.js'});
+const alternateApi=alternateWindow.FinanzPilotRadar;
+await alternateApi.load();
+const alternateList=alternateApi.dashboard();
+assert.deepEqual(dashboardIds(alternateList),alternateIds);
+assert(!dashboardIds(alternateList).includes('apple'),'The dashboard must not force Apple into the ranking');
+const linkedCard=[...alternateList.matchAll(/<article class="fp86-card">[\s\S]*?<\/article>/g)]
+ .map(m=>m[0]).find(card=>dashboardIds(card).includes(linked.id));
+assert(linkedCard?.includes('Warum jetzt prüfen?')&&linkedCard.includes('2026-12-10')&&
+ linkedCard.includes('Beleg der redaktionellen Meldung')&&linkedCard.includes('href="'+fixtureSource+'"'),
+ 'A ranked idea with fresh editorial evidence must show its date and source link');
 assert(list.includes('noch kein')||list.includes('noch keine')||list.includes('nicht belegt')||list.includes('Unternehmens-Katalysator'),'Source-gapped research candidates must remain distinguishable');
 assert(list.includes('keine günstige Bewertung')||list.includes('keine geprüfte Unterbewertung'));
 const fresh=api.candidateDetail('basf');
@@ -86,4 +121,4 @@ assert(JSON.parse(localStorage.getItem('fp86_tracked_v1')).includes('apple'));
 theses.onClick();ideas.onClick();
 assert(events.includes('route:theses')&&events.includes('route:marketideas'));
 assert(api.candidateDetail('unknown').includes('nicht gefunden'));
-console.log('V86 PASS: 55+ issuer dynamic discovery, newly discovered BASF and promoted Apple, audited data boundaries, benchmark comparisons, tracker and native navigation.');
+console.log('V86 PASS: 55+ issuer dynamic discovery, dynamic selections with or without Apple, audited data boundaries, benchmark comparisons, tracker and native navigation.');
