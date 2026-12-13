@@ -1,34 +1,38 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-12",
+  "last_checked_date": "2026-12-13",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "PKG",
-      "company": "Packaging Corporation of America",
-      "sector": "Materials",
-      "cik": "0000075677"
+      "ticker": "CPT",
+      "company": "Camden Property Trust",
+      "sector": "Real Estate",
+      "cik": "0000906345"
     },
     {
-      "ticker": "BKR",
-      "company": "Baker Hughes",
-      "sector": "Energy",
-      "cik": "0001701605"
+      "ticker": "FERG",
+      "company": "Ferguson Enterprises",
+      "sector": "Industrials",
+      "cik": "0002011641"
     }
   ],
-  "already_known": 84,
-  "total_universe": 86,
-  "quote_checks": 2,
+  "already_known": 86,
+  "total_universe": 88,
+  "quote_checks": 8,
   "quote_failures": [
-    "PKG",
-    "BKR"
+    "CPT",
+    "FERG",
+    "FLEX",
+    "MRVL",
+    "LITE",
+    "CIEN",
+    "SNDK",
+    "Q"
   ],
   "quote_pending_promoted": [
-    "CASY",
-    "PCG",
-    "TKO",
-    "PODD"
+    "PKG",
+    "BKR"
   ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
