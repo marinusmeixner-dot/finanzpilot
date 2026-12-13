@@ -5,38 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "CPT",
-      "company": "Camden Property Trust",
-      "sector": "Real Estate",
-      "cik": "0000906345"
+      "ticker": "XYZ",
+      "company": "Block, Inc.",
+      "sector": "Financials",
+      "cik": "0001512673"
     },
     {
-      "ticker": "FERG",
-      "company": "Ferguson Enterprises",
-      "sector": "Industrials",
-      "cik": "0002011641"
+      "ticker": "DDOG",
+      "company": "Datadog",
+      "sector": "Information Technology",
+      "cik": "0001561550"
     }
   ],
-  "already_known": 86,
-  "total_universe": 88,
-  "quote_checks": 8,
+  "already_known": 88,
+  "total_universe": 90,
+  "quote_checks": 2,
   "quote_failures": [
-    "CPT",
-    "FERG",
-    "FLEX",
-    "MRVL",
-    "LITE",
-    "CIEN",
-    "SNDK",
-    "Q"
+    "XYZ",
+    "DDOG"
   ],
-  "quote_pending_promoted": [
-    "PKG",
-    "BKR"
-  ],
+  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
-  "total_quote_pending": 2,
+  "total_quote_pending": 4,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
