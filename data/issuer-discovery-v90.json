@@ -1,22 +1,39 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-13",
+  "last_checked_date": "2026-12-14",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [],
-  "already_known": 90,
-  "total_universe": 90,
-  "quote_checks": 0,
-  "quote_failures": [],
-  "quote_pending_promoted": [
-    "CPT",
-    "FERG",
-    "XYZ",
-    "DDOG"
+  "new_companies": [
+    {
+      "ticker": "DECK",
+      "company": "Deckers Brands",
+      "sector": "Consumer Discretionary",
+      "cik": "0000910521"
+    },
+    {
+      "ticker": "BG",
+      "company": "Bunge Global",
+      "sector": "Consumer Staples",
+      "cik": "0001996862"
+    }
   ],
+  "already_known": 90,
+  "total_universe": 92,
+  "quote_checks": 8,
+  "quote_failures": [
+    "DECK",
+    "BG",
+    "GEHC",
+    "STLD",
+    "EQT",
+    "CEG",
+    "MRNA",
+    "CRL"
+  ],
+  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 0,
-  "total_quote_pending": 0,
+  "quote_pending_added": 2,
+  "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
