@@ -4,8 +4,8 @@
   "methodology_version": 1,
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
-  "total_issuers": 99,
-  "with_price_history": 97,
+  "total_issuers": 101,
+  "with_price_history": 99,
   "research_priority_count": 1,
   "missing_quote_count": 2,
   "front_page_candidate_ids": [
@@ -13,14 +13,14 @@
     "costco",
     "walmart",
     "mastercard",
+    "index-lyv",
     "munichre",
     "visa",
     "lilly",
     "profile-eoan-de",
     "index-tko",
     "index-ferg",
-    "bayer",
-    "index-rkt"
+    "bayer"
   ],
   "benchmark_universe": [
     {
@@ -32,7 +32,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-11",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -44,7 +44,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-11",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -56,7 +56,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-11",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -68,7 +68,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-11",
-      "sessions": 253,
+      "sessions": 251,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -80,7 +80,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-11",
-      "sessions": 254,
+      "sessions": 252,
       "source": "Yahoo Finance (über yfinance)"
     }
   ],
@@ -101,7 +101,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 0.175,
         "return_21d_pct": -1.69,
         "return_63d_pct": 38.89,
@@ -178,7 +178,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 1048.88,
         "return_21d_pct": -0.85,
         "return_63d_pct": 17.52,
@@ -186,7 +186,7 @@
         "benchmark_63d_pct": -7.72,
         "relative_63d_pp": 25.24,
         "ma50": 1015.6054,
-        "ma200": 958.1785,
+        "ma200": 958.1784,
         "above_ma50": true,
         "above_ma200": true,
         "drawdown_from_252d_high_pct": -5.08,
@@ -257,7 +257,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 124.17,
         "return_21d_pct": -1.0,
         "return_63d_pct": 14.06,
@@ -336,7 +336,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 661.33,
         "return_21d_pct": 0.09,
         "return_63d_pct": 15.3,
@@ -400,6 +400,85 @@
       }
     },
     {
+      "id": "index-lyv",
+      "ticker": "LYV",
+      "company": "Live Nation Entertainment",
+      "sector": "Communication Services",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 77,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-11",
+        "sessions": 250,
+        "adjusted_close": 195.93,
+        "return_21d_pct": 8.75,
+        "return_63d_pct": 14.25,
+        "return_126d_pct": 13.58,
+        "benchmark_63d_pct": -7.72,
+        "relative_63d_pp": 21.97,
+        "ma50": 178.7172,
+        "ma200": 171.6319,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": 0.0,
+        "volatility_21d_annualized_pct": 23.0,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.72,
+          "excess_return_pp": 21.97,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -7.08,
+          "excess_return_pp": 21.33,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -9.58,
+          "excess_return_pp": 23.83,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-14",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-11",
+        "last_session": "2026-12-11",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "munichre",
       "ticker": "MUV2.DE",
       "company": "Munich Re",
@@ -415,7 +494,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 577.8,
         "return_21d_pct": -1.37,
         "return_63d_pct": 12.68,
@@ -485,7 +564,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 429.4,
         "return_21d_pct": 0.9,
         "return_63d_pct": 14.63,
@@ -564,7 +643,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 1374.86,
         "return_21d_pct": -4.23,
         "return_63d_pct": 20.93,
@@ -643,7 +722,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 19.245,
         "return_21d_pct": 0.5,
         "return_63d_pct": 10.7,
@@ -720,7 +799,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 214.55,
         "return_21d_pct": 7.54,
         "return_63d_pct": 11.21,
@@ -799,7 +878,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 248.33,
         "return_21d_pct": -5.77,
         "return_63d_pct": 12.11,
@@ -878,7 +957,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 53.36,
         "return_21d_pct": -5.66,
         "return_63d_pct": 9.55,
@@ -955,7 +1034,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 15.54,
         "return_21d_pct": 7.62,
         "return_63d_pct": 15.62,
@@ -1034,7 +1113,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 241.23,
         "return_21d_pct": 6.3,
         "return_63d_pct": 42.22,
@@ -1113,7 +1192,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 77.97,
         "return_21d_pct": 5.55,
         "return_63d_pct": 10.02,
@@ -1192,7 +1271,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 451.9,
         "return_21d_pct": -4.34,
         "return_63d_pct": 1.64,
@@ -1262,7 +1341,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 448.53,
         "return_21d_pct": 10.81,
         "return_63d_pct": 34.19,
@@ -1341,7 +1420,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 439.82,
         "return_21d_pct": 31.5,
         "return_63d_pct": 17.62,
@@ -1420,7 +1499,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 129.74,
         "return_21d_pct": -5.91,
         "return_63d_pct": -0.31,
@@ -1499,7 +1578,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 687.34,
         "return_21d_pct": 9.32,
         "return_63d_pct": 3.35,
@@ -1516,7 +1595,11 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-a4a59a45edfbf91c14",
+        "date": "2026-12-14",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -1578,7 +1661,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 256,
+        "sessions": 254,
         "adjusted_close": 202.6,
         "return_21d_pct": -2.71,
         "return_63d_pct": 4.0,
@@ -1648,7 +1731,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 739.94,
         "return_21d_pct": 3.62,
         "return_63d_pct": 19.15,
@@ -1727,7 +1810,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 58.36,
         "return_21d_pct": -1.49,
         "return_63d_pct": 0.14,
@@ -1804,7 +1887,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 27.24,
         "return_21d_pct": 1.34,
         "return_63d_pct": -0.16,
@@ -1883,7 +1966,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 13.59,
         "return_21d_pct": 3.74,
         "return_63d_pct": 0.34,
@@ -1962,7 +2045,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 338.65,
         "return_21d_pct": -4.7,
         "return_63d_pct": 1.75,
@@ -2048,7 +2131,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 240.99,
         "return_21d_pct": -4.75,
         "return_63d_pct": 3.98,
@@ -2112,6 +2195,85 @@
       }
     },
     {
+      "id": "index-wst",
+      "ticker": "WST",
+      "company": "West Pharmaceutical Services",
+      "sector": "Health Care",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 51,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-11",
+        "sessions": 250,
+        "adjusted_close": 366.52,
+        "return_21d_pct": -11.22,
+        "return_63d_pct": 3.25,
+        "return_126d_pct": 11.61,
+        "benchmark_63d_pct": -7.72,
+        "relative_63d_pp": 10.97,
+        "ma50": 387.1658,
+        "ma200": 334.0669,
+        "above_ma50": false,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -12.27,
+        "volatility_21d_annualized_pct": 28.5,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.72,
+          "excess_return_pp": 10.97,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -7.08,
+          "excess_return_pp": 10.33,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -9.58,
+          "excess_return_pp": 12.83,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-14",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-11",
+        "last_session": "2026-12-11",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-crh",
       "ticker": "CRH",
       "company": "CRH plc",
@@ -2127,7 +2289,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 90.43,
         "return_21d_pct": -5.66,
         "return_63d_pct": 2.05,
@@ -2213,7 +2375,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 32.58,
         "return_21d_pct": 7.63,
         "return_63d_pct": 3.36,
@@ -2224,7 +2386,7 @@
         "ma200": 33.3041,
         "above_ma50": true,
         "above_ma200": false,
-        "drawdown_from_252d_high_pct": -52.25,
+        "drawdown_from_252d_high_pct": -51.99,
         "volatility_21d_annualized_pct": 52.7,
         "currency": "USD"
       },
@@ -2292,7 +2454,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 27.25,
         "return_21d_pct": -2.15,
         "return_63d_pct": -0.04,
@@ -2378,7 +2540,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 258.48,
         "return_21d_pct": -7.36,
         "return_63d_pct": -2.46,
@@ -2457,7 +2619,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 290.82,
         "return_21d_pct": -0.33,
         "return_63d_pct": 1.65,
@@ -2536,7 +2698,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 350.8,
         "return_21d_pct": 1.62,
         "return_63d_pct": 1.95,
@@ -2615,7 +2777,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 94.14,
         "return_21d_pct": -7.89,
         "return_63d_pct": 0.27,
@@ -2694,7 +2856,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 105.23,
         "return_21d_pct": -1.19,
         "return_63d_pct": 12.21,
@@ -2773,7 +2935,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 264.62,
         "return_21d_pct": -13.17,
         "return_63d_pct": -0.4,
@@ -2852,7 +3014,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 252.39,
         "return_21d_pct": -5.18,
         "return_63d_pct": -0.45,
@@ -2938,7 +3100,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 195.5,
         "return_21d_pct": 7.27,
         "return_63d_pct": 4.85,
@@ -3017,7 +3179,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 83.65,
         "return_21d_pct": -5.61,
         "return_63d_pct": -6.87,
@@ -3096,7 +3258,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 26.96,
         "return_21d_pct": 1.66,
         "return_63d_pct": -6.71,
@@ -3170,7 +3332,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 179.83,
         "return_21d_pct": 4.31,
         "return_63d_pct": 3.76,
@@ -3249,7 +3411,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 255.83,
         "return_21d_pct": 9.09,
         "return_63d_pct": -4.0,
@@ -3328,7 +3490,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 164.54,
         "return_21d_pct": -5.71,
         "return_63d_pct": 1.08,
@@ -3345,11 +3507,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-940786033e4ce24a50",
-        "date": "2026-12-10",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -3411,7 +3569,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 629.22,
         "return_21d_pct": -9.04,
         "return_63d_pct": -7.45,
@@ -3490,7 +3648,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 57.4,
         "return_21d_pct": 0.38,
         "return_63d_pct": -8.69,
@@ -3567,7 +3725,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 231.4,
         "return_21d_pct": 1.02,
         "return_63d_pct": -1.69,
@@ -3646,7 +3804,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 198.65,
         "return_21d_pct": -6.71,
         "return_63d_pct": -4.59,
@@ -3725,7 +3883,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 183.12,
         "return_21d_pct": -13.85,
         "return_63d_pct": -2.12,
@@ -3795,7 +3953,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 18.31,
         "return_21d_pct": -12.81,
         "return_63d_pct": 4.99,
@@ -3872,7 +4030,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 80.04,
         "return_21d_pct": -6.24,
         "return_63d_pct": -1.23,
@@ -3889,11 +4047,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-940786033e4ce24a50",
-        "date": "2026-12-10",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -3955,7 +4109,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 74.63,
         "return_21d_pct": -12.94,
         "return_63d_pct": -6.11,
@@ -4034,7 +4188,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 23.84,
         "return_21d_pct": -4.41,
         "return_63d_pct": -2.97,
@@ -4113,7 +4267,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 96.65,
         "return_21d_pct": -2.46,
         "return_63d_pct": -5.9,
@@ -4192,7 +4346,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 260.1,
         "return_21d_pct": -7.67,
         "return_63d_pct": 0.5,
@@ -4269,7 +4423,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 134.8,
         "return_21d_pct": -10.15,
         "return_63d_pct": -2.18,
@@ -4348,7 +4502,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 439.91,
         "return_21d_pct": -15.42,
         "return_63d_pct": -12.79,
@@ -4434,7 +4588,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 256,
+        "sessions": 254,
         "adjusted_close": 388.0,
         "return_21d_pct": -2.78,
         "return_63d_pct": -3.19,
@@ -4504,7 +4658,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 49.275,
         "return_21d_pct": -9.5,
         "return_63d_pct": -4.95,
@@ -4581,7 +4735,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 302.9,
         "return_21d_pct": -11.79,
         "return_63d_pct": -13.06,
@@ -4598,7 +4752,11 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-cfc6911a48337aa647",
+        "date": "2026-12-14",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -4660,7 +4818,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 25.61,
         "return_21d_pct": -20.37,
         "return_63d_pct": -10.35,
@@ -4739,7 +4897,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 81.61,
         "return_21d_pct": -7.32,
         "return_63d_pct": -12.05,
@@ -4756,11 +4914,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-940786033e4ce24a50",
-        "date": "2026-12-10",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -4822,7 +4976,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 349.17,
         "return_21d_pct": -10.66,
         "return_63d_pct": -2.73,
@@ -4901,7 +5055,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 75.66,
         "return_21d_pct": -14.39,
         "return_63d_pct": -6.06,
@@ -4952,7 +5106,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-14",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-12-11",
@@ -4980,7 +5134,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 60.37,
         "return_21d_pct": -14.59,
         "return_63d_pct": -16.88,
@@ -5059,7 +5213,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 39.52,
         "return_21d_pct": -9.29,
         "return_63d_pct": -8.71,
@@ -5138,7 +5292,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 123.02,
         "return_21d_pct": -7.17,
         "return_63d_pct": -7.5,
@@ -5162,11 +5316,7 @@
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
       "editorial_age_days": 33,
-      "unverified_discovery_hint": {
-        "id": "rss-940786033e4ce24a50",
-        "date": "2026-12-10",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "VWCE",
@@ -5219,7 +5369,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 341.69,
         "return_21d_pct": -14.65,
         "return_63d_pct": -10.34,
@@ -5298,7 +5448,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 46.39,
         "return_21d_pct": -6.11,
         "return_63d_pct": -17.91,
@@ -5377,7 +5527,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 125.45,
         "return_21d_pct": -5.99,
         "return_63d_pct": -10.71,
@@ -5456,7 +5606,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 77.12,
         "return_21d_pct": -6.33,
         "return_63d_pct": -14.86,
@@ -5535,7 +5685,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 172.37,
         "return_21d_pct": -3.3,
         "return_63d_pct": -15.31,
@@ -5614,7 +5764,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 420.28,
         "return_21d_pct": -23.99,
         "return_63d_pct": -14.82,
@@ -5693,7 +5843,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 207.89,
         "return_21d_pct": -12.5,
         "return_63d_pct": -21.73,
@@ -5772,7 +5922,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 127.53,
         "return_21d_pct": -26.48,
         "return_63d_pct": -39.45,
@@ -5858,7 +6008,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 811.0,
         "return_21d_pct": 4.97,
         "return_63d_pct": -21.15,
@@ -5928,7 +6078,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 254.99,
         "return_21d_pct": -9.19,
         "return_63d_pct": -30.03,
@@ -6007,7 +6157,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 320.37,
         "return_21d_pct": -11.16,
         "return_63d_pct": -18.26,
@@ -6086,7 +6236,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 30.44,
         "return_21d_pct": -10.21,
         "return_63d_pct": -26.46,
@@ -6156,7 +6306,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 94.78,
         "return_21d_pct": -10.3,
         "return_63d_pct": -41.63,
@@ -6242,7 +6392,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 268.85,
         "return_21d_pct": -8.31,
         "return_63d_pct": -22.99,
@@ -6328,7 +6478,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 87.86,
         "return_21d_pct": -11.74,
         "return_63d_pct": -27.0,
@@ -6379,7 +6529,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-14",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-12-11",
@@ -6407,7 +6557,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 5.07,
         "return_21d_pct": -9.14,
         "return_63d_pct": -25.22,
@@ -6484,7 +6634,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 29.19,
         "return_21d_pct": -13.41,
         "return_63d_pct": -12.26,
@@ -6554,7 +6704,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 256,
+        "sessions": 254,
         "adjusted_close": 1214.8001,
         "return_21d_pct": -11.77,
         "return_63d_pct": -11.78,
@@ -6624,7 +6774,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 164.55,
         "return_21d_pct": -24.52,
         "return_63d_pct": -36.46,
@@ -6703,7 +6853,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 330.97,
         "return_21d_pct": -19.68,
         "return_63d_pct": -20.36,
@@ -6782,7 +6932,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 182.39,
         "return_21d_pct": -30.41,
         "return_63d_pct": -20.26,
@@ -6861,7 +7011,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 530.0,
         "return_21d_pct": -11.9,
         "return_63d_pct": -32.24,
@@ -6940,7 +7090,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 46.76,
         "return_21d_pct": -9.42,
         "return_63d_pct": -21.79,
@@ -7019,7 +7169,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 684.93,
         "return_21d_pct": -15.26,
         "return_63d_pct": -21.66,
@@ -7098,7 +7248,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 309.87,
         "return_21d_pct": -21.45,
         "return_63d_pct": -26.84,
@@ -7177,7 +7327,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 175.94,
         "return_21d_pct": -16.01,
         "return_63d_pct": -31.55,
@@ -7194,11 +7344,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-940786033e4ce24a50",
-        "date": "2026-12-10",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -7260,7 +7406,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 165.35,
         "return_21d_pct": -10.32,
         "return_63d_pct": -28.12,
@@ -7339,7 +7485,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 45.415,
         "return_21d_pct": -12.85,
         "return_63d_pct": -16.41,
@@ -7409,7 +7555,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 97.18,
         "return_21d_pct": -24.3,
         "return_63d_pct": -32.63,
@@ -7488,7 +7634,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 67.13,
         "return_21d_pct": -20.63,
         "return_63d_pct": -41.28,
@@ -7505,11 +7651,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-ac588eb58f9c8ff080",
-        "date": "2026-12-10",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -7571,7 +7713,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 165.49,
         "return_21d_pct": -24.6,
         "return_63d_pct": -28.63,
@@ -7650,7 +7792,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-11",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 172.29,
         "return_21d_pct": -16.53,
         "return_63d_pct": -27.38,
