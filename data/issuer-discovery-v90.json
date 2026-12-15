@@ -5,38 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "STLD",
-      "company": "Steel Dynamics",
-      "sector": "Materials",
-      "cik": "0001022671"
+      "ticker": "MAA",
+      "company": "Mid-America Apartment Communities",
+      "sector": "Real Estate",
+      "cik": "0000912595"
     },
     {
-      "ticker": "EQT",
-      "company": "EQT Corporation",
-      "sector": "Energy",
-      "cik": "0000033213"
+      "ticker": "D",
+      "company": "Dominion Energy",
+      "sector": "Utilities",
+      "cik": "0000715957"
     }
   ],
-  "already_known": 94,
-  "total_universe": 96,
-  "quote_checks": 8,
+  "already_known": 96,
+  "total_universe": 98,
+  "quote_checks": 2,
   "quote_failures": [
-    "STLD",
-    "EQT",
-    "CEG",
-    "EVRG",
-    "SBAC",
-    "ARE",
-    "SRE",
-    "REG"
+    "MAA",
+    "D"
   ],
-  "quote_pending_promoted": [
-    "WST",
-    "LYV"
-  ],
+  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
-  "total_quote_pending": 2,
+  "total_quote_pending": 4,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
