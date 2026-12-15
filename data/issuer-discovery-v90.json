@@ -1,32 +1,38 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-14",
+  "last_checked_date": "2026-12-15",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "WST",
-      "company": "West Pharmaceutical Services",
-      "sector": "Health Care",
-      "cik": "0000105770"
+      "ticker": "STLD",
+      "company": "Steel Dynamics",
+      "sector": "Materials",
+      "cik": "0001022671"
     },
     {
-      "ticker": "LYV",
-      "company": "Live Nation Entertainment",
-      "sector": "Communication Services",
-      "cik": "0001335258"
+      "ticker": "EQT",
+      "company": "EQT Corporation",
+      "sector": "Energy",
+      "cik": "0000033213"
     }
   ],
-  "already_known": 92,
-  "total_universe": 94,
-  "quote_checks": 2,
+  "already_known": 94,
+  "total_universe": 96,
+  "quote_checks": 8,
   "quote_failures": [
-    "WST",
-    "LYV"
+    "STLD",
+    "EQT",
+    "CEG",
+    "EVRG",
+    "SBAC",
+    "ARE",
+    "SRE",
+    "REG"
   ],
   "quote_pending_promoted": [
-    "DECK",
-    "BG"
+    "WST",
+    "LYV"
   ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
