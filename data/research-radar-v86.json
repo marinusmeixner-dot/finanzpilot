@@ -4,8 +4,8 @@
   "methodology_version": 1,
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
-  "total_issuers": 107,
-  "with_price_history": 104,
+  "total_issuers": 109,
+  "with_price_history": 106,
   "research_priority_count": 1,
   "missing_quote_count": 3,
   "front_page_candidate_ids": [
@@ -68,7 +68,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-14",
-      "sessions": 252,
+      "sessions": 251,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -80,7 +80,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-14",
-      "sessions": 253,
+      "sessions": 252,
       "source": "Yahoo Finance (über yfinance)"
     }
   ],
@@ -101,7 +101,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 0.172,
         "return_21d_pct": 0.0,
         "return_63d_pct": 32.31,
@@ -186,7 +186,7 @@
         "benchmark_63d_pct": -8.35,
         "relative_63d_pp": 26.76,
         "ma50": 1018.4531,
-        "ma200": 958.4676,
+        "ma200": 958.4675,
         "above_ma50": true,
         "above_ma200": true,
         "drawdown_from_252d_high_pct": -6.2,
@@ -494,7 +494,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 572.8,
         "return_21d_pct": -3.11,
         "return_63d_pct": 11.96,
@@ -801,7 +801,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 55.94,
         "return_21d_pct": -1.03,
         "return_63d_pct": 14.21,
@@ -957,7 +957,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 18.895,
         "return_21d_pct": -2.95,
         "return_63d_pct": 6.96,
@@ -1429,7 +1429,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 453.3,
         "return_21d_pct": -5.01,
         "return_63d_pct": 0.91,
@@ -1657,7 +1657,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 255,
+        "sessions": 254,
         "adjusted_close": 200.5,
         "return_21d_pct": -2.98,
         "return_63d_pct": 2.15,
@@ -1727,7 +1727,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 58.8,
         "return_21d_pct": -1.31,
         "return_63d_pct": -1.87,
@@ -1812,7 +1812,7 @@
         "benchmark_63d_pct": -8.35,
         "relative_63d_pp": 6.85,
         "ma50": 652.6332,
-        "ma200": 626.4387,
+        "ma200": 626.4388,
         "above_ma50": true,
         "above_ma200": true,
         "drawdown_from_252d_high_pct": -15.17,
@@ -2025,6 +2025,85 @@
         "adjusted_return_pct": 1.07,
         "benchmark_return_pct": -4.84,
         "relative_to_benchmark_pp": 5.91,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
+      "id": "index-gehc",
+      "ticker": "GEHC",
+      "company": "GE HealthCare",
+      "sector": "Health Care",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 56,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-14",
+        "sessions": 250,
+        "adjusted_close": 76.54,
+        "return_21d_pct": -6.48,
+        "return_63d_pct": 19.53,
+        "return_126d_pct": 18.32,
+        "benchmark_63d_pct": -8.35,
+        "relative_63d_pp": 27.88,
+        "ma50": 77.2152,
+        "ma200": 69.9204,
+        "above_ma50": false,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -13.01,
+        "volatility_21d_annualized_pct": 25.6,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -8.35,
+          "excess_return_pp": 27.88,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -7.69,
+          "excess_return_pp": 27.22,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -10.23,
+          "excess_return_pp": 29.76,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-16",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-14",
+        "last_session": "2026-12-14",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -2935,7 +3014,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 27.18,
         "return_21d_pct": 2.18,
         "return_63d_pct": -5.76,
@@ -3321,7 +3400,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 58.94,
         "return_21d_pct": 2.47,
         "return_63d_pct": -5.15,
@@ -3635,7 +3714,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 184.02,
         "return_21d_pct": -13.79,
         "return_63d_pct": -1.36,
@@ -3863,7 +3942,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 18.41,
         "return_21d_pct": -13.65,
         "return_63d_pct": 4.78,
@@ -4256,7 +4335,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 259.95,
         "return_21d_pct": -6.96,
         "return_63d_pct": -0.21,
@@ -4821,7 +4900,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 49.49,
         "return_21d_pct": -8.81,
         "return_63d_pct": -5.06,
@@ -4977,7 +5056,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 255,
+        "sessions": 254,
         "adjusted_close": 380.55,
         "return_21d_pct": -4.35,
         "return_63d_pct": -6.09,
@@ -5185,6 +5264,85 @@
         "adjusted_return_pct": -3.44,
         "benchmark_return_pct": -4.84,
         "relative_to_benchmark_pp": 1.4,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
+      "id": "index-bx",
+      "ticker": "BX",
+      "company": "Blackstone Inc.",
+      "sector": "Financials",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 19,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-14",
+        "sessions": 250,
+        "adjusted_close": 110.78,
+        "return_21d_pct": -6.55,
+        "return_63d_pct": -11.73,
+        "return_126d_pct": -9.35,
+        "benchmark_63d_pct": -8.35,
+        "relative_63d_pp": -3.38,
+        "ma50": 116.2716,
+        "ma200": 119.7164,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -29.45,
+        "volatility_21d_annualized_pct": 37.2,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -8.35,
+          "excess_return_pp": -3.38,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -7.69,
+          "excess_return_pp": -4.04,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -10.23,
+          "excess_return_pp": -1.5,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-16",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-14",
+        "last_session": "2026-12-14",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -5920,7 +6078,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 124.82,
         "return_21d_pct": -4.92,
         "return_63d_pct": -8.97,
@@ -6241,7 +6399,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 801.4,
         "return_21d_pct": 4.69,
         "return_63d_pct": -20.89,
@@ -6555,7 +6713,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 30.44,
         "return_21d_pct": -9.05,
         "return_63d_pct": -26.84,
@@ -6952,7 +7110,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 255,
+        "sessions": 254,
         "adjusted_close": 1214.6,
         "return_21d_pct": -9.28,
         "return_63d_pct": -12.89,
@@ -7180,7 +7338,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 5.17,
         "return_21d_pct": -6.68,
         "return_63d_pct": -24.64,
@@ -7336,7 +7494,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 28.96,
         "return_21d_pct": -9.89,
         "return_63d_pct": -15.17,
@@ -7852,7 +8010,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-16",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-12-14",
@@ -7880,7 +8038,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-14",
-        "sessions": 253,
+        "sessions": 252,
         "adjusted_close": 44.895,
         "return_21d_pct": -9.98,
         "return_63d_pct": -18.37,
@@ -8303,7 +8461,7 @@
       "sector": "Industrials",
       "country": "US",
       "currency": "USD",
-      "origin": "secondary_index_quote_pending",
+      "origin": "secondary_index_quote_crosscheck",
       "curated_id": null,
       "has_curated_dossier": false,
       "lifecycle": "active",
@@ -8323,7 +8481,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-16",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": null
     },

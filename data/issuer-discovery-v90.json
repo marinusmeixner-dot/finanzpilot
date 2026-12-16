@@ -5,36 +5,28 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "HONA",
-      "company": "Honeywell Aerospace",
-      "sector": "Industrials",
-      "cik": "0002089271"
+      "ticker": "BX",
+      "company": "Blackstone Inc.",
+      "sector": "Financials",
+      "cik": "0001393818"
     },
     {
-      "ticker": "FLEX",
-      "company": "Flex Ltd.",
-      "sector": "Information Technology",
-      "cik": "0000866374"
+      "ticker": "GEHC",
+      "company": "GE HealthCare",
+      "sector": "Health Care",
+      "cik": "0001932393"
     }
   ],
-  "already_known": 98,
-  "total_universe": 100,
-  "quote_checks": 8,
+  "already_known": 100,
+  "total_universe": 102,
+  "quote_checks": 2,
   "quote_failures": [
-    "HONA",
-    "FLEX",
-    "COIN",
-    "APO",
-    "ERIE",
-    "KKR",
-    "LULU",
-    "ABNB"
+    "BX",
+    "GEHC"
   ],
   "quote_pending_promoted": [
-    "STLD",
-    "EQT",
-    "MAA",
-    "D"
+    "HONA",
+    "FLEX"
   ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,

@@ -1,9 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T02:29:11.902292Z",
+  "updated_at": "2026-12-16T08:03:15.110131Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-963e2e5118a49fc6be",
+      "title": "Sparen fürs Alter: Das bietet der ETF-Markt",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
+      "published_at": "2026-12-16T07:31:18Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-7d8ee17ce324e7378f",
+      "title": "Gender Pay Gap 2026 leicht gesunken: Frauen verdienen 15 % weniger als Männer",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html",
+      "published_at": "2026-12-16T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-40558b2b72cd2e6f22",
+      "title": "Rund 12 Kilogramm weniger Haushaltsabfälle pro Kopf im Jahr 2025",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_440_321.html",
+      "published_at": "2026-12-16T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-3241fe08b9db1f353d",
+      "title": "0,6 % mehr Pensionärinnen und Pensionäre im öffentlichen Dienst im Jahr 2026",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_439_742.html",
+      "published_at": "2026-12-16T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-e6d4701e718b7d93da",
+      "title": "Marktbericht: DAX schwächer erwartet",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
+      "published_at": "2026-12-16T06:37:45Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-115bd27b5744a62702",
       "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -19,6 +64,15 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
       "published_at": "2026-12-15T19:25:23Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-fe72ea0a424513bb27",
+      "title": "Wirtschaft vor acht vom 15.12.2026",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/video/video-1701790.html",
+      "published_at": "2026-12-15T19:00:02Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
@@ -352,33 +406,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
       "published_at": "2026-12-12T11:01:59Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8b9f988013df5438d1",
-      "title": "Retouren werden zu \"Mystery Boxes\"",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/retouren-mystery-boxes-100.html",
-      "published_at": "2026-12-12T07:06:26Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-b8ab0297612f9db9f3",
-      "title": "Was der digitale Euro bringen soll",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/digitaler-euro-ezb-bezahlen-100.html",
-      "published_at": "2026-12-12T06:48:12Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-e92d8de20b740eec45",
-      "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
-      "published_at": "2026-12-12T04:00:25Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
