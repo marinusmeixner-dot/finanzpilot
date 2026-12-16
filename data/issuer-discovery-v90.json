@@ -1,33 +1,44 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-15",
+  "last_checked_date": "2026-12-16",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "MAA",
-      "company": "Mid-America Apartment Communities",
-      "sector": "Real Estate",
-      "cik": "0000912595"
+      "ticker": "HONA",
+      "company": "Honeywell Aerospace",
+      "sector": "Industrials",
+      "cik": "0002089271"
     },
     {
-      "ticker": "D",
-      "company": "Dominion Energy",
-      "sector": "Utilities",
-      "cik": "0000715957"
+      "ticker": "FLEX",
+      "company": "Flex Ltd.",
+      "sector": "Information Technology",
+      "cik": "0000866374"
     }
   ],
-  "already_known": 96,
-  "total_universe": 98,
-  "quote_checks": 2,
+  "already_known": 98,
+  "total_universe": 100,
+  "quote_checks": 8,
   "quote_failures": [
+    "HONA",
+    "FLEX",
+    "COIN",
+    "APO",
+    "ERIE",
+    "KKR",
+    "LULU",
+    "ABNB"
+  ],
+  "quote_pending_promoted": [
+    "STLD",
+    "EQT",
     "MAA",
     "D"
   ],
-  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
-  "total_quote_pending": 4,
+  "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }

@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T16:47:38.461107Z",
+  "updated_at": "2026-12-16T02:29:11.902292Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-115bd27b5744a62702",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published_at": "2026-12-15T20:34:26Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-2948825201229bf1b7",
+      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
+      "published_at": "2026-12-15T19:25:23Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-692162ae63312790b2",
+      "title": "Marktbericht: Der Markt bleibt angeschlagen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+      "published_at": "2026-12-15T17:18:13Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-08745ceb9f380eebd7",
       "title": "Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt",
@@ -352,33 +379,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
       "published_at": "2026-12-12T04:00:25Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-e2a413a66dd919c423",
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "published_at": "2026-12-11T19:52:02Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-99357a061fbd8e61aa",
-      "title": "Wirtschaft vor acht vom 11.12.1026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1699784.html",
-      "published_at": "2026-12-11T18:58:46Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-7faf3e1221af8b34bb",
-      "title": "Marktbericht: Ist der KI-Boom zu Ende?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
-      "published_at": "2026-12-11T17:12:44Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
