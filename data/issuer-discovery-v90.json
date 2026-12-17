@@ -1,17 +1,39 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-16",
+  "last_checked_date": "2026-12-17",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [],
+  "new_companies": [
+    {
+      "ticker": "LULU",
+      "company": "Lululemon Athletica",
+      "sector": "Consumer Discretionary",
+      "cik": "0001397187"
+    },
+    {
+      "ticker": "KDP",
+      "company": "Keurig Dr Pepper",
+      "sector": "Consumer Staples",
+      "cik": "0001418135"
+    }
+  ],
   "already_known": 102,
-  "total_universe": 102,
-  "quote_checks": 0,
-  "quote_failures": [],
+  "total_universe": 104,
+  "quote_checks": 8,
+  "quote_failures": [
+    "LULU",
+    "KDP",
+    "CEG",
+    "TMUS",
+    "AMCR",
+    "FOX",
+    "FOXA",
+    "FANG"
+  ],
   "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 0,
-  "total_quote_pending": 0,
+  "quote_pending_added": 2,
+  "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
