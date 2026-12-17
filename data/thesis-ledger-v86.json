@@ -4789,6 +4789,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-4a8e48e17d5bc5a",
+      "ticker": "EVRG",
+      "company": "Evergy",
+      "date": "2026-12-16",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 80.64,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -9.35,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-73b07aab34a4a51",
+      "ticker": "TTWO",
+      "company": "Take-Two Interactive",
+      "date": "2026-12-16",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only|2026-11-20-take-two-gta6-day-one-retail-sales|active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 201.58,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -9.35,
+      "editorial_story_id": "2026-11-20-take-two-gta6-day-one-retail-sales",
+      "evidence_url": "https://ir.take2games.com/node/32701/pdf",
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }

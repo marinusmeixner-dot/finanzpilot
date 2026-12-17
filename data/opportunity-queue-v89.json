@@ -6,8 +6,8 @@
   "curated_dossiers": 10,
   "bucket_counts": {
     "review_now": 4,
-    "watch_and_verify": 104,
-    "source_gap": 5
+    "watch_and_verify": 106,
+    "source_gap": 3
   },
   "spotlight_ids": [
     "meta",
@@ -313,6 +313,44 @@
         "Unternehmensmeldung mit neuerem Geschäftsbericht und Markterwartung abgleichen",
         "Vorliegende TTM-Cashflows und Kapitalbindung auf Nachhaltigkeit testen",
         "Verwässerte Aktienzahl und aktienbasierte Vergütung je aktueller Berichtsperiode gegen SEC abgleichen"
+      ],
+      "alternatives": {
+        "peer_count": 0,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
+    {
+      "id": "index-ttwo",
+      "ticker": "TTWO",
+      "company": "Take-Two Interactive",
+      "sector": "Communication Services",
+      "bucket": "watch_and_verify",
+      "review_kind": "old_catalyst",
+      "radar_priority": "C_screen_only",
+      "decision_stage": "editorial_screen",
+      "primary_cashflow_ready": false,
+      "price_asof": "2026-12-16",
+      "evidence_date": "2026-11-20",
+      "evidence_age_days": 26,
+      "evidence_url": "https://ir.take2games.com/node/32701/pdf",
+      "evidence_title": "GTA VI erzielt 3,79 Mrd. USD Ersttagsumsatz im Handel – nicht gleich Take-Two-Umsatz",
+      "why_now": "Älterer Unternehmensanlass – nach neueren Fakten suchen",
+      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
+      "needs_before_investment": [
+        "Primärbericht/Cashflow",
+        "Aktuelle Aktienzahl und Bilanz",
+        "Nachvollziehbare künftige Cashflows",
+        "Bewertung mit Sicherheitsspanne"
+      ],
+      "next_checks": [
+        "Unternehmensmeldung mit neuerem Geschäftsbericht und Markterwartung abgleichen",
+        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
+        "Primärbericht/Cashflow"
       ],
       "alternatives": {
         "peer_count": 0,
@@ -2910,6 +2948,44 @@
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
     },
     {
+      "id": "index-evrg",
+      "ticker": "EVRG",
+      "company": "Evergy",
+      "sector": "Utilities",
+      "bucket": "watch_and_verify",
+      "review_kind": "technical_only",
+      "radar_priority": "C_screen_only",
+      "decision_stage": "technical_screen",
+      "primary_cashflow_ready": false,
+      "price_asof": "2026-12-16",
+      "evidence_date": null,
+      "evidence_age_days": null,
+      "evidence_url": null,
+      "evidence_title": null,
+      "why_now": "Reines Kurs-/Branchensignal – kein belegter Geschäftskatalysator",
+      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
+      "needs_before_investment": [
+        "Primärbericht/Cashflow",
+        "Aktuelle Aktienzahl und Bilanz",
+        "Nachvollziehbare künftige Cashflows",
+        "Bewertung mit Sicherheitsspanne"
+      ],
+      "next_checks": [
+        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
+        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
+        "Primärbericht/Cashflow"
+      ],
+      "alternatives": {
+        "peer_count": 0,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
+    {
       "id": "index-exe",
       "ticker": "EXE",
       "company": "Expand Energy",
@@ -4126,41 +4202,6 @@
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
     },
     {
-      "id": "index-ttwo",
-      "ticker": "TTWO",
-      "company": "Take-Two Interactive",
-      "sector": "Communication Services",
-      "bucket": "source_gap",
-      "review_kind": "source_gap",
-      "radar_priority": "insufficient_data",
-      "decision_stage": "editorial_screen",
-      "primary_cashflow_ready": false,
-      "price_asof": null,
-      "evidence_date": "2026-11-20",
-      "evidence_age_days": 26,
-      "evidence_url": "https://ir.take2games.com/node/32701/pdf",
-      "evidence_title": "GTA VI erzielt 3,79 Mrd. USD Ersttagsumsatz im Handel – nicht gleich Take-Two-Umsatz",
-      "why_now": "Verifizierte, ausreichend lange Kurshistorie fehlt",
-      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
-      "needs_before_investment": [
-        "Primärbericht/Cashflow",
-        "Aktuelle Aktienzahl und Bilanz",
-        "Nachvollziehbare künftige Cashflows",
-        "Bewertung mit Sicherheitsspanne"
-      ],
-      "next_checks": [
-        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
-        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
-        "Primärbericht/Cashflow"
-      ],
-      "alternatives": {
-        "peer_count": 0,
-        "etf_count": 0,
-        "benchmark_names": []
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
       "id": "profile-byw-mu",
       "ticker": "BYW.MU",
       "company": "BayWa AG",
@@ -4175,41 +4216,6 @@
       "evidence_age_days": 91,
       "evidence_url": "https://www.eqs-news.com/company/baywa-ag/news/5b74ed9f-ea7c-11e8-902f-2c44fd856d8c",
       "evidence_title": "BayWa: Warum eine Sanierungsvereinbarung noch keine abgeschlossene Rettung ist",
-      "why_now": "Verifizierte, ausreichend lange Kurshistorie fehlt",
-      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
-      "needs_before_investment": [
-        "Primärbericht/Cashflow",
-        "Aktuelle Aktienzahl und Bilanz",
-        "Nachvollziehbare künftige Cashflows",
-        "Bewertung mit Sicherheitsspanne"
-      ],
-      "next_checks": [
-        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
-        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
-        "Primärbericht/Cashflow"
-      ],
-      "alternatives": {
-        "peer_count": 0,
-        "etf_count": 0,
-        "benchmark_names": []
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
-      "id": "index-evrg",
-      "ticker": "EVRG",
-      "company": "Evergy",
-      "sector": "Utilities",
-      "bucket": "source_gap",
-      "review_kind": "source_gap",
-      "radar_priority": "insufficient_data",
-      "decision_stage": "technical_screen",
-      "primary_cashflow_ready": false,
-      "price_asof": null,
-      "evidence_date": null,
-      "evidence_age_days": null,
-      "evidence_url": null,
-      "evidence_title": null,
       "why_now": "Verifizierte, ausreichend lange Kurshistorie fehlt",
       "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
       "needs_before_investment": [
