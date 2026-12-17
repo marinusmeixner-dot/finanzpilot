@@ -1,27 +1,17 @@
 {
   "schema_version": 1,
-  "date": "2026-12-09",
-  "source_updated_at": "2026-12-09",
-  "title": "TUI-Ergebnis unter Druck, Exportdynamik schwächer",
-  "summary": "TUI meldet geringeres bereinigtes EBIT trotz stärkerer Kreuzfahrten. Deutsche Exporte sinken im Oktober zum Vormonat; SailPoint wächst bei höherem Betriebsverlust.",
-  "interpretation": "TUI: Buchungen, Kapitalbindung und Leasing getrennt prüfen. Industrie: regionaler Absatzmix entscheidet. SailPoint: Vertragswachstum muss in Cashflow münden.",
+  "date": "2026-12-17",
+  "source_updated_at": "2026-12-14",
+  "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
+  "summary": "Oracle meldet starkes Infrastrukturwachstum, zugleich einen erheblichen negativen freien Cashflow.",
+  "interpretation": "Entscheidend ist, ob langfristige Kundenverträge nach Investitionen und Finanzierung nachhaltige Mittelzuflüsse erzeugen.",
   "highlights": [
     {
-      "story_id": "2026-12-09-tui-fy26-cashflow",
-      "title": "TUI: Kreuzfahrten wachsen, Konzerngewinn sinkt",
-      "why": "Das bereinigte EBIT sank von 1.413 auf 1.279 Mio. Euro; die Prognose für FY27 liegt bei 1,3 bis 1,5 Mrd. Euro zu konstanten Wechselkursen."
-    },
-    {
-      "story_id": "2026-12-09-destatis-exports-october",
-      "title": "Deutsche Exporte sinken – Außenhandelsüberschuss schrumpft",
-      "why": "Die saisonbereinigten Warenausfuhren sanken im Oktober um 2,1 % gegenüber September, während die Einfuhren um 0,4 % zunahmen."
-    },
-    {
-      "story_id": "2026-12-08-sailpoint-q3-fy27-arr-loss",
-      "title": "SailPoint wächst mit Identitätssicherheit – operativer Verlust steigt trotzdem",
-      "why": "Im Quartal bis 31.10.2026 erreichten die annualisierten wiederkehrenden Erlöse 1,30 Mrd. USD; zugleich nahm der GAAP-Betriebsverlust zu."
+      "story_id": "2026-12-14-oracle-q2-capitalbedarf",
+      "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
+      "why": "Oracle meldet starkes Infrastrukturwachstum, zugleich einen erheblichen negativen freien Cashflow."
     }
   ],
-  "next_watch": "TUI: Kapitalflussrechnung, Leasing und Investitionen im FY26-Jahresbericht; SailPoint: Cashflow und Verwässerung; Industrie: Auftragsbestand und Auslastung.",
-  "methodology": "Originalquellen TUI 09.12.2026, Destatis 09.12.2026 und SEC Exhibit 99.1 vom 08.12.2026. Keine Anlageempfehlung."
+  "next_watch": "Oracle: Kapitalflussrechnung, Finanzierung und Auslastung neuer Kapazitäten.",
+  "methodology": "SEC Exhibit 99.1 vom 14.12.2026. Keine Anlageempfehlung."
 }

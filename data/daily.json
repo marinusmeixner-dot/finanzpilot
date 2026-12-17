@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09T20:55:47+01:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T20:55:46+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "TUI meldet rückläufiges Konzernergebnis trotz wachsender Kreuzfahrten. Die Außenhandelsdaten ergänzen die schwachen Industrieindikatoren; SailPoint wächst bei höherem Betriebsverlust.",
+  "intro": "Oracle: Cloud-Nachfrage und Investitionsbedarf im Quartalsbericht vom 14. Dezember.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-14-oracle-q2-capitalbedarf",
+      "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
+      "published": "2026-12-14",
+      "date": "2026-12-14",
+      "category": "Unternehmen",
+      "symbols": [
+        "ORCL"
+      ],
+      "source": "Oracle, SEC Exhibit 99.1, 14.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "why": "Oracle meldet starkes Infrastrukturwachstum, zugleich einen erheblichen negativen freien Cashflow.",
+      "impact": "Entscheidend ist, ob langfristige Kundenverträge nach Investitionen und Finanzierung nachhaltige Mittelzuflüsse erzeugen.",
+      "article": {
+        "lead": "Oracle (NYSE: ORCL) verdient an Datenbanksoftware, Cloud-Anwendungen und vermieteter Rechenkapazität. Der Quartalsbericht vom 14. Dezember zeigt die Spannung zwischen Nachfrage und Kapitalbedarf.",
+        "sections": [
+          {
+            "heading": "Wachstum und Geschäftsmodell",
+            "text": "Der Quartalsumsatz erreichte 22,1 Mrd. USD, davon 10 Mrd. USD Cloud-Infrastruktur. Vermietete Rechenleistung erfordert anders als reine Softwarelizenzen erhebliche Vorleistungen für Hardware, Gebäude und Energie. Vertragsvolumen ist nicht gleich bereits verdienter Umsatz."
+          },
+          {
+            "heading": "Cashflow und Finanzierung",
+            "text": "Der operative Mittelzufluss betrug 6,4 Mrd. USD, der freie Cashflow minus 24,4 Mrd. USD. Die Differenz illustriert den Investitionsbedarf. Kundenvorauszahlungen und Lieferantenfinanzierung können den zeitlichen Liquiditätsbedarf reduzieren, beseitigen aber nicht die wirtschaftlichen Kosten. Neue Aktien können den Anteil bestehender Aktionäre am künftigen Gewinn verwässern."
+          },
+          {
+            "heading": "Gegenhypothese und Risiken",
+            "text": "Die optimistische These setzt voraus, dass ausgelieferte Kapazität dauerhaft ausgelastet wird. Gegenhypothese: technische Überalterung, Energieengpässe oder schwächere Kundennachfrage drücken die Rendite auf das eingesetzte Kapital. Zu prüfen sind tatsächliche Vertragsumsetzung, Zahlungseingänge und Ersatzinvestitionen."
+          },
+          {
+            "heading": "Bewertung und Vergleich",
+            "text": "Ein Vergleich mit Microsoft oder einem breit gestreuten Welt-ETF in USD erfordert gleiche Kursstichtage und eine getrennte Betrachtung von Software- und Infrastrukturmargen. Ohne normalisierten Cashflow, Nettofinanzschulden einschließlich Leasing, verwässerte Aktienzahl und Kapitalkosten ist kein belastbarer Fair Value ableitbar."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum kann ein Unternehmen mit steigendem operativem Cashflow dennoch einen negativen freien Cashflow aufweisen? Investitionsauszahlungen können die operativen Einzahlungen übersteigen. Nächster Prüfpunkt: Kapitalflussrechnung und Fälligkeiten der Finanzierung."
+      }
+    },
     {
       "id": "2026-12-09-tui-fy26-cashflow",
       "title": "TUI: Kreuzfahrten wachsen, Konzerngewinn sinkt",
