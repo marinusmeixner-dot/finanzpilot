@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T13:30:07.170452Z",
+  "updated_at": "2026-12-17T14:26:09.198732Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-d665e77a86b653d4ce",
+      "title": "So schlagen Tages- und Festgeld die Inflation",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
+      "published_at": "2026-12-17T13:36:49Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-a92ca40a636c2a87fa",
       "title": "EZB hebt Leitzins zum dritten Mal an",
@@ -289,6 +298,15 @@
       "source": "Google News: EU/Deutschland",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlhZRmUydkZDWFhwak5DVDRiWVd3Rk9pTnlKOEcybFBsT2dDTHJMQ0NBMFNMdkgtdzBwckV1MXFYTDRoVE03cHZlTUFfSnQwSUZ0VXloZUZIbV8zRDhCVlJ0Y01mYVUybjA1NE8zRzFJRXgxSnJoc0dZTkdsd1hSM2tON2g3VnJ5VFRXc0UwN1FYVGFrcjl2ZmlJU29XT0pSM1E3QlBaVnFodWZIakZjYw?oc=5",
       "published_at": "2026-12-16T11:56:19Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-ea4aa111f246376671",
+      "title": "Gender Pay Gap 2026 leicht verringert",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-verringert-100.html",
+      "published_at": "2026-12-16T11:05:05Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
