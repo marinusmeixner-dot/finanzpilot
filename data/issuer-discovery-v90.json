@@ -8,10 +8,13 @@
   "total_universe": 106,
   "quote_checks": 0,
   "quote_failures": [],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "EVRG",
+    "TTWO"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 0,
-  "total_quote_pending": 2,
+  "total_quote_pending": 0,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }

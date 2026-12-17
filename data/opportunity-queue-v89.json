@@ -5,11 +5,12 @@
   "total_issuers": 113,
   "curated_dossiers": 10,
   "bucket_counts": {
-    "review_now": 4,
-    "watch_and_verify": 106,
+    "review_now": 5,
+    "watch_and_verify": 105,
     "source_gap": 3
   },
   "spotlight_ids": [
+    "oracle",
     "meta",
     "aixtron",
     "cgnx",
@@ -18,6 +19,44 @@
   "methodology": "Neue belegte Unternehmensanlässe (0–21 Kalendertage vor Kursstichtag) zuerst; laufende Fundamentalthesen als separate Nachprüfung; technische Signale ohne geprüften Geschäftsbeleg nur in Beobachtung. Klassifizierung auf Beleg- und Forschungsreife, nicht auf erwarteter Rendite oder Unterbewertung. Peer-/ETF-Daten nur bei identischer Vergleichswährung aus vorherigem Audit.",
   "readiness_warning": "Hier steht kein Kaufurteil. Nur Primärbericht, nachhaltiger Cashflow, Kapitalstruktur, Bewertung, Zeitstempel und Widerlegungskriterien können ein Investmenturteil rechtfertigen.",
   "candidates": [
+    {
+      "id": "oracle",
+      "ticker": "ORCL",
+      "company": "Oracle",
+      "sector": "Cloud & Software",
+      "bucket": "review_now",
+      "review_kind": "news_catalyst",
+      "radar_priority": "C_screen_only",
+      "decision_stage": "editorial_screen",
+      "primary_cashflow_ready": false,
+      "price_asof": "2026-12-16",
+      "evidence_date": "2026-12-14",
+      "evidence_age_days": 2,
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "evidence_title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
+      "why_now": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
+      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
+      "needs_before_investment": [
+        "Primärbericht/Cashflow",
+        "Aktuelle Aktienzahl und Bilanz",
+        "Nachvollziehbare künftige Cashflows",
+        "Bewertung mit Sicherheitsspanne"
+      ],
+      "next_checks": [
+        "Unternehmensmeldung mit neuerem Geschäftsbericht und Markterwartung abgleichen",
+        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
+        "Primärbericht/Cashflow"
+      ],
+      "alternatives": {
+        "peer_count": 0,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
     {
       "id": "meta",
       "ticker": "META",
@@ -3408,44 +3447,6 @@
       "ticker": "NEE",
       "company": "NextEra Energy",
       "sector": "Utilities",
-      "bucket": "watch_and_verify",
-      "review_kind": "technical_only",
-      "radar_priority": "C_screen_only",
-      "decision_stage": "technical_screen",
-      "primary_cashflow_ready": false,
-      "price_asof": "2026-12-16",
-      "evidence_date": null,
-      "evidence_age_days": null,
-      "evidence_url": null,
-      "evidence_title": null,
-      "why_now": "Reines Kurs-/Branchensignal – kein belegter Geschäftskatalysator",
-      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
-      "needs_before_investment": [
-        "Primärbericht/Cashflow",
-        "Aktuelle Aktienzahl und Bilanz",
-        "Nachvollziehbare künftige Cashflows",
-        "Bewertung mit Sicherheitsspanne"
-      ],
-      "next_checks": [
-        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
-        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
-        "Primärbericht/Cashflow"
-      ],
-      "alternatives": {
-        "peer_count": 0,
-        "etf_count": 3,
-        "benchmark_names": [
-          "iShares MSCI ACWI ETF",
-          "SPDR S&P 500 ETF"
-        ]
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
-      "id": "oracle",
-      "ticker": "ORCL",
-      "company": "Oracle",
-      "sector": "Cloud & Software",
       "bucket": "watch_and_verify",
       "review_kind": "technical_only",
       "radar_priority": "C_screen_only",

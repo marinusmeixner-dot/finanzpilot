@@ -3516,7 +3516,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-17",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-12-16",
@@ -4799,7 +4799,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-17",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-12-16",
@@ -6385,6 +6385,96 @@
         "adjusted_return_pct": -7.57,
         "benchmark_return_pct": -5.07,
         "relative_to_benchmark_pp": -2.5,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
+      "id": "oracle",
+      "ticker": "ORCL",
+      "company": "Oracle",
+      "sector": "Cloud & Software",
+      "country": "US",
+      "currency": "USD",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 12,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-16",
+        "sessions": 251,
+        "adjusted_close": 112.42,
+        "return_21d_pct": -5.6,
+        "return_63d_pct": -25.07,
+        "return_126d_pct": -38.31,
+        "benchmark_63d_pct": -9.35,
+        "relative_63d_pp": -15.72,
+        "ma50": 119.12,
+        "ma200": 148.298,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -54.37,
+        "volatility_21d_annualized_pct": 80.8,
+        "currency": "USD"
+      },
+      "editorial_evidence": {
+        "id": "2026-12-14-oracle-q2-capitalbedarf",
+        "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
+        "date": "2026-12-14",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+        "source": "Oracle, SEC Exhibit 99.1, 14.12.2026",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 3,
+      "unverified_discovery_hint": {
+        "id": "rss-6c35ef36721f42703d",
+        "date": "2026-12-14",
+        "status": "unverified_headline_only"
+      },
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -9.35,
+          "excess_return_pp": -15.72,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -8.49,
+          "excess_return_pp": -16.58,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -10.78,
+          "excess_return_pp": -14.29,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-16",
+        "adjusted_return_pct": -9.14,
+        "benchmark_return_pct": -8.73,
+        "relative_to_benchmark_pp": -0.41,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -8421,89 +8511,6 @@
         "relative_to_benchmark_pp": -5.23,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
-      "id": "oracle",
-      "ticker": "ORCL",
-      "company": "Oracle",
-      "sector": "Cloud & Software",
-      "country": "US",
-      "currency": "USD",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 0,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-16",
-        "sessions": 251,
-        "adjusted_close": 112.42,
-        "return_21d_pct": -5.6,
-        "return_63d_pct": -25.07,
-        "return_126d_pct": -38.31,
-        "benchmark_63d_pct": -9.35,
-        "relative_63d_pp": -15.72,
-        "ma50": 119.12,
-        "ma200": 148.298,
-        "above_ma50": false,
-        "above_ma200": false,
-        "drawdown_from_252d_high_pct": -54.37,
-        "volatility_21d_annualized_pct": 80.8,
-        "currency": "USD"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-6c35ef36721f42703d",
-        "date": "2026-12-14",
-        "status": "unverified_headline_only"
-      },
-      "benchmarks": [
-        {
-          "benchmark_id": "ACWI",
-          "name": "iShares MSCI ACWI ETF",
-          "ticker": "ACWI",
-          "currency": "USD",
-          "return_63d_pct": -9.35,
-          "excess_return_pp": -15.72,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "SPY",
-          "name": "SPDR S&P 500 ETF",
-          "ticker": "SPY",
-          "currency": "USD",
-          "return_63d_pct": -8.49,
-          "excess_return_pp": -16.58,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "QQQ",
-          "name": "Invesco Nasdaq-100 ETF",
-          "ticker": "QQQ",
-          "currency": "USD",
-          "return_63d_pct": -10.78,
-          "excess_return_pp": -14.29,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-16",
-        "adjusted_return_pct": -9.14,
-        "benchmark_return_pct": -8.73,
-        "relative_to_benchmark_pp": -0.41,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "iShares MSCI ACWI ETF"
       }
     },
     {
