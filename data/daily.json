@@ -1,10 +1,80 @@
 {
-  "date": "2026-12-17",
-  "updated_at": "2026-12-17T20:55:46+01:00",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T00:56:10+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Oracle: Cloud-Nachfrage und Investitionsbedarf im Quartalsbericht vom 14. Dezember.",
+  "intro": "EZB-Zinsentscheidung und Microns Quartalszahlen: Finanzierung und nachhaltige Cashflows im Fokus.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-17-ecb-rate-increase",
+      "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "Wirtschaft",
+      "symbols": [],
+      "source": "EZB, geldpolitische Beschlüsse, 17.12.2026",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "why": "Die EZB beschließt eine Erhöhung um 25 Basispunkte; der Einlagensatz beträgt ab 23. Dezember 2,75 %.",
+      "impact": "Höhere Finanzierungskosten können Nachfrage und Unternehmensbewertungen belasten.",
+      "article": {
+        "lead": "Die EZB reagiert auf anhaltenden Energiepreisdruck. Der Beschluss ist von seiner späteren Wirksamkeit zu unterscheiden.",
+        "sections": [
+          {
+            "heading": "Beschluss und Übertragung",
+            "text": "Der Hauptrefinanzierungssatz steigt auf 2,90 %. Banken können veränderte Refinanzierungskosten über Kreditzinsen weitergeben. Das geschieht nicht bei allen Verträgen gleichzeitig; Festzinsbindungen verzögern die Wirkung."
+          },
+          {
+            "heading": "Unternehmenscashflow",
+            "text": "Bei einer hypothetischen variabel verzinsten Schuld von 100 Mio. Euro bedeutet eine vollständige Weitergabe von 0,25 Prozentpunkten jährlich 250.000 Euro zusätzliche Zinsen. Das ist ein Modell, keine Prognose für einen bestimmten Emittenten. Refinanzierungsfälligkeiten und Absicherungen sind entscheidend."
+          },
+          {
+            "heading": "Risiko und Gegenhypothese",
+            "text": "Ein Energieangebotsschock lässt sich durch höhere Zinsen nicht direkt beheben. Schwächere Nachfrage könnte jedoch Zweitrundeneffekte begrenzen. Umgekehrt könnten fallende Energiepreise den Inflationsdruck schneller reduzieren als erwartet; die EZB legt keinen festen weiteren Zinspfad fest."
+          },
+          {
+            "heading": "Bewertung und Grenzen",
+            "text": "Ein höherer Diskontsatz senkt bei unveränderten erwarteten Zahlungsströmen deren Barwert. Tatsächlich ändern sich auch Wachstum, Risikoprämien und Wechselkurse. Deshalb folgt aus dem Beschluss kein bestimmter Aktienkurs; bei Banken sind zusätzlich Einlagenkosten und Kreditausfälle zu prüfen."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum trifft derselbe Zinsschritt zwei Unternehmen unterschiedlich? Vergleiche variable Schulden, Fälligkeiten, Preissetzungsmacht und Liquiditätsreserven."
+      }
+    },
+    {
+      "id": "2026-12-17-micron-q1-cycle",
+      "title": "Micron: Rekordcashflow trifft auf langfristigen Kapazitätsaufbau",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "Unternehmen",
+      "symbols": [
+        "MU"
+      ],
+      "source": "Micron Investor Relations, Q1 FY2027, 17.12.2026",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+      "why": "Micron meldet 63,61 Mrd. USD Quartalsumsatz und 48,25 Mrd. USD operativen Cashflow.",
+      "impact": "Die entscheidende Frage ist, wie viel der außergewöhnlichen Profitabilität über einen Speicherzyklus erhalten bleibt.",
+      "article": {
+        "lead": "Micron (Nasdaq: MU) produziert Speicherchips, darunter DRAM und NAND. KI-Rechenzentren benötigen besonders leistungsfähigen Speicher; die Erlöse hängen von Absatz, Produktmix und Preisen ab.",
+        "sections": [
+          {
+            "heading": "Ergebnis und Zyklus",
+            "text": "Der Umsatz liegt deutlich über den 13,64 Mrd. USD des Vorjahresquartals. Die GAAP-Betriebsmarge beträgt 82,9 %. Bei Speicherchips können knappe Kapazitäten und ein günstiger Produktmix die Profitabilität stark erhöhen; das Quartal allein beweist keine dauerhaft gleich hohe Marge."
+          },
+          {
+            "heading": "Investitionen und Mittelzufluss",
+            "text": "Micron weist 11,73 Mrd. USD Nettoinvestitionen und 36,52 Mrd. USD bereinigten freien Cashflow aus. Die unternehmenseigene Bereinigung ist nicht automatisch mit dem freien Cashflow anderer Hersteller vergleichbar. Neue Fertigungsanlagen binden Kapital lange vor dem Verkauf der ersten Chips."
+          },
+          {
+            "heading": "Gegenhypothese und Risiken",
+            "text": "Wenn Wettbewerber ihre Kapazitäten ausbauen oder KI-Kunden Bestellungen verschieben, können Speicherpreise und Auslastung fallen. Eine Gegenhypothese zum dauerhaften Engpass ist deshalb ein späteres Überangebot. Zu prüfen sind Vertragslaufzeiten, Lagerbestände und die Entwicklung der Stückkosten."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Ein Vergleich mit Samsung oder SK Hynix muss Geschäftssegmente, Währungen und Rechnungslegung berücksichtigen. Ein Welt-ETF wäre eine diversifizierte Alternative, aber ein Renditevergleich verlangt identische Kurszeiträume und Währungen. Ohne normalisierten Zyklus-Cashflow, Nettofinanzposition, Aktienzahl und Kapitalkosten ist kein belastbarer Fair Value ableitbar."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum wäre es riskant, den freien Cashflow dieses Quartals einfach mit vier zu multiplizieren? Speicherpreise, Auslastung und Investitionen können sich im Jahresverlauf erheblich verändern."
+      }
+    },
     {
       "id": "2026-12-14-oracle-q2-capitalbedarf",
       "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",

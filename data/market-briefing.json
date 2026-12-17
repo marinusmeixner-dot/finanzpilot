@@ -1,17 +1,27 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
-  "source_updated_at": "2026-12-14",
-  "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
-  "summary": "Oracle meldet starkes Infrastrukturwachstum, zugleich einen erheblichen negativen freien Cashflow.",
-  "interpretation": "Entscheidend ist, ob langfristige Kundenverträge nach Investitionen und Finanzierung nachhaltige Mittelzuflüsse erzeugen.",
+  "date": "2026-12-18",
+  "source_updated_at": "2026-12-17",
+  "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
+  "summary": "Die EZB beschließt eine Erhöhung um 25 Basispunkte; der Einlagensatz beträgt ab 23. Dezember 2,75 %.",
+  "interpretation": "Höhere Finanzierungskosten können Nachfrage und Unternehmensbewertungen belasten.",
   "highlights": [
+    {
+      "story_id": "2026-12-17-ecb-rate-increase",
+      "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
+      "why": "Die EZB beschließt eine Erhöhung um 25 Basispunkte; der Einlagensatz beträgt ab 23. Dezember 2,75 %."
+    },
+    {
+      "story_id": "2026-12-17-micron-q1-cycle",
+      "title": "Micron: Rekordcashflow trifft auf langfristigen Kapazitätsaufbau",
+      "why": "Micron meldet 63,61 Mrd. USD Quartalsumsatz und 48,25 Mrd. USD operativen Cashflow."
+    },
     {
       "story_id": "2026-12-14-oracle-q2-capitalbedarf",
       "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
       "why": "Oracle meldet starkes Infrastrukturwachstum, zugleich einen erheblichen negativen freien Cashflow."
     }
   ],
-  "next_watch": "Oracle: Kapitalflussrechnung, Finanzierung und Auslastung neuer Kapazitäten.",
-  "methodology": "SEC Exhibit 99.1 vom 14.12.2026. Keine Anlageempfehlung."
+  "next_watch": "EZB: Kreditkonditionen und Energiepreise; Micron: Speicherpreise, Investitionen und Auslastung.",
+  "methodology": "Originalmitteilungen der EZB und Micron vom 17.12.2026 sowie Oracle vom 14.12.2026. Keine Anlageempfehlung."
 }
