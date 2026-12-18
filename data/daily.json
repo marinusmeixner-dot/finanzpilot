@@ -1,10 +1,46 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T00:56:10+01:00",
+  "updated_at": "2026-12-18T23:01:43+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "EZB-Zinsentscheidung und Microns Quartalszahlen: Finanzierung und nachhaltige Cashflows im Fokus.",
+  "intro": "Winnebago meldet schwache Freizeitfahrzeugnachfrage; EZB und Micron bleiben im Fokus.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-winnebago-q1-demand",
+      "title": "Winnebago: Schwache Nachfrage belastet Ergebnis und Liquidität",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "WGO"
+      ],
+      "source": "Winnebago Industries, SEC Form 8-K Exhibit 99.1, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/107687/000162828026080245/exh991earningsrelease-q120.htm",
+      "why": "Der Wohnmobilhersteller meldet einen Umsatzrückgang von 9,9 % und einen operativen Verlust von 2,4 Mio. USD.",
+      "impact": "Geringere Auslastung und gebundenes Betriebskapital erschweren die Finanzierung des laufenden Geschäfts.",
+      "article": {
+        "lead": "Die an der NYSE unter WGO notierte Winnebago Industries hat am 18. Dezember die Ergebnisse des bis 28. November laufenden ersten Quartals des Geschäftsjahres 2027 veröffentlicht.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Nachfrage",
+            "text": "Winnebago verkauft Wohnmobile, Wohnanhänger und Freizeitboote. Händlerbestellungen hängen von Endkundennachfrage, Finanzierungskosten und Lagerbeständen ab. Der Quartalsumsatz sank auf 633,1 Mio. USD. Bei Anhängern drückten niedrigere Stückzahlen und ein günstigerer Produktmix auf die Auslastung; Boote entwickelten sich dagegen besser."
+          },
+          {
+            "heading": "Ergebnis und Mittelbindung",
+            "text": "Die Bruttomarge sank von 12,7 auf 11,7 Prozent. Der operative Mittelabfluss betrug 60,7 Mio. USD, nach einem Zufluss von 25,4 Mio. USD im Vorjahresquartal. Die Bestände stiegen gegenüber dem Geschäftsjahresende. Ein einzelnes saisonales Quartal ist kein nachhaltiger Jahrescashflow; Investitionsausgaben müssen für den freien Cashflow zusätzlich berücksichtigt werden."
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Zurückhaltende Händler und teure Verbraucherfinanzierung können die Erholung verzögern. Eine Gegenhypothese ist, dass Lagerabbau und Kostensenkungen bei stabilisierter Endnachfrage die Mittelbindung und Margen verbessern. Prüfen lässt sich das anhand von Händlerbestellungen, Lagerumschlag und operativem Cashflow der nächsten Quartale. Neue Zolländerungen sind in der Prognose nicht berücksichtigt."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Die Jahresprognose für den bereinigten Gewinn je Aktie liegt bei 1,40 bis 2,00 USD. Bereinigter Gewinn ist weder freier Cashflow noch ein Bewertungsnachweis. Vor einem Vergleich mit dem Wohnmobilhersteller Thor Industries oder einem breit gestreuten USD-Welt-ETF sind aktuelle gleichwährige Kurse, normalisierte Cashflows, Schulden, Leasing und Verwässerung zu prüfen. Ohne diese Daten bleibt eine Bewertung offen; auch Abwarten ist eine Vergleichsalternative."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum kann der operative Cashflow trotz einer späteren Margenerholung negativ bleiben? Erkläre die Wirkung wachsender Vorräte und unterscheide Ergebnis, operativen Cashflow und freien Cashflow."
+      }
+    },
     {
       "id": "2026-12-17-ecb-rate-increase",
       "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
