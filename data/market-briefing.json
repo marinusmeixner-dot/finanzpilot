@@ -1,11 +1,16 @@
 {
   "schema_version": 1,
   "date": "2026-12-18",
-  "source_updated_at": "2026-12-17",
-  "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
-  "summary": "Die EZB beschließt eine Erhöhung um 25 Basispunkte; der Einlagensatz beträgt ab 23. Dezember 2,75 %.",
-  "interpretation": "Höhere Finanzierungskosten können Nachfrage und Unternehmensbewertungen belasten.",
+  "source_updated_at": "2026-12-18",
+  "title": "Winnebago: Schwache Nachfrage belastet Ergebnis und Liquidität",
+  "summary": "Der Wohnmobilhersteller meldet einen Umsatzrückgang von 9,9 % und einen operativen Verlust von 2,4 Mio. USD.",
+  "interpretation": "Geringere Auslastung und gebundenes Betriebskapital erschweren die Finanzierung des laufenden Geschäfts.",
   "highlights": [
+    {
+      "story_id": "2026-12-18-winnebago-q1-demand",
+      "title": "Winnebago: Schwache Nachfrage belastet Ergebnis und Liquidität",
+      "why": "Der Wohnmobilhersteller meldet einen Umsatzrückgang von 9,9 % und einen operativen Verlust von 2,4 Mio. USD."
+    },
     {
       "story_id": "2026-12-17-ecb-rate-increase",
       "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
@@ -15,13 +20,8 @@
       "story_id": "2026-12-17-micron-q1-cycle",
       "title": "Micron: Rekordcashflow trifft auf langfristigen Kapazitätsaufbau",
       "why": "Micron meldet 63,61 Mrd. USD Quartalsumsatz und 48,25 Mrd. USD operativen Cashflow."
-    },
-    {
-      "story_id": "2026-12-14-oracle-q2-capitalbedarf",
-      "title": "Oracle: Cloud-Wachstum trifft auf hohen Kapitalbedarf",
-      "why": "Oracle meldet starkes Infrastrukturwachstum, zugleich einen erheblichen negativen freien Cashflow."
     }
   ],
-  "next_watch": "EZB: Kreditkonditionen und Energiepreise; Micron: Speicherpreise, Investitionen und Auslastung.",
-  "methodology": "Originalmitteilungen der EZB und Micron vom 17.12.2026 sowie Oracle vom 14.12.2026. Keine Anlageempfehlung."
+  "next_watch": "Winnebago: Händlerbestellungen, Vorräte und operativer Cashflow; EZB: Kreditkonditionen; Micron: Investitionen und Auslastung.",
+  "methodology": "Originalmitteilungen von Winnebago (SEC, 18.12.2026), EZB und Micron (17.12.2026). Keine Anlageempfehlung."
 }
