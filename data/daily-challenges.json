@@ -1,63 +1,63 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19",
   "editor": "FinanzPilot Tagesredaktion – Primärquellen und hypothetische Rechenfälle",
   "explanation": "Drei offene Aufgaben mit Originalquellen; Modellannahmen sind ausdrücklich gekennzeichnet.",
   "tasks": [
     {
       "kind": "market",
-      "id": "2026-12-18:market:refinancing",
-      "title": "Zinsanstieg und Refinanzierung",
-      "context": "Die EZB beschloss am 17. Dezember eine Anhebung um 25 Basispunkte. Modell: 80 Mio. EUR Schulden, davon 30 Mio. variabel verzinst; vollständige Weitergabe der Zinsänderung angenommen.",
-      "question": "Berechne die zusätzliche jährliche Zinslast und erkläre, warum der tatsächliche Effekt abweichen kann. Welche Gegenhypothese würdest du prüfen?",
+      "id": "2026-12-19:market:rv-demand",
+      "title": "Zyklische Nachfrage und operative Hebel",
+      "context": "Winnebago meldet für das Quartal 633,1 Mio. USD Umsatz gegenüber 702,7 Mio. USD im Vorjahr; das operative Ergebnis sank von 13,8 auf −2,4 Mio. USD.",
+      "question": "Berechne Umsatzveränderung und beide operativen Margen. Erkläre den operativen Hebel und welche Daten eine Gegenhypothese stützen würden.",
       "rubric": [
-        "25 Basispunkte = 0,25 Prozentpunkte",
-        "30 Mio. × 0,0025 = 75.000 EUR pro Jahr",
-        "Festzinsanteil zunächst unverändert; Laufzeiten und Absicherung prüfen",
-        "Gegenhypothese: höhere Zinserträge auf liquide Mittel oder günstigere Kreditspreads können Mehrkosten ausgleichen"
+        "Umsatzänderung (633,1/702,7−1) ≈ −9,9 %",
+        "Operative Margen −2,4/633,1 ≈ −0,38 % und 13,8/702,7 ≈ 1,96 %; Rückgang rund 2,34 Prozentpunkte",
+        "Fixkosten verteilen sich bei geringerem Absatz auf weniger Einheiten; Mix und Restrukturierung separat prüfen",
+        "Gegenhypothese: temporärer Lagerabbau bei Händlern statt dauerhafter Nachfrageschwäche; Endkundenabsatz und Bestände prüfen"
       ],
-      "date": "2026-12-18",
-      "source": "EZB, geldpolitische Beschlüsse",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "source_date": "2026-12-17",
-      "symbol": ""
+      "date": "2026-12-19",
+      "source": "Winnebago Industries, Quartalsbericht",
+      "source_url": "https://winnebago.gcs-web.com/news-releases/news-release-details/winnebago-industries-reports-first-quarter-fiscal-2027-results",
+      "source_date": "2026-12-18",
+      "symbol": "WGO"
     },
     {
       "kind": "research",
-      "id": "2026-12-18:research:oculis-dilution",
-      "title": "Oculis: Finanzierung und Verwässerung",
-      "context": "Der Prospekt von Oculis nennt eine mögliche Aktienplatzierung von bis zu 125 Mio. USD. Unabhängiges Modell: 50 Mio. bestehende Aktien, Ausgabe von 10 Mio. neuen Aktien zu 8 USD, ohne Gebühren.",
-      "question": "Berechne Bruttoerlös und den relativen Rückgang des Anteils eines unverändert investierten Altaktionärs. Erkläre, weshalb die Prospektkapazität keine tatsächlich erfolgte Ausgabe belegt und formuliere eine Gegenhypothese.",
+      "id": "2026-12-19:research:shelf-financing",
+      "title": "CBRE: Finanzierungsspielraum oder neue Schulden?",
+      "context": "CBRE veröffentlichte am 18. Dezember eine automatische Shelf-Registrierung. Hypothetisches Modell, keine tatsächliche Emission: 200 Mio. USD neue Anleihen zu 6 %, davon 150 Mio. zur Ablösung alter Schulden zu 4 %.",
+      "question": "Berechne die Veränderung der jährlichen Zinslast und der Bruttoschulden. Erkläre, welche Belege vor einer Änderung der Investmentthese fehlen.",
       "rubric": [
-        "80 Mio. USD Bruttoerlös",
-        "60 Mio. Aktien nach Ausgabe; relativer Anteilsrückgang 1−50/60 = 16,67 %",
-        "Prospekt ist Kapazität, tatsächliche Verkäufe und Nettoerlös separat prüfen",
-        "Gegenhypothese: Finanzierung kann wertschaffende klinische Entwicklung ermöglichen; Studienrisiko und Liquiditätsbedarf prüfen"
+        "Neue Zinsen 12 Mio. USD, wegfallende Zinsen 6 Mio. USD, netto +6 Mio. USD jährlich vor Steuern",
+        "Bruttoschulden steigen um 50 Mio. USD; Nettoschulden hängen von Mittelverwendung ab",
+        "Registrierung allein belegt weder Emission noch Konditionen; konkreten Prospektnachtrag und Bilanz prüfen",
+        "Gegenhypothese: längere Laufzeit reduziert Refinanzierungsrisiko oder Investitionen erwirtschaften mehr als zusätzliche Kapitalkosten"
       ],
-      "date": "2026-12-18",
-      "source": "Oculis, Prospektnachtrag",
-      "source_url": "https://investors.oculis.com/node/10646/html",
-      "source_date": "2026-11-03",
-      "symbol": "OCS"
+      "date": "2026-12-19",
+      "source": "CBRE Group, SEC S-3ASR",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1138118/000119312526503390/d164951ds3asr.htm",
+      "source_date": "2026-12-18",
+      "symbol": "CBRE"
     },
     {
       "kind": "learning",
-      "id": "2026-12-18:learning:discount-rate",
-      "title": "Diskontierung und Bewertungsgrenzen",
-      "context": "Die EZB erhöht ihre Leitzinsen um 25 Basispunkte. Unabhängiges Modell: einmaliger Cashflow von 110 EUR in einem Jahr, Diskontsatz zunächst 10 %, danach 10,25 %.",
-      "question": "Berechne beide Barwerte und ihre Differenz. Begründe, warum der Diskontsatz eines Unternehmens nicht mechanisch dem EZB-Zins folgt, und nenne eine Gegenhypothese.",
+      "id": "2026-12-19:learning:cash-conversion",
+      "title": "Cashflow trotz bereinigtem Gewinn",
+      "context": "Winnebago meldet operativen Mittelabfluss von 60,7 Mio. USD gegenüber einem Zufluss von 25,4 Mio. USD im Vorjahresquartal. Modellannahme: Investitionsauszahlungen von 12 Mio. USD in beiden Quartalen.",
+      "question": "Berechne den vereinfachten freien Cashflow beider Quartale und seine Veränderung. Erkläre, warum ein einzelnes Quartal keine belastbare Unternehmensbewertung erlaubt.",
       "rubric": [
-        "110/1,10 = 100 EUR",
-        "110/1,1025 ≈ 99,77 EUR",
-        "Rückgang rund 0,23 EUR; Risikoprämie, Kapitalstruktur und Laufzeit beeinflussen Diskontsatz",
-        "Gegenhypothese: steigende erwartete Cashflows oder sinkende Risikoprämien können den Effekt überkompensieren"
+        "Vereinfachter FCF = operativer Cashflow minus Investitionsauszahlungen",
+        "Aktuell −72,7 Mio. USD; Vorjahr +13,4 Mio. USD; Veränderung −86,1 Mio. USD",
+        "Investitionen sind hypothetisch, kein berichteter FCF; Akquisitionen und Finanzierung separat betrachten",
+        "Gegenhypothese: saisonaler Aufbau des Working Capital kehrt sich später um; Lager, Forderungen und mehrjährige Cashflows prüfen"
       ],
-      "date": "2026-12-18",
-      "source": "EZB, geldpolitische Beschlüsse",
-      "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-      "source_date": "2026-12-17",
-      "symbol": ""
+      "date": "2026-12-19",
+      "source": "Winnebago Industries, Quartalsbericht",
+      "source_url": "https://winnebago.gcs-web.com/news-releases/news-release-details/winnebago-industries-reports-first-quarter-fiscal-2027-results",
+      "source_date": "2026-12-18",
+      "symbol": "WGO"
     }
   ]
 }
