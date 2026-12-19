@@ -1,11 +1,16 @@
 {
   "schema_version": 1,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "source_updated_at": "2026-12-18",
-  "title": "Winnebago: Schwache Nachfrage belastet Ergebnis und Liquidität",
-  "summary": "Der Wohnmobilhersteller meldet einen Umsatzrückgang von 9,9 % und einen operativen Verlust von 2,4 Mio. USD.",
-  "interpretation": "Geringere Auslastung und gebundenes Betriebskapital erschweren die Finanzierung des laufenden Geschäfts.",
+  "title": "Carnival: Rekordbuchungen treffen auf Kosten- und Kapitalbedarf",
+  "summary": "Carnival meldet 27,7 Mrd. USD Jahresumsatz und 3,0 Mrd. USD Nettogewinn; knapp zwei Drittel der Kapazität für 2027 sind bereits gebucht.",
+  "interpretation": "Frühbuchungen verbessern die Planbarkeit, garantieren aber weder Margen noch freien Cashflow.",
   "highlights": [
+    {
+      "story_id": "2026-12-18-carnival-bookings-cashflow",
+      "title": "Carnival: Rekordbuchungen treffen auf Kosten- und Kapitalbedarf",
+      "why": "Carnival meldet 27,7 Mrd. USD Jahresumsatz und 3,0 Mrd. USD Nettogewinn; knapp zwei Drittel der Kapazität für 2027 sind bereits gebucht."
+    },
     {
       "story_id": "2026-12-18-winnebago-q1-demand",
       "title": "Winnebago: Schwache Nachfrage belastet Ergebnis und Liquidität",
@@ -15,13 +20,8 @@
       "story_id": "2026-12-17-ecb-rate-increase",
       "title": "EZB erhöht Zinsen: Finanzierung wird anspruchsvoller",
       "why": "Die EZB beschließt eine Erhöhung um 25 Basispunkte; der Einlagensatz beträgt ab 23. Dezember 2,75 %."
-    },
-    {
-      "story_id": "2026-12-17-micron-q1-cycle",
-      "title": "Micron: Rekordcashflow trifft auf langfristigen Kapazitätsaufbau",
-      "why": "Micron meldet 63,61 Mrd. USD Quartalsumsatz und 48,25 Mrd. USD operativen Cashflow."
     }
   ],
-  "next_watch": "Winnebago: Händlerbestellungen, Vorräte und operativer Cashflow; EZB: Kreditkonditionen; Micron: Investitionen und Auslastung.",
-  "methodology": "Originalmitteilungen von Winnebago (SEC, 18.12.2026), EZB und Micron (17.12.2026). Keine Anlageempfehlung."
+  "next_watch": "Carnival: Buchungen, Kosten und Investitionen; Winnebago: Vorräte und operativer Cashflow; EZB: Kreditkonditionen.",
+  "methodology": "Originalmitteilungen Carnival und Winnebago (SEC, 18.12.2026) sowie EZB (17.12.2026). Keine Anlageempfehlung."
 }
