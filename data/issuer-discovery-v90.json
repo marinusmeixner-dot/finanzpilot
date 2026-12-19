@@ -5,35 +5,34 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "EXR",
-      "company": "Extra Space Storage",
-      "sector": "Real Estate",
-      "cik": "0001289490"
+      "ticker": "ERIE",
+      "company": "Erie Indemnity",
+      "sector": "Financials",
+      "cik": "0000922621"
     },
     {
-      "ticker": "MRVL",
-      "company": "Marvell Technology",
-      "sector": "Information Technology",
-      "cik": "0001835632"
+      "ticker": "HUBB",
+      "company": "Hubbell Incorporated",
+      "sector": "Industrials",
+      "cik": "0000048898"
     }
   ],
-  "already_known": 108,
-  "total_universe": 110,
-  "quote_checks": 8,
+  "already_known": 110,
+  "total_universe": 112,
+  "quote_checks": 2,
   "quote_failures": [
-    "EXR",
-    "MRVL",
-    "FDXF",
-    "FIX",
-    "EME",
-    "COIN",
-    "APO",
-    "LII"
+    "ERIE",
+    "HUBB"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "AMCR",
+    "FANG",
+    "EXR",
+    "MRVL"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
-  "total_quote_pending": 4,
+  "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
