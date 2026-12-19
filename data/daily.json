@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-18",
-  "updated_at": "2026-12-18T23:01:43+01:00",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T06:05:04+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Winnebago meldet schwache Freizeitfahrzeugnachfrage; EZB und Micron bleiben im Fokus.",
+  "intro": "Carnival meldet starke Frühbuchungen; Winnebago zeigt dagegen Nachfrageschwäche. Die EZB-Zinsentscheidung bleibt relevant.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-carnival-bookings-cashflow",
+      "title": "Carnival: Rekordbuchungen treffen auf Kosten- und Kapitalbedarf",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "CCL"
+      ],
+      "source": "Carnival Corporation, SEC Form 8-K Exhibit 99.1, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm",
+      "why": "Carnival meldet 27,7 Mrd. USD Jahresumsatz und 3,0 Mrd. USD Nettogewinn; knapp zwei Drittel der Kapazität für 2027 sind bereits gebucht.",
+      "impact": "Frühbuchungen verbessern die Planbarkeit, garantieren aber weder Margen noch freien Cashflow.",
+      "article": {
+        "lead": "Der an der NYSE unter CCL notierte Kreuzfahrtkonzern veröffentlichte am 18. Dezember seine Jahresergebnisse 2026 und den Ausblick für 2027.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Nachfrage",
+            "text": "Carnival verdient an Kreuzfahrttickets und Ausgaben an Bord. Hohe Auslastung verteilt die Fixkosten der Schiffe auf mehr Gäste. Frühbuchungen zu hohen Preisen geben Hinweise auf die Nachfrage, doch Stornierungen und der Mix der Reisen können die tatsächlich erzielten Erlöse verändern."
+          },
+          {
+            "heading": "Ergebnis und Kapitalbedarf",
+            "text": "Der Jahresüberschuss beträgt 3,0 Mrd. USD; der bereinigte Überschuss liegt bei 3,1 Mrd. USD. Beide Größen sind nicht mit freiem Cashflow gleichzusetzen. Anzahlungen können den operativen Mittelzufluss zeitlich vorziehen, während Neubauten und Wartung erhebliche Investitionen erfordern. Ausschüttungen und Rückkäufe von zusammen 2,2 Mrd. USD sind deshalb auch im Zusammenhang mit Finanzierung und Liquidität zu prüfen."
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Treibstoff, Wechselkurse und höhere Betriebskosten können die Vorteile guter Buchungen aufzehren. Die Gegenhypothese lautet, dass höhere Erlöse je Kapazitätseinheit die Kostensteigerungen nachhaltig übertreffen. Zu prüfen sind tatsächliche Nettoerlöse, Kosten je Kapazitätseinheit, Stornierungen und operative Mittelzuflüsse im nächsten Bericht."
+          },
+          {
+            "heading": "Bewertung und Vergleich",
+            "text": "Ein Vergleich mit Royal Caribbean oder einem breit gestreuten USD-Welt-ETF erfordert gleichzeitige Kursdaten und vergleichbare Zeitfenster. Für eine Unternehmensbewertung fehlen hier normalisierte freie Cashflows, Neubauverpflichtungen, Nettoschulden einschließlich Leasing, Aktienzahl und Kapitalkosten. Die höhere Dividende allein belegt keine Unterbewertung; Abwarten bleibt eine Alternative."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum kann eine steigende Zahl von Frühbuchungen den operativen Cashflow verbessern, ohne dass der freie Cashflow im selben Umfang wächst? Berücksichtige Anzahlungen, Investitionen und den Zeitpunkt der Leistungserbringung."
+      }
+    },
     {
       "id": "2026-12-18-winnebago-q1-demand",
       "title": "Winnebago: Schwache Nachfrage belastet Ergebnis und Liquidität",
