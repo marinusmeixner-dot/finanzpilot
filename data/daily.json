@@ -1,10 +1,46 @@
 {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19T06:05:04+01:00",
+  "updated_at": "2026-12-19T08:04:46+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Carnival meldet starke Frühbuchungen; Winnebago zeigt dagegen Nachfrageschwäche. Die EZB-Zinsentscheidung bleibt relevant.",
+  "intro": "Darden meldet Restaurantwachstum, Carnival starke Frühbuchungen und Winnebago schwache Nachfrage.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-darden-sales-capital",
+      "title": "Darden: Restaurantwachstum trifft auf steigende Kosten",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "DRI"
+      ],
+      "source": "Darden Restaurants, SEC Form 8-K Exhibit 99.1, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/exhibit991-q2fy27.htm",
+      "why": "Darden meldet 6 % Umsatzwachstum auf 3,29 Mrd. USD und 3 % Wachstum auf bestehender Restaurantfläche nach Geschäftskalender.",
+      "impact": "Mehr Umsatz verbessert die Ertragsbasis, aber Inflation und neue Standorte beanspruchen Kapital.",
+      "article": {
+        "lead": "Der an der NYSE unter DRI notierte Restaurantkonzern legte am 18. Dezember seine Ergebnisse für das zweite Quartal des Geschäftsjahres 2027 vor.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Umsatztreiber",
+            "text": "Darden betreibt Restaurantmarken wie Olive Garden und LongHorn Steakhouse. Umsatz entsteht durch Gästezahl, durchschnittlichen Rechnungsbetrag und zusätzliche Standorte. Das Wachstum bestehender Restaurants beträgt nach vergleichbarem Kalender 3,6 %, nach Geschäftskalender 3,0 %. Die Verschiebung der Vergleichswochen erklärt, warum beide Kennzahlen nicht austauschbar sind."
+          },
+          {
+            "heading": "Ergebnis und Kapitalbedarf",
+            "text": "Das verwässerte Ergebnis aus fortgeführten Aktivitäten beträgt 2,21 USD je Aktie. Der Konzern plant für das Gesamtjahr rund 875 Mio. USD Investitionen und 75 bis 80 Neueröffnungen. Neue Standorte können den Umsatz steigern, beanspruchen aber vor der Amortisation Liquidität. Aktienrückkäufe von 168,3 Mio. USD im Quartal sind ebenfalls Mittelabflüsse und kein operativer Cashflow."
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Die erwartete Inflation von 3 bis 3,5 % kann Lebensmittel- und Personalkosten belasten. Die Gegenhypothese ist, dass höhere Gästezahlen und bessere Auslastung die Mehrkosten überkompensieren. Prüfen lässt sich das anhand der Restaurantmargen, Gästezahlen und Investitionsrenditen neuer Standorte; Umsatzwachstum allein reicht nicht."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Die Jahresprognose von 11,20 bis 11,35 USD Gewinn je Aktie ist kein freier Cashflow. Für eine Bewertung fehlen hier verifizierte zeitgleiche Kurse, normalisierte Mittelzuflüsse, Erhaltungsinvestitionen, Leasingverpflichtungen, Nettoschulden und Kapitalkosten. Ein Vergleich mit einem Restaurantbetreiber wie Texas Roadhouse oder einem USD-Welt-ETF benötigt einheitliche Zeitfenster und Währungen. Abwarten ist eine eigenständige Alternative."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum kann das Ergebnis je Aktie durch Rückkäufe steigen, obwohl der operative Cashflow unverändert bleibt? Erkläre zusätzlich, weshalb Neueröffnungen den freien Cashflow zunächst belasten können."
+      }
+    },
     {
       "id": "2026-12-18-carnival-bookings-cashflow",
       "title": "Carnival: Rekordbuchungen treffen auf Kosten- und Kapitalbedarf",
