@@ -1,16 +1,41 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-19",
+  "last_checked_date": "2026-12-20",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [],
+  "new_companies": [
+    {
+      "ticker": "ABNB",
+      "company": "Airbnb",
+      "sector": "Consumer Discretionary",
+      "cik": "0001559720"
+    },
+    {
+      "ticker": "CEG",
+      "company": "Constellation Energy",
+      "sector": "Utilities",
+      "cik": "0001868275"
+    }
+  ],
   "already_known": 112,
-  "total_universe": 112,
-  "quote_checks": 0,
-  "quote_failures": [],
-  "quote_pending_promoted": [],
+  "total_universe": 114,
+  "quote_checks": 8,
+  "quote_failures": [
+    "ABNB",
+    "CEG",
+    "MRNA",
+    "CRL",
+    "DXCM",
+    "STE",
+    "TMUS",
+    "FOX"
+  ],
+  "quote_pending_promoted": [
+    "ERIE",
+    "HUBB"
+  ],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 0,
+  "quote_pending_added": 2,
   "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
