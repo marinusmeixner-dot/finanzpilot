@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-18",
+  "last_checked_date": "2026-12-19",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "AMCR",
-      "company": "Amcor",
-      "sector": "Materials",
-      "cik": "0001748790"
+      "ticker": "EXR",
+      "company": "Extra Space Storage",
+      "sector": "Real Estate",
+      "cik": "0001289490"
     },
     {
-      "ticker": "FANG",
-      "company": "Diamondback Energy",
-      "sector": "Energy",
-      "cik": "0001539838"
+      "ticker": "MRVL",
+      "company": "Marvell Technology",
+      "sector": "Information Technology",
+      "cik": "0001835632"
     }
   ],
-  "already_known": 106,
-  "total_universe": 108,
+  "already_known": 108,
+  "total_universe": 110,
   "quote_checks": 8,
   "quote_failures": [
-    "AMCR",
-    "FANG",
-    "SBAC",
-    "ARE",
-    "REG",
-    "DLR",
-    "UDR",
-    "FRT"
+    "EXR",
+    "MRVL",
+    "FDXF",
+    "FIX",
+    "EME",
+    "COIN",
+    "APO",
+    "LII"
   ],
   "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
-  "total_quote_pending": 2,
+  "total_quote_pending": 4,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
