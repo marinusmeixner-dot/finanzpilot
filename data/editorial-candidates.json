@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T17:38:07.761183Z",
+  "updated_at": "2026-12-19T21:15:36.583077Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-a36dba403bf52e9069",
+      "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
+      "published_at": "2026-12-19T19:27:47Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-e713f7f8e601302b24",
       "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
@@ -613,33 +622,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
       "published_at": "2026-12-16T06:37:45Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-115bd27b5744a62702",
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "published_at": "2026-12-15T20:34:26Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-2948825201229bf1b7",
-      "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-      "published_at": "2026-12-15T19:25:23Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-fe72ea0a424513bb27",
-      "title": "Wirtschaft vor acht vom 15.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1701790.html",
-      "published_at": "2026-12-15T19:00:02Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }

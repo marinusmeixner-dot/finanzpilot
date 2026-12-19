@@ -5,9 +5,9 @@
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
   "total_issuers": 119,
-  "with_price_history": 114,
+  "with_price_history": 116,
   "research_priority_count": 0,
-  "missing_quote_count": 5,
+  "missing_quote_count": 3,
   "front_page_candidate_ids": [
     "index-exr",
     "munichre",
@@ -2734,6 +2734,85 @@
         "adjusted_return_pct": 12.25,
         "benchmark_return_pct": -1.57,
         "relative_to_benchmark_pp": 13.82,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
+      "id": "index-erie",
+      "ticker": "ERIE",
+      "company": "Erie Indemnity",
+      "sector": "Financials",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 56,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 251,
+        "adjusted_close": 255.04,
+        "return_21d_pct": -7.65,
+        "return_63d_pct": 8.81,
+        "return_126d_pct": 22.0,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": 16.11,
+        "ma50": 262.3618,
+        "ma200": 241.6486,
+        "above_ma50": false,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -10.71,
+        "volatility_21d_annualized_pct": 25.5,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": 16.11,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": 14.46,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": 17.38,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-19",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-18",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -6231,6 +6310,85 @@
       }
     },
     {
+      "id": "index-hubb",
+      "ticker": "HUBB",
+      "company": "Hubbell Incorporated",
+      "sector": "Industrials",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 22,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 251,
+        "adjusted_close": 435.4,
+        "return_21d_pct": 2.45,
+        "return_63d_pct": -4.49,
+        "return_126d_pct": -18.74,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": 2.81,
+        "ma50": 438.825,
+        "ma200": 473.409,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -21.2,
+        "volatility_21d_annualized_pct": 45.2,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": 2.81,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": 1.16,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": 4.08,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-19",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-18",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-deck",
       "ticker": "DECK",
       "company": "Deckers Brands",
@@ -8933,11 +9091,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-2948825201229bf1b7",
-        "date": "2026-12-15",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -9101,37 +9255,6 @@
       "since_first_screen": null
     },
     {
-      "id": "index-erie",
-      "ticker": "ERIE",
-      "company": "Erie Indemnity",
-      "sector": "Financials",
-      "country": "US",
-      "currency": "USD",
-      "origin": "secondary_index_quote_pending",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "insufficient_data",
-      "technical_research_score": null,
-      "signals": {
-        "status": "needs_price_history",
-        "available_sessions": 0,
-        "asof": null,
-        "currency": "USD"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [],
-      "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
-      "risks": null,
-      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "discovery_date": "2026-12-19",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": null
-    },
-    {
       "id": "index-hona",
       "ticker": "HONA",
       "company": "Honeywell Aerospace",
@@ -9159,37 +9282,6 @@
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-16",
       "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": null
-    },
-    {
-      "id": "index-hubb",
-      "ticker": "HUBB",
-      "company": "Hubbell Incorporated",
-      "sector": "Industrials",
-      "country": "US",
-      "currency": "USD",
-      "origin": "secondary_index_quote_pending",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "insufficient_data",
-      "technical_research_score": null,
-      "signals": {
-        "status": "needs_price_history",
-        "available_sessions": 0,
-        "asof": null,
-        "currency": "USD"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [],
-      "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
-      "risks": null,
-      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "discovery_date": "2026-12-19",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": null
     },

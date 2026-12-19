@@ -6,8 +6,8 @@
   "curated_dossiers": 10,
   "bucket_counts": {
     "review_now": 5,
-    "watch_and_verify": 109,
-    "source_gap": 5
+    "watch_and_verify": 111,
+    "source_gap": 3
   },
   "spotlight_ids": [
     "oracle",
@@ -1395,6 +1395,44 @@
       "ticker": "LLY",
       "company": "Eli Lilly",
       "sector": "Pharmaceuticals",
+      "bucket": "watch_and_verify",
+      "review_kind": "technical_only",
+      "radar_priority": "B_watchlist",
+      "decision_stage": "technical_screen",
+      "primary_cashflow_ready": false,
+      "price_asof": "2026-12-18",
+      "evidence_date": null,
+      "evidence_age_days": null,
+      "evidence_url": null,
+      "evidence_title": null,
+      "why_now": "Reines Kurs-/Branchensignal – kein belegter Geschäftskatalysator",
+      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
+      "needs_before_investment": [
+        "Primärbericht/Cashflow",
+        "Aktuelle Aktienzahl und Bilanz",
+        "Nachvollziehbare künftige Cashflows",
+        "Bewertung mit Sicherheitsspanne"
+      ],
+      "next_checks": [
+        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
+        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
+        "Primärbericht/Cashflow"
+      ],
+      "alternatives": {
+        "peer_count": 0,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
+    {
+      "id": "index-erie",
+      "ticker": "ERIE",
+      "company": "Erie Indemnity",
+      "sector": "Financials",
       "bucket": "watch_and_verify",
       "review_kind": "technical_only",
       "radar_priority": "B_watchlist",
@@ -3291,6 +3329,44 @@
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
     },
     {
+      "id": "index-hubb",
+      "ticker": "HUBB",
+      "company": "Hubbell Incorporated",
+      "sector": "Industrials",
+      "bucket": "watch_and_verify",
+      "review_kind": "technical_only",
+      "radar_priority": "C_screen_only",
+      "decision_stage": "technical_screen",
+      "primary_cashflow_ready": false,
+      "price_asof": "2026-12-18",
+      "evidence_date": null,
+      "evidence_age_days": null,
+      "evidence_url": null,
+      "evidence_title": null,
+      "why_now": "Reines Kurs-/Branchensignal – kein belegter Geschäftskatalysator",
+      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
+      "needs_before_investment": [
+        "Primärbericht/Cashflow",
+        "Aktuelle Aktienzahl und Bilanz",
+        "Nachvollziehbare künftige Cashflows",
+        "Bewertung mit Sicherheitsspanne"
+      ],
+      "next_checks": [
+        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
+        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
+        "Primärbericht/Cashflow"
+      ],
+      "alternatives": {
+        "peer_count": 0,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
+    {
       "id": "infineon",
       "ticker": "IFX.DE",
       "company": "Infineon",
@@ -4390,41 +4466,6 @@
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
     },
     {
-      "id": "index-erie",
-      "ticker": "ERIE",
-      "company": "Erie Indemnity",
-      "sector": "Financials",
-      "bucket": "source_gap",
-      "review_kind": "source_gap",
-      "radar_priority": "insufficient_data",
-      "decision_stage": "technical_screen",
-      "primary_cashflow_ready": false,
-      "price_asof": null,
-      "evidence_date": null,
-      "evidence_age_days": null,
-      "evidence_url": null,
-      "evidence_title": null,
-      "why_now": "Verifizierte, ausreichend lange Kurshistorie fehlt",
-      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
-      "needs_before_investment": [
-        "Primärbericht/Cashflow",
-        "Aktuelle Aktienzahl und Bilanz",
-        "Nachvollziehbare künftige Cashflows",
-        "Bewertung mit Sicherheitsspanne"
-      ],
-      "next_checks": [
-        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
-        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
-        "Primärbericht/Cashflow"
-      ],
-      "alternatives": {
-        "peer_count": 0,
-        "etf_count": 0,
-        "benchmark_names": []
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
       "id": "index-hona",
       "ticker": "HONA",
       "company": "Honeywell Aerospace",
@@ -4435,41 +4476,6 @@
       "decision_stage": "technical_screen",
       "primary_cashflow_ready": false,
       "price_asof": "2026-12-18",
-      "evidence_date": null,
-      "evidence_age_days": null,
-      "evidence_url": null,
-      "evidence_title": null,
-      "why_now": "Verifizierte, ausreichend lange Kurshistorie fehlt",
-      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
-      "needs_before_investment": [
-        "Primärbericht/Cashflow",
-        "Aktuelle Aktienzahl und Bilanz",
-        "Nachvollziehbare künftige Cashflows",
-        "Bewertung mit Sicherheitsspanne"
-      ],
-      "next_checks": [
-        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
-        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
-        "Primärbericht/Cashflow"
-      ],
-      "alternatives": {
-        "peer_count": 0,
-        "etf_count": 0,
-        "benchmark_names": []
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
-      "id": "index-hubb",
-      "ticker": "HUBB",
-      "company": "Hubbell Incorporated",
-      "sector": "Industrials",
-      "bucket": "source_gap",
-      "review_kind": "source_gap",
-      "radar_priority": "insufficient_data",
-      "decision_stage": "technical_screen",
-      "primary_cashflow_ready": false,
-      "price_asof": null,
       "evidence_date": null,
       "evidence_age_days": null,
       "evidence_url": null,

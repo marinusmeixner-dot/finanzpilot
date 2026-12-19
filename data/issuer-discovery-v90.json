@@ -3,35 +3,14 @@
   "last_checked_date": "2026-12-19",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [
-    {
-      "ticker": "ERIE",
-      "company": "Erie Indemnity",
-      "sector": "Financials",
-      "cik": "0000922621"
-    },
-    {
-      "ticker": "HUBB",
-      "company": "Hubbell Incorporated",
-      "sector": "Industrials",
-      "cik": "0000048898"
-    }
-  ],
-  "already_known": 110,
+  "new_companies": [],
+  "already_known": 112,
   "total_universe": 112,
-  "quote_checks": 2,
-  "quote_failures": [
-    "ERIE",
-    "HUBB"
-  ],
-  "quote_pending_promoted": [
-    "AMCR",
-    "FANG",
-    "EXR",
-    "MRVL"
-  ],
+  "quote_checks": 0,
+  "quote_failures": [],
+  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 2,
+  "quote_pending_added": 0,
   "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
