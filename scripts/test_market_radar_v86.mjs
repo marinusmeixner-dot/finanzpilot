@@ -64,8 +64,14 @@ if(!rankedDashboardIds(alternateRadar).length){
  assert(eligible,'Regression data needs a non-Apple candidate');
  alternateRadar.front_page_candidate_ids=[eligible.id];
 }
+// Include a source-gapped candidate even when every live featured issuer has evidence.
+const gap=alternateRadar.candidates.find(c=>c.id!=='apple'&&c.lifecycle!=='archived'&&!alternateRadar.front_page_candidate_ids.includes(c.id));
+assert(gap,'Regression fixture requires a second eligible issuer');
+gap.editorial_evidence=null;
+gap.editorial_age_days=null;
+alternateRadar.front_page_candidate_ids.push(gap.id);
 const alternateIds=rankedDashboardIds(alternateRadar);
-const linked=alternateRadar.candidates.find(c=>c.id===alternateIds[0]);
+const linked=alternateRadar.candidates.find(c=>c.id===alternateIds.find(id=>id!==gap.id));
 const fixtureSource='https://example.org/issuer-filing';
 linked.editorial_evidence={title:'Synthetic issuer filing',date:'2026-12-10',url:fixtureSource};
 linked.editorial_age_days=0;
@@ -86,7 +92,14 @@ const linkedCard=[...alternateList.matchAll(/<article class="fp86-card">[\s\S]*?
 assert(linkedCard?.includes('Warum jetzt prüfen?')&&linkedCard.includes('2026-12-10')&&
  linkedCard.includes('Beleg der redaktionellen Meldung')&&linkedCard.includes('href="'+fixtureSource+'"'),
  'A ranked idea with fresh editorial evidence must show its date and source link');
-assert(list.includes('noch kein')||list.includes('noch keine')||list.includes('nicht belegt')||list.includes('Unternehmens-Katalysator'),'Source-gapped research candidates must remain distinguishable');
+const gapCard=[...alternateList.matchAll(/<article class="fp86-card">[\s\S]*?<\/article>/g)]
+ .map(m=>m[0]).find(card=>dashboardIds(card).includes(gap.id));
+assert(gapCard?.includes('fp88-catalyst-unchecked')&&gapCard.includes('Aktuell nur Kurs- und Branchen-Screening')&&
+ !gapCard.includes('Beleg der redaktionellen Meldung'),'Source-gapped research candidates must remain distinguishable');
+for(const c of radar.candidates.filter(c=>rankedDashboardIds(radar).includes(c.id)&&!c.editorial_evidence)){
+ const liveCard=[...list.matchAll(/<article class="fp86-card">[\s\S]*?<\/article>/g)].map(m=>m[0]).find(card=>dashboardIds(card).includes(c.id));
+ assert(liveCard?.includes('fp88-catalyst-unchecked')&&!liveCard.includes('Beleg der redaktionellen Meldung'),'Every live source gap must be explicitly marked');
+}
 assert(list.includes('keine günstige Bewertung')||list.includes('keine geprüfte Unterbewertung'));
 const fresh=api.candidateDetail('basf');
 assert(fresh.includes('BASF')&&fresh.includes('UMGEKEHRTE')===false,'Screen-only candidate must not reuse audited valuation as if available');
