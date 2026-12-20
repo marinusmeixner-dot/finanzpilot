@@ -1,17 +1,39 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-20",
+  "last_checked_date": "2026-12-21",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [],
+  "new_companies": [
+    {
+      "ticker": "MRNA",
+      "company": "Moderna",
+      "sector": "Health Care",
+      "cik": "0001682852"
+    },
+    {
+      "ticker": "ALB",
+      "company": "Albemarle Corporation",
+      "sector": "Materials",
+      "cik": "0000915913"
+    }
+  ],
   "already_known": 116,
-  "total_universe": 116,
-  "quote_checks": 0,
-  "quote_failures": [],
+  "total_universe": 118,
+  "quote_checks": 8,
+  "quote_failures": [
+    "MRNA",
+    "ALB",
+    "CHD",
+    "KHC",
+    "DG",
+    "MDLZ",
+    "MNST",
+    "KMI"
+  ],
   "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 0,
-  "total_quote_pending": 0,
+  "quote_pending_added": 2,
+  "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
 }
