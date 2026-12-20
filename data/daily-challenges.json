@@ -1,63 +1,63 @@
 {
   "schema_version": 1,
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20",
   "editor": "FinanzPilot Tagesredaktion – Primärquellen und hypothetische Rechenfälle",
   "explanation": "Drei offene Aufgaben mit Originalquellen; Modellannahmen sind ausdrücklich gekennzeichnet.",
   "tasks": [
     {
       "kind": "market",
-      "id": "2026-12-19:market:rv-demand",
-      "title": "Zyklische Nachfrage und operative Hebel",
-      "context": "Winnebago meldet für das Quartal 633,1 Mio. USD Umsatz gegenüber 702,7 Mio. USD im Vorjahr; das operative Ergebnis sank von 13,8 auf −2,4 Mio. USD.",
-      "question": "Berechne Umsatzveränderung und beide operativen Margen. Erkläre den operativen Hebel und welche Daten eine Gegenhypothese stützen würden.",
+      "id": "2026-12-20:market:power-contract",
+      "title": "Stromvertrag und Auslastungsrisiko",
+      "context": "Constellation meldete einen 20-jährigen Vertrag über 270 MW. Hypothetisch: 80 % Auslastung, 70 USD/MWh Erlös, 8760 Stunden pro Jahr.",
+      "question": "Berechne Jahresenergie und Jahresumsatz; erläutere, warum dies keine Umsatzprognose ist.",
       "rubric": [
-        "Umsatzänderung (633,1/702,7−1) ≈ −9,9 %",
-        "Operative Margen −2,4/633,1 ≈ −0,38 % und 13,8/702,7 ≈ 1,96 %; Rückgang rund 2,34 Prozentpunkte",
-        "Fixkosten verteilen sich bei geringerem Absatz auf weniger Einheiten; Mix und Restrukturierung separat prüfen",
-        "Gegenhypothese: temporärer Lagerabbau bei Händlern statt dauerhafter Nachfrageschwäche; Endkundenabsatz und Bestände prüfen"
+        "270 × 8760 × 0,8 = 1.892.160 MWh",
+        "× 70 = 132.451.200 USD pro Jahr",
+        "Vertrag umfasst auch Kapazität und nukleare Attribute; tatsächliche Preise und Lieferprofil unbekannt",
+        "Gegenhypothese: feste Kapazitätszahlungen oder Ausfallregelungen verändern Erlösrisiko; Vertragsdetails prüfen"
       ],
-      "date": "2026-12-19",
-      "source": "Winnebago Industries, Quartalsbericht",
-      "source_url": "https://winnebago.gcs-web.com/news-releases/news-release-details/winnebago-industries-reports-first-quarter-fiscal-2027-results",
-      "source_date": "2026-12-18",
-      "symbol": "WGO"
+      "date": "2026-12-20",
+      "source": "Constellation Energy, SEC Exhibit 99.1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
+      "source_date": "2026-11-09",
+      "symbol": "CEG"
     },
     {
       "kind": "research",
-      "id": "2026-12-19:research:shelf-financing",
-      "title": "CBRE: Finanzierungsspielraum oder neue Schulden?",
-      "context": "CBRE veröffentlichte am 18. Dezember eine automatische Shelf-Registrierung. Hypothetisches Modell, keine tatsächliche Emission: 200 Mio. USD neue Anleihen zu 6 %, davon 150 Mio. zur Ablösung alter Schulden zu 4 %.",
-      "question": "Berechne die Veränderung der jährlichen Zinslast und der Bruttoschulden. Erkläre, welche Belege vor einer Änderung der Investmentthese fehlen.",
+      "id": "2026-12-20:research:nuclear-funding",
+      "title": "Kreditrahmen und Investitionsrisiko",
+      "context": "Constellation meldete eine bedingte staatliche Kreditzusage bis 5 Mrd. USD. Modell: 3 Mrd. USD tatsächlich gezogen, 4 % Zins, 0,2 Mrd. USD jährlicher zusätzlicher operativer Mittelzufluss vor Zinsen.",
+      "question": "Berechne Zinslast und verbleibenden Mittelzufluss; welche Voraussetzungen fehlen für eine Bewertung?",
       "rubric": [
-        "Neue Zinsen 12 Mio. USD, wegfallende Zinsen 6 Mio. USD, netto +6 Mio. USD jährlich vor Steuern",
-        "Bruttoschulden steigen um 50 Mio. USD; Nettoschulden hängen von Mittelverwendung ab",
-        "Registrierung allein belegt weder Emission noch Konditionen; konkreten Prospektnachtrag und Bilanz prüfen",
-        "Gegenhypothese: längere Laufzeit reduziert Refinanzierungsrisiko oder Investitionen erwirtschaften mehr als zusätzliche Kapitalkosten"
+        "3 Mrd. × 4 % = 120 Mio. USD Zinsen jährlich",
+        "200 − 120 = 80 Mio. USD vor Tilgung, Steuern und weiteren Investitionen",
+        "Bedingte Zusage ist keine Auszahlung; tatsächliche Konditionen und Projektkosten prüfen",
+        "Gegenhypothese: Verzögerung oder Kostenüberschreitung kann den Überschuss aufzehren; Baufortschritt und Vertragsbedingungen prüfen"
       ],
-      "date": "2026-12-19",
-      "source": "CBRE Group, SEC S-3ASR",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1138118/000119312526503390/d164951ds3asr.htm",
-      "source_date": "2026-12-18",
-      "symbol": "CBRE"
+      "date": "2026-12-20",
+      "source": "Constellation Energy, SEC Exhibit 99.1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
+      "source_date": "2026-11-09",
+      "symbol": "CEG"
     },
     {
       "kind": "learning",
-      "id": "2026-12-19:learning:cash-conversion",
-      "title": "Cashflow trotz bereinigtem Gewinn",
-      "context": "Winnebago meldet operativen Mittelabfluss von 60,7 Mio. USD gegenüber einem Zufluss von 25,4 Mio. USD im Vorjahresquartal. Modellannahme: Investitionsauszahlungen von 12 Mio. USD in beiden Quartalen.",
-      "question": "Berechne den vereinfachten freien Cashflow beider Quartale und seine Veränderung. Erkläre, warum ein einzelnes Quartal keine belastbare Unternehmensbewertung erlaubt.",
+      "id": "2026-12-20:learning:eps-quality",
+      "title": "Gewinnwachstum und Bewertungsgrenzen",
+      "context": "Constellation meldete bereinigtes Quartalsergebnis je Aktie von 5,06 USD nach 3,04 USD; Jahresprognose 12,50–12,80 USD bereinigt. Hypothetischer Aktienkurs 250 USD.",
+      "question": "Berechne Gewinnwachstum und modellhaftes KGV anhand der Mitte der Jahresprognose; erkläre die Grenzen.",
       "rubric": [
-        "Vereinfachter FCF = operativer Cashflow minus Investitionsauszahlungen",
-        "Aktuell −72,7 Mio. USD; Vorjahr +13,4 Mio. USD; Veränderung −86,1 Mio. USD",
-        "Investitionen sind hypothetisch, kein berichteter FCF; Akquisitionen und Finanzierung separat betrachten",
-        "Gegenhypothese: saisonaler Aufbau des Working Capital kehrt sich später um; Lager, Forderungen und mehrjährige Cashflows prüfen"
+        "5,06/3,04 − 1 ≈ 66,4 %",
+        "Prognosemitte 12,65 USD; 250/12,65 ≈ 19,8",
+        "Hypothetischer Kurs, bereinigte Prognose statt realisiertem GAAP-Gewinn; kein aktuelles KGV",
+        "Gegenhypothese: Übernahmeeffekte und hoher Investitionsbedarf können Gewinnwachstum ohne entsprechendes Wachstum des freien Cashflows erzeugen"
       ],
-      "date": "2026-12-19",
-      "source": "Winnebago Industries, Quartalsbericht",
-      "source_url": "https://winnebago.gcs-web.com/news-releases/news-release-details/winnebago-industries-reports-first-quarter-fiscal-2027-results",
-      "source_date": "2026-12-18",
-      "symbol": "WGO"
+      "date": "2026-12-20",
+      "source": "Constellation Energy, SEC Exhibit 99.1",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
+      "source_date": "2026-11-09",
+      "symbol": "CEG"
     }
   ]
 }
