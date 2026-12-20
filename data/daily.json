@@ -1,8 +1,8 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T08:57:48+01:00",
+  "updated_at": "2026-12-20T12:57:14+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Madison Air schließt ebm-papst-Übernahme ab; ICE und Darden bleiben im Fokus.",
+  "intro": "Madison Air, ICE und Rocket Lab: Übernahmen verändern Finanzierung und Cashflow.",
   "lesson_id": "valuation",
   "stories": [
     {
@@ -75,6 +75,42 @@
           }
         ],
         "conclusion": "Lernfrage: Bei hypothetischen zusätzlichen Schulden von 2 Mrd. USD zu 5 % entstehen jährlich 100 Mio. USD Zinsen. Warum wäre damit eine erwartete Kosteneinsparung gleicher Höhe noch kein Beleg für einen positiven zusätzlichen freien Cashflow? Berücksichtige Steuern, Integration und Investitionen."
+      }
+    },
+    {
+      "id": "2026-12-17-rklb-iridium-close",
+      "title": "Rocket Lab übernimmt Iridium: Wiederkehrende Erlöse treffen auf Kapitalbedarf",
+      "published": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "Unternehmen",
+      "symbols": [
+        "RKLB"
+      ],
+      "source": "Rocket Lab, SEC Form 8-K und Unternehmensmeldung, 17.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_8k.htm",
+      "why": "Rocket Lab hat Iridium am 17. Dezember übernommen; je Iridium-Aktie wurden 27 USD in bar und 0,4 Rocket-Lab-Aktien vereinbart.",
+      "impact": "Wiederkehrende Dienstleistungserlöse können das Startgeschäft ergänzen; Schulden, Verwässerung und Ersatzinvestitionen begrenzen den Nutzen.",
+      "article": {
+        "lead": "Rocket Lab (Nasdaq: RKLB) verbindet nach dem vollzogenen Erwerb von Iridium die Herstellung und den Start von Satelliten mit dem Betrieb eines Kommunikationsnetzes.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Katalysator",
+            "text": "Während Starts und Satellitenbau projektabhängige Erlöse liefern, verkauft Iridium laufende Kommunikationsdienste an Unternehmen und Behörden. Das bestehende Netz mit 66 Satelliten kann die Abhängigkeit von einzelnen Startterminen reduzieren. Der Zusammenschluss allein beweist jedoch weder zusätzliche Nachfrage noch höhere Margen."
+          },
+          {
+            "heading": "Finanzierung und Cashflow",
+            "text": "Der Baranteil wird aus vorhandener Liquidität einschließlich der Erlöse einer Aktienplatzierung finanziert. Kredite von Iridium über 1,775 Mrd. USD bleiben bestehen. Iridium meldete für 2025 871,7 Mio. USD Umsatz und 495 Mio. USD OEBITDA. Diese unternehmenseigene Ergebniskennzahl ist kein freier Cashflow: Zinsen, Steuern, Investitionen und Veränderungen des Betriebskapitals sind gesondert zu prüfen. Quelle: https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-completes-iridium-acquisition-creating-end-end-space"
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Aktienausgabe verwässert bestehende Beteiligungen; der Baranteil bindet Liquidität. Der Ersatz alter Satelliten kann hohe Investitionen erfordern. Gegenhypothese: gemeinsame Entwicklung und Starts senken die Kosten des Netzausbaus und stabilisieren den Mittelzufluss. Prüfen lässt sich dies an Kundenbindung, Investitionsausgaben, operativem Cashflow und Nettoverschuldung nach Integration. Der Kaufabschluss ist kein Beleg für realisierte Synergien."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Für einen belastbaren Wert je Aktie fehlen normalisierte konsolidierte Cashflows, Ersatzinvestitionen, Nettoschulden einschließlich Leasing, verwässerte Aktienzahl, Kapitalkosten und ein unabhängig geprüfter Kurs. Ein Vergleich mit einem Satellitendienstleister wie Globalstar oder einem USD-Welt-ETF erfordert gleiche Kurszeiträume und Währungen; Abwarten auf konsolidierte Berichte ist eine Alternative."
+          }
+        ],
+        "conclusion": "Lernfrage: Bei einem rein hypothetischen Rocket-Lab-Kurs von 50 USD ergibt sich ein Gegenwert von 27 + 0,4 × 50 = 47 USD je Iridium-Aktie. Bei 40 USD wären es 43 USD. Warum ist dies weder der tatsächliche Kaufpreis des gesamten Unternehmens noch ein fairer Wert je Rocket-Lab-Aktie? Berücksichtige Aktienzahl, Schulden und künftigen Cashflow."
       }
     },
     {
