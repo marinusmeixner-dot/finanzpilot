@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:39:32.681708Z",
+  "updated_at": "2026-12-20T16:07:58.755539Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-7079e73dcd21e4e6b5",
+      "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+      "published_at": "2026-12-20T14:23:16Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-cbef44712d45dc17af",
       "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
@@ -487,51 +496,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
       "published_at": "2026-12-16T16:38:53Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-86e03a1c9d89cfc652",
-      "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-      "published_at": "2026-12-16T16:07:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-51ab7ec3c721956509",
-      "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-      "published_at": "2026-12-16T15:27:13Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-877e076ca7884c43bf",
-      "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-      "published_at": "2026-12-16T14:02:51Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0cd8cdb7e13f546a8b",
-      "title": "Reiche verstärkt Gasvorsorge für den Winter",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
-      "published_at": "2026-12-16T13:16:05Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-06e9d09dcca4f69d6f",
-      "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-      "published_at": "2026-12-16T13:04:58Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
