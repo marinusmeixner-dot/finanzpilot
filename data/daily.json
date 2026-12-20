@@ -1,10 +1,46 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T05:55:25+01:00",
+  "updated_at": "2026-12-20T08:57:48+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "ICE schließt MarketAxess-Übernahme ab; Darden und Carnival bleiben im Fokus.",
+  "intro": "Madison Air schließt ebm-papst-Übernahme ab; ICE und Darden bleiben im Fokus.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-mair-ebmpapst-close",
+      "title": "Madison Air übernimmt ebm-papst: Wachstum mit neuer Zinslast",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "MAIR"
+      ],
+      "source": "Madison Air, SEC Form 8-K und Exhibit 99.1, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2098430/000162828026080237/mair-20261217.htm",
+      "why": "Madison Air schloss die Übernahme für vorläufig 4,43 Mrd. EUR in bar ab.",
+      "impact": "Neue variable Kredite erhöhen die Anforderungen an den operativen Mittelzufluss und die Refinanzierung.",
+      "article": {
+        "lead": "Madison Air Solutions (NYSE: MAIR) hat am 18. Dezember den deutschen Ventilationsspezialisten ebm-papst übernommen.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Katalysator",
+            "text": "Madison Air verkauft Lösungen für Luftqualität und Luftführung. ebm-papst ergänzt das Angebot mit Ventilatoren für Luft-, Kälte- und Klimatechnik. Ersatzteile und Service können zusätzliche Erlöse liefern; die vom Management erwartete Marktausweitung ist noch kein realisierter Umsatz. Quelle: https://www.ebmpapst.com/de/de/newsroom/news/2026/closing.html"
+          },
+          {
+            "heading": "Finanzierung und Cashflow",
+            "text": "Der vorläufige Barkaufpreis beträgt 4.428,8 Mio. EUR. Neue Kredite über 1.575 Mio. USD und 1.200 Mio. EUR finanzieren einen Teil davon; übrige Mittel stammen aus vorhandener Liquidität einschließlich einer Aktienplatzierung. Die variablen Zinsen orientieren sich an SOFR beziehungsweise EURIBOR. Ein hypothetischer Anstieg beider Referenzzinsen um einen Prozentpunkt erhöht die jährliche Zinslast vor Tilgung und Absicherung um 15,75 Mio. USD plus 12 Mio. EUR."
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Die Unternehmensleitung erwartet ab dem dritten Jahr jährliche Synergien von 160 Mio. USD. Diese sind keine bereits erzielten Mittelzuflüsse. Integrationsausgaben, Kundenverluste und höhere Zinsen können sie aufzehren. Die Kredite laufen grundsätzlich bis 2033, können aber bei nicht rechtzeitig refinanzierten Altanleihen bereits 2029 fällig werden. Gegenhypothese: gemeinsame Vertriebswege und bessere Auslastung steigern die Mittelzuflüsse schneller als die Finanzierungskosten. Prüfkriterien sind realisierte Einsparungen, Investitionen, operative Mittelzuflüsse und Nettoverschuldung."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Ein erwarteter Anstieg des bereinigten Gewinns je Aktie ersetzt keine Cashflow-Bewertung. Für einen belastbaren Unternehmenswert fehlen hier normalisierte konsolidierte Cashflows, Erhaltungsinvestitionen, Nettoschulden einschließlich Leasing, verwässerte Aktienzahl, Kapitalkosten und ein unabhängig geprüfter Kurs. Ein Vergleich mit einem Klimatechnikunternehmen wie Carrier oder einem USD-Welt-ETF erfordert gleiche Kurszeiträume und Währungen; Abwarten bleibt eine Alternative."
+          }
+        ],
+        "conclusion": "Lernfrage: Rechne die zusätzliche hypothetische Zinslast bei einem Prozentpunkt Zinsanstieg mit dem im SEC-Bericht genannten Wechselkurs von 1,0714 USD je EUR um. Ergebnis: rund 28,61 Mio. USD jährlich vor Absicherung und Tilgung. Warum darf dieser Betrag nicht einfach mit erwarteten Synergien zu einem freien Cashflow verrechnet werden? Berücksichtige Steuern, Integrationskosten und Investitionen."
+      }
+    },
     {
       "id": "2026-12-18-ice-marketaxess-close",
       "title": "ICE übernimmt MarketAxess: Wachstum gegen Finanzierungskosten",
