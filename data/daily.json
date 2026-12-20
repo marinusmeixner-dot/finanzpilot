@@ -1,10 +1,46 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T12:57:14+01:00",
+  "updated_at": "2026-12-20T20:57:36+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Madison Air, ICE und Rocket Lab: Übernahmen verändern Finanzierung und Cashflow.",
+  "intro": "Progressive, Madison Air und ICE: Übernahmen binden Kapital und verändern künftige Mittelzuflüsse.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-pgr-fetch-agreement",
+      "title": "Progressive plant Fetch-Übernahme: Kundenbindung muss Kapitalbedarf rechtfertigen",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "PGR"
+      ],
+      "source": "Progressive, SEC Form 8-K Exhibit 99, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/progressivedecember2026ann.htm",
+      "why": "Progressive vereinbarte den Kauf von Fetch für rund 1,2 Mrd. USD in bar; Genehmigungen stehen aus.",
+      "impact": "Zusätzliche Vertriebswege könnten die Kundenbindung stärken, müssen aber den Kapitaleinsatz und Integrationsaufwand rechtfertigen.",
+      "article": {
+        "lead": "Der US-Versicherer Progressive (NYSE: PGR) will den Tierversicherungsvermittler Fetch von Warburg Pincus übernehmen. Der Vertrag ist noch kein vollzogener Kauf.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Katalysator",
+            "text": "Progressive verdient vor allem an Versicherungsprämien und Kapitalanlageerträgen. Fetch arbeitet als Managing General Agent, also als spezialisierter Vermittler und Verwalter von Versicherungsverträgen, und betreut mehr als 600.000 versicherte Tiere. Vermittlungsvergütung und Versicherungsprämien sind wirtschaftlich nicht gleichzusetzen. Kontakte zu Tierheimen und Züchtern eröffnen einen zusätzlichen Vertriebskanal."
+          },
+          {
+            "heading": "Kapitalbedarf und Cashflow",
+            "text": "Der vereinbarte Barkaufpreis beträgt rund 1,2 Mrd. USD. Bei Vollzug fließt Kapital ab; die Finanzierung und die nachhaltig verfügbaren Mittelzuflüsse von Fetch sind in der Meldung nicht quantifiziert. Als rein hypothetische Hürde entsprechen 8 Prozent jährlicher Rendite auf den Kaufpreis 96 Mio. USD jährlich. Das ist keine Prognose und kein ermittelter Kapitalkostensatz."
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Genehmigungen, Integrationskosten, steigende Tierarztkosten und Wettbewerb können den Nutzen begrenzen. Die Gegenhypothese lautet, dass zusätzliche Produkte die Kundenbindung verbessern und Vertriebskosten je Kunde reduzieren. Prüfen lässt sich dies künftig anhand von Vertragsverlängerungen, Akquisitionskosten, Vermittlungsmargen und tatsächlich verfügbaren Mittelzuflüssen; das Managementargument allein reicht nicht."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Ohne normalisierte Ergebnisse, Kapitalanforderungen, Finanzierungskosten und belastbare Angaben zur Risikotragung ist keine Kaufpreismultiple oder faire Bewertung ableitbar. Bei Versicherern sind ausschüttbare Mittel nach regulatorischem Kapitalbedarf besonders wichtig. Ein Vergleich mit anderen Sachversicherern oder einem USD-Welt-ETF benötigt einheitliche Kursstichtage und Währungen; auch Abwarten auf den Vollzug ist eine Vergleichsalternative."
+          }
+        ],
+        "conclusion": "Lernfrage: Welche jährlichen zusätzlichen ausschüttbaren Mittel wären bei einer hypothetischen Renditehürde von 8 Prozent auf 1,2 Mrd. USD erforderlich? 96 Mio. USD. Erkläre, weshalb dieser vereinfachte Wert weder eine DCF-Bewertung noch eine Prognose darstellt: Wachstum, Zeitwert, Kapitalbedarf und Integrationskosten fehlen."
+      }
+    },
     {
       "id": "2026-12-18-mair-ebmpapst-close",
       "title": "Madison Air übernimmt ebm-papst: Wachstum mit neuer Zinslast",
