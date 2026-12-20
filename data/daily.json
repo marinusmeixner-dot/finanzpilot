@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-19",
-  "updated_at": "2026-12-19T08:04:46+01:00",
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T05:55:25+01:00",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Darden meldet Restaurantwachstum, Carnival starke Frühbuchungen und Winnebago schwache Nachfrage.",
+  "intro": "ICE schließt MarketAxess-Übernahme ab; Darden und Carnival bleiben im Fokus.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-ice-marketaxess-close",
+      "title": "ICE übernimmt MarketAxess: Wachstum gegen Finanzierungskosten",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "ICE"
+      ],
+      "source": "Intercontinental Exchange, Abschlussmeldung und SEC Form 8-K, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585d8k.htm",
+      "why": "ICE hat MarketAxess am 18. Dezember übernommen; der vereinbarte Barpreis beträgt 167 USD je Aktie.",
+      "impact": "Die Kombination erweitert das Anleihegeschäft, bindet aber Kapital und erhöht die Anforderungen an den Schuldenabbau.",
+      "article": {
+        "lead": "Der Börsen- und Datenanbieter ICE (NYSE: ICE) hat die im Juli vereinbarte Übernahme der elektronischen Anleihehandelsplattform MarketAxess abgeschlossen.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Katalysator",
+            "text": "ICE verdient unter anderem an Handels- und Clearinggebühren sowie Datenabonnements. MarketAxess ergänzt den institutionellen Anleihehandel. Die Kombination kann zusätzliche Transaktionen und Datenumsätze ermöglichen; der Abschluss allein belegt noch keine zusätzlichen Erlöse."
+          },
+          {
+            "heading": "Cashflow und Kapitalstruktur",
+            "text": "Vor dem Abschluss meldete ICE zum 30. September 23,3 Mrd. USD ausstehende Schulden und 936 Mio. USD frei verfügbare liquide Mittel. Der operative Mittelzufluss der ersten neun Monate betrug 4,5 Mrd. USD. Diese historischen Zahlen sind keine Pro-forma-Bilanz nach der Übernahme. Quelle: https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-Reports-Third-Quarter-2026/default.aspx"
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "ICE erwartet jährlich rund 100 Mio. USD Kosteneinsparungen nach vollständiger Integration innerhalb von drei Jahren. Höhere Zinsen, Integrationskosten oder abwandernde Kunden können den Nutzen mindern. Die Gegenhypothese ist, dass zusätzliche Liquidität und gemeinsame Datenprodukte die Kundenbindung erhöhen. Prüfkriterien sind Handelsvolumen, wiederkehrende Erlöse, tatsächliche Einsparungen und Nettoverschuldung. Quelle: https://ir.theice.com/press/news-details/2026/Intercontinental-Exchange-Completes-Acquisition-of-MarketAxess-Creating-a-Premier-Fixed-Income-Marketplace/default.aspx"
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "Die erwartete Steigerung des bereinigten Gewinns je Aktie ist kein Nachweis steigender freier Cashflows. Für eine Bewertung fehlen die konsolidierte Kapitalstruktur, normalisierte Investitionen, Integrationsauszahlungen, Aktienzahl, Kapitalkosten und ein unabhängig geprüfter Kurs. CME Group oder ein USD-Welt-ETF sind mögliche Vergleichsobjekte; ohne identische Kurszeiträume und Währung ist keine relative Renditeaussage belastbar."
+          }
+        ],
+        "conclusion": "Lernfrage: Bei hypothetischen zusätzlichen Schulden von 2 Mrd. USD zu 5 % entstehen jährlich 100 Mio. USD Zinsen. Warum wäre damit eine erwartete Kosteneinsparung gleicher Höhe noch kein Beleg für einen positiven zusätzlichen freien Cashflow? Berücksichtige Steuern, Integration und Investitionen."
+      }
+    },
     {
       "id": "2026-12-18-darden-sales-capital",
       "title": "Darden: Restaurantwachstum trifft auf steigende Kosten",
@@ -2506,6 +2542,6 @@
       }
     }
   ],
-  "learning_note": "Wiederkehrende Vertragskennzahlen, Umsatzerfassung, GAAP-Ergebnis und Cashflow unterscheiden. Monats- und Dreimonatsveränderungen nicht vermischen.",
+  "learning_note": "Lernfrage: Bei hypothetischen zusätzlichen Schulden von 2 Mrd. USD zu 5 % entstehen jährlich 100 Mio. USD Zinsen. Warum wäre damit eine erwartete Kosteneinsparung gleicher Höhe noch kein Beleg für einen positiven zusätzlichen freien Cashflow? Berücksichtige Steuern, Integration und Investitionen.",
   "important": "Quellen sind kostenlos zugängliche Behörden- oder Unternehmensseiten. Eigene Einordnung ist keine Anlageempfehlung."
 }
