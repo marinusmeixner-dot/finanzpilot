@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T11:58:16.520188Z",
+  "updated_at": "2026-12-20T12:39:32.681708Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-cbef44712d45dc17af",
+      "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+      "published_at": "2026-12-20T12:21:16Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-f6c43dfe2227a20e3b",
       "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
@@ -523,24 +532,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
       "published_at": "2026-12-16T13:04:58Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9d5dfbfb0334225300",
-      "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
-      "published_at": "2026-12-16T12:21:52Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a1b7acccecb99d48c7",
-      "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-bbc-finanzierung-100.html",
-      "published_at": "2026-12-16T11:59:54Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
