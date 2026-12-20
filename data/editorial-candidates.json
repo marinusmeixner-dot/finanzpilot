@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T07:59:01.193412Z",
+  "updated_at": "2026-12-20T10:48:53.523923Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-f6c43dfe2227a20e3b",
+      "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+      "published_at": "2026-12-20T10:42:44Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-a36dba403bf52e9069",
       "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
@@ -559,24 +568,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
       "published_at": "2026-12-16T11:05:05Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-4e659273c829432e44",
-      "title": "Update Wirtschaft vom 16.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702112.html",
-      "published_at": "2026-12-16T09:16:27Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9a627a6bc016ce577e",
-      "title": "Nvidia-Chef Huang räumt Berichten zufolge weitere Affären ein",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html",
-      "published_at": "2026-12-16T08:25:27Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
