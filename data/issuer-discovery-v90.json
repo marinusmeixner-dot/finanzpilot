@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "MRNA",
-      "company": "Moderna",
-      "sector": "Health Care",
-      "cik": "0001682852"
+      "ticker": "PSX",
+      "company": "Phillips 66",
+      "sector": "Energy",
+      "cik": "0001534701"
     },
     {
-      "ticker": "ALB",
-      "company": "Albemarle Corporation",
-      "sector": "Materials",
-      "cik": "0000915913"
+      "ticker": "DLTR",
+      "company": "Dollar Tree",
+      "sector": "Consumer Staples",
+      "cik": "0000935703"
     }
   ],
-  "already_known": 116,
-  "total_universe": 118,
-  "quote_checks": 8,
+  "already_known": 118,
+  "total_universe": 120,
+  "quote_checks": 2,
   "quote_failures": [
-    "MRNA",
-    "ALB",
-    "CHD",
-    "KHC",
-    "DG",
-    "MDLZ",
-    "MNST",
-    "KMI"
+    "PSX",
+    "DLTR"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "MRNA",
+    "ALB"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
