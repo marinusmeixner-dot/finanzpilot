@@ -2,9 +2,47 @@
   "date": "2026-12-21",
   "updated_at": "2026-12-21",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Trane erweitert mit einem geplanten Milliardenkauf sein Kühltechnikangebot; STMicroelectronics hat den Photonik-Kauf vollzogen.",
+  "intro": "Vistra bindet bestehenden Atomstrom langfristig und prüft neue Reaktoren; Trane plant einen Milliardenkauf in der Kühltechnik.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-21-vst-beaver-valley",
+      "title": "Vistra: langfristiger Atomstromvertrag und separate Reaktoroption",
+      "published": "2026-12-21",
+      "date": "2026-12-21",
+      "category": "Unternehmen",
+      "symbols": [
+        "VST",
+        "AMZN",
+        "XE"
+      ],
+      "source": "Vistra, SEC Form 8-K, 21.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "why": "Amazon vereinbart einen 20-jährigen Vertrag über 1.872 MW aus Beaver Valley; ein separates 960-MW-Neubauprojekt wird auf Machbarkeit geprüft.",
+      "impact": "Langfristige Absatzbindung kann Erlösrisiken verändern; Neubau bleibt eine bedingte Investitionsoption.",
+      "article": {
+        "lead": "Vistra (NYSE: VST) meldet zwei wirtschaftlich unterschiedliche Vereinbarungen mit Amazon: einen Vertrag für bestehende Erzeugung und Entwicklungsarbeit für mögliche neue Reaktoren. Der Bestandsvertrag beginnt am 1. Januar 2027 und erreicht Anfang 2029 den vollen Umfang.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Bestandsvertrag",
+            "text": "Vistra verbindet Stromerzeugung mit Stromvertrieb. Kraftwerke verdienen an verkaufter Energie und weiteren vertraglich vergüteten Leistungen. Die Bindung eines großen Abnehmers kann die Abhängigkeit von kurzfristigen Marktpreisen reduzieren, je nach Preisformel aber auch Chancen bei steigenden Preisen begrenzen. Die vereinbarte Leistung ist nicht mit einer garantierten jährlichen Energiemenge gleichzusetzen."
+          },
+          {
+            "heading": "Neubau als eigenständige Option",
+            "text": "Das zweite Vorhaben betrifft zwölf mögliche Xe-100-Reaktoren mit insgesamt 960 MW. Amazon unterstützt die Entwicklung; Vistra beschreibt seinen Aufwand für diese Phase als gering. Standortplanung, Genehmigungen und Kostenschätzung gehen einer endgültigen Investitionsentscheidung voraus. Quelle: https://x-energy.com/news/x-energy-amazon-vistra-announce-1-gw-advanced-smr-project-in-pennsylvania/ . Entwicklungsfinanzierung ist keine Zusage, sämtliche späteren Baukosten zu übernehmen."
+          },
+          {
+            "heading": "Cashflow, Risiken und Gegenhypothese",
+            "text": "Ein langfristiger Vertrag kann die Planbarkeit verbessern, wenn Vergütung, Verfügbarkeit und Kosten zusammenpassen. Wartung, Brennstoff, ungeplante Stillstände und Ersatzstrom können den Mittelzufluss mindern. Die Gegenhypothese zur positiven Vertragswirkung lautet, dass eine ungünstige Preisbindung oder hohe Betriebskosten die Rendite begrenzen. Beim Neubau kommen Genehmigungs-, Bauzeit- und Kostenüberschreitungsrisiken hinzu. Beobachtbar sind künftige Vertragsangaben, Kraftwerksverfügbarkeit, Investitionsbudgets und die endgültige Investitionsentscheidung."
+          },
+          {
+            "heading": "Bewertung und Vergleich",
+            "text": "Ohne Vertragspreis, Lieferprofil, normalisierte Betriebskosten und Investitionsbedarf ist kein zusätzlicher freier Cashflow belastbar berechenbar. Für den Neubau fehlen insbesondere Baukosten, Finanzierungsstruktur und belastbarer Betriebsbeginn. Eine Bewertung müsste Bestandsvertrag und risikogewichtete Neubauoption getrennt modellieren. Constellation Energy ist ein möglicher Branchenvergleich; ein USD-Welt-ETF oder Abwarten auf weitere Vertragsdaten sind Alternativen. Ohne geprüfte Kursbasis und gleiche Zeitfenster wird keine relative Rendite behauptet."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum darf man 1.872 MW und 960 MW nicht als sofort zusätzliche Erzeugungsleistung addieren? Die erste Zahl betrifft vorhandene Anlagen und einen Absatzvertrag; die zweite ein noch nicht beschlossenes Neubauprojekt. MW misst Leistung, nicht Jahresenergie oder Gewinn."
+      }
+    },
     {
       "id": "2026-12-21-tt-bac-agreement",
       "title": "Trane plant Milliardenkauf: Kühltechnik für Rechenzentren muss Kapitalrendite liefern",
