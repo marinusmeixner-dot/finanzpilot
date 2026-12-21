@@ -211,6 +211,44 @@
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
     },
     {
+      "id": "amazon",
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "sector": "Retail & Cloud",
+      "bucket": "watch_and_verify",
+      "review_kind": "old_catalyst",
+      "radar_priority": "A_research_first",
+      "decision_stage": "source_based_watch",
+      "primary_cashflow_ready": true,
+      "price_asof": "2026-12-18",
+      "evidence_date": "2026-12-21",
+      "evidence_age_days": null,
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "evidence_title": "Vistra: langfristiger Atomstromvertrag und separate Reaktoroption",
+      "why_now": "Älterer Unternehmensanlass – nach neueren Fakten suchen",
+      "first_rejection": "Kapitalintensive KI-Rechenzentren drücken den Free Cashflow trotz steigenden operativen Gewinns.",
+      "needs_before_investment": [
+        "FCF als CFO minus Capex (auch Leases/Finanzierungsanteile) überleiten",
+        "Trennung von AWS/Handel, Finanzierung und IT-Immobilienverpflichtungen",
+        "Nettoschulden/Leases, verwässerte Aktienzahl, nachhaltiger Cashflow und DCF-WACC",
+        "Nachhaltig finanzierbares Capex-Niveau bei AWS-Wachstum und 2027-Guidance prüfen"
+      ],
+      "next_checks": [
+        "Unternehmensmeldung mit neuerem Geschäftsbericht und Markterwartung abgleichen",
+        "Vorliegende TTM-Cashflows und Kapitalbindung auf Nachhaltigkeit testen",
+        "FCF als CFO minus Capex (auch Leases/Finanzierungsanteile) überleiten"
+      ],
+      "alternatives": {
+        "peer_count": 3,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
+    {
       "id": "corero-network-security",
       "ticker": "NYA1.F",
       "company": "Corero Network Security plc",
@@ -287,44 +325,6 @@
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
     },
     {
-      "id": "amazon",
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "sector": "Retail & Cloud",
-      "bucket": "watch_and_verify",
-      "review_kind": "old_catalyst",
-      "radar_priority": "B_watchlist",
-      "decision_stage": "source_based_watch",
-      "primary_cashflow_ready": true,
-      "price_asof": "2026-12-18",
-      "evidence_date": "2026-11-01",
-      "evidence_age_days": 47,
-      "evidence_url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-      "evidence_title": "KI-Boom trifft auf Investitionskosten: Warum Umsatzwachstum allein nicht reicht",
-      "why_now": "Älterer Unternehmensanlass – nach neueren Fakten suchen",
-      "first_rejection": "Kapitalintensive KI-Rechenzentren drücken den Free Cashflow trotz steigenden operativen Gewinns.",
-      "needs_before_investment": [
-        "FCF als CFO minus Capex (auch Leases/Finanzierungsanteile) überleiten",
-        "Trennung von AWS/Handel, Finanzierung und IT-Immobilienverpflichtungen",
-        "Nettoschulden/Leases, verwässerte Aktienzahl, nachhaltiger Cashflow und DCF-WACC",
-        "Nachhaltig finanzierbares Capex-Niveau bei AWS-Wachstum und 2027-Guidance prüfen"
-      ],
-      "next_checks": [
-        "Unternehmensmeldung mit neuerem Geschäftsbericht und Markterwartung abgleichen",
-        "Vorliegende TTM-Cashflows und Kapitalbindung auf Nachhaltigkeit testen",
-        "FCF als CFO minus Capex (auch Leases/Finanzierungsanteile) überleiten"
-      ],
-      "alternatives": {
-        "peer_count": 3,
-        "etf_count": 3,
-        "benchmark_names": [
-          "iShares MSCI ACWI ETF",
-          "SPDR S&P 500 ETF"
-        ]
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
       "id": "profile-eoan-de",
       "ticker": "EOAN.DE",
       "company": "E.ON SE",
@@ -396,6 +396,44 @@
         "benchmark_names": [
           "Vanguard FTSE All-World UCITS ETF",
           "iShares STOXX Europe 600 UCITS ETF (DE)"
+        ]
+      },
+      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
+    },
+    {
+      "id": "index-vst",
+      "ticker": "VST",
+      "company": "Vistra Corp.",
+      "sector": "Utilities",
+      "bucket": "watch_and_verify",
+      "review_kind": "old_catalyst",
+      "radar_priority": "B_watchlist",
+      "decision_stage": "editorial_screen",
+      "primary_cashflow_ready": false,
+      "price_asof": "2026-12-18",
+      "evidence_date": "2026-12-21",
+      "evidence_age_days": null,
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "evidence_title": "Vistra: langfristiger Atomstromvertrag und separate Reaktoroption",
+      "why_now": "Älterer Unternehmensanlass – nach neueren Fakten suchen",
+      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
+      "needs_before_investment": [
+        "Primärbericht/Cashflow",
+        "Aktuelle Aktienzahl und Bilanz",
+        "Nachvollziehbare künftige Cashflows",
+        "Bewertung mit Sicherheitsspanne"
+      ],
+      "next_checks": [
+        "Unternehmensmeldung mit neuerem Geschäftsbericht und Markterwartung abgleichen",
+        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
+        "Primärbericht/Cashflow"
+      ],
+      "alternatives": {
+        "peer_count": 0,
+        "etf_count": 3,
+        "benchmark_names": [
+          "iShares MSCI ACWI ETF",
+          "SPDR S&P 500 ETF"
         ]
       },
       "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
@@ -4587,44 +4625,6 @@
       "ticker": "VICI",
       "company": "Vici Properties",
       "sector": "Real Estate",
-      "bucket": "watch_and_verify",
-      "review_kind": "technical_only",
-      "radar_priority": "C_screen_only",
-      "decision_stage": "technical_screen",
-      "primary_cashflow_ready": false,
-      "price_asof": "2026-12-18",
-      "evidence_date": null,
-      "evidence_age_days": null,
-      "evidence_url": null,
-      "evidence_title": null,
-      "why_now": "Reines Kurs-/Branchensignal – kein belegter Geschäftskatalysator",
-      "first_rejection": "Ohne Primärquellen kann noch keine Investmentthese widerlegt werden.",
-      "needs_before_investment": [
-        "Primärbericht/Cashflow",
-        "Aktuelle Aktienzahl und Bilanz",
-        "Nachvollziehbare künftige Cashflows",
-        "Bewertung mit Sicherheitsspanne"
-      ],
-      "next_checks": [
-        "Originalbericht/Emittentenzuordnung zum Signal und mögliche Umsatzwirkung prüfen",
-        "CFO, Capex, Free Cashflow und Verschuldung aus Primärberichten belegen",
-        "Primärbericht/Cashflow"
-      ],
-      "alternatives": {
-        "peer_count": 0,
-        "etf_count": 3,
-        "benchmark_names": [
-          "iShares MSCI ACWI ETF",
-          "SPDR S&P 500 ETF"
-        ]
-      },
-      "diligence_posture": "Recherchepriorität; ausdrücklich keine Kauf-, Short- oder fairer-Wert-Aussage"
-    },
-    {
-      "id": "index-vst",
-      "ticker": "VST",
-      "company": "Vistra Corp.",
-      "sector": "Utilities",
       "bucket": "watch_and_verify",
       "review_kind": "technical_only",
       "radar_priority": "C_screen_only",

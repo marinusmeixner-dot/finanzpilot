@@ -6,9 +6,10 @@
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
   "total_issuers": 127,
   "with_price_history": 124,
-  "research_priority_count": 0,
+  "research_priority_count": 1,
   "missing_quote_count": 3,
   "front_page_candidate_ids": [
+    "amazon",
     "index-exr",
     "munichre",
     "costco",
@@ -19,8 +20,7 @@
     "index-foxa",
     "profile-eoan-de",
     "index-sbac",
-    "index-abnb",
-    "allianz"
+    "index-abnb"
   ],
   "benchmark_universe": [
     {
@@ -85,6 +85,92 @@
     }
   ],
   "candidates": [
+    {
+      "id": "amazon",
+      "ticker": "AMZN",
+      "company": "Amazon",
+      "sector": "Retail & Cloud",
+      "country": "US",
+      "currency": "USD",
+      "origin": "liquid_research_universe",
+      "curated_id": "amazon",
+      "has_curated_dossier": true,
+      "lifecycle": "active",
+      "research_priority": "A_research_first",
+      "technical_research_score": 79,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 251,
+        "adjusted_close": 264.38,
+        "return_21d_pct": -1.25,
+        "return_63d_pct": 2.29,
+        "return_126d_pct": 13.57,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": 9.59,
+        "ma50": 256.5926,
+        "ma200": 249.7072,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -6.92,
+        "volatility_21d_annualized_pct": 34.8,
+        "currency": "USD"
+      },
+      "editorial_evidence": {
+        "id": "2026-12-21-vst-beaver-valley",
+        "title": "Vistra: langfristiger Atomstromvertrag und separate Reaktoroption",
+        "date": "2026-12-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+        "source": "Vistra, SEC Form 8-K, 21.12.2026",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 0,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": 9.59,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": 7.94,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": 10.86,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "AWS-Wachstum, Free Cashflow, Capex und aktuelle Bewertung prüfen.",
+      "risks": "Kapitalintensive KI-Rechenzentren drücken den Free Cashflow trotz steigenden operativen Gewinns.",
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": -1.6,
+        "benchmark_return_pct": -5.33,
+        "relative_to_benchmark_pp": 3.73,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
     {
       "id": "index-exr",
       "ticker": "EXR",
@@ -1717,92 +1803,6 @@
         "adjusted_return_pct": 0.0,
         "benchmark_return_pct": 0.0,
         "relative_to_benchmark_pp": 0.0,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "iShares MSCI ACWI ETF"
-      }
-    },
-    {
-      "id": "amazon",
-      "ticker": "AMZN",
-      "company": "Amazon",
-      "sector": "Retail & Cloud",
-      "country": "US",
-      "currency": "USD",
-      "origin": "liquid_research_universe",
-      "curated_id": "amazon",
-      "has_curated_dossier": true,
-      "lifecycle": "active",
-      "research_priority": "B_watchlist",
-      "technical_research_score": 67,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-18",
-        "sessions": 251,
-        "adjusted_close": 264.38,
-        "return_21d_pct": -1.25,
-        "return_63d_pct": 2.29,
-        "return_126d_pct": 13.57,
-        "benchmark_63d_pct": -7.3,
-        "relative_63d_pp": 9.59,
-        "ma50": 256.5926,
-        "ma200": 249.7072,
-        "above_ma50": true,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -6.92,
-        "volatility_21d_annualized_pct": 34.8,
-        "currency": "USD"
-      },
-      "editorial_evidence": {
-        "id": "tech-ai-capex-story-2026",
-        "title": "KI-Boom trifft auf Investitionskosten: Warum Umsatzwachstum allein nicht reicht",
-        "date": "2026-11-01",
-        "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
-        "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 50,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "ACWI",
-          "name": "iShares MSCI ACWI ETF",
-          "ticker": "ACWI",
-          "currency": "USD",
-          "return_63d_pct": -7.3,
-          "excess_return_pp": 9.59,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "SPY",
-          "name": "SPDR S&P 500 ETF",
-          "ticker": "SPY",
-          "currency": "USD",
-          "return_63d_pct": -5.65,
-          "excess_return_pp": 7.94,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "QQQ",
-          "name": "Invesco Nasdaq-100 ETF",
-          "ticker": "QQQ",
-          "currency": "USD",
-          "return_63d_pct": -8.57,
-          "excess_return_pp": 10.86,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "AWS-Wachstum, Free Cashflow, Capex und aktuelle Bewertung prüfen.",
-      "risks": "Kapitalintensive KI-Rechenzentren drücken den Free Cashflow trotz steigenden operativen Gewinns.",
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-18",
-        "adjusted_return_pct": -1.6,
-        "benchmark_return_pct": -5.33,
-        "relative_to_benchmark_pp": 3.73,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -3612,6 +3612,92 @@
       }
     },
     {
+      "id": "index-vst",
+      "ticker": "VST",
+      "company": "Vistra Corp.",
+      "sector": "Utilities",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 54,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 251,
+        "adjusted_close": 139.86,
+        "return_21d_pct": 11.37,
+        "return_63d_pct": -0.65,
+        "return_126d_pct": -16.24,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": 6.65,
+        "ma50": 135.3688,
+        "ma200": 147.4713,
+        "above_ma50": true,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -22.04,
+        "volatility_21d_annualized_pct": 55.1,
+        "currency": "USD"
+      },
+      "editorial_evidence": {
+        "id": "2026-12-21-vst-beaver-valley",
+        "title": "Vistra: langfristiger Atomstromvertrag und separate Reaktoroption",
+        "date": "2026-12-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+        "source": "Vistra, SEC Form 8-K, 21.12.2026",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 0,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": 6.65,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": 5.0,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": 7.92,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-11-09",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-06",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": 12.07,
+        "benchmark_return_pct": -1.54,
+        "relative_to_benchmark_pp": 13.61,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-echo",
       "ticker": "ECHO",
       "company": "EchoStar",
@@ -4391,85 +4477,6 @@
         "adjusted_return_pct": 0.0,
         "benchmark_return_pct": 0.0,
         "relative_to_benchmark_pp": 0.0,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "iShares MSCI ACWI ETF"
-      }
-    },
-    {
-      "id": "index-vst",
-      "ticker": "VST",
-      "company": "Vistra Corp.",
-      "sector": "Utilities",
-      "country": "US",
-      "currency": "USD",
-      "origin": "secondary_index_quote_crosscheck",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 42,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-18",
-        "sessions": 251,
-        "adjusted_close": 139.86,
-        "return_21d_pct": 11.37,
-        "return_63d_pct": -0.65,
-        "return_126d_pct": -16.24,
-        "benchmark_63d_pct": -7.3,
-        "relative_63d_pp": 6.65,
-        "ma50": 135.3688,
-        "ma200": 147.4713,
-        "above_ma50": true,
-        "above_ma200": false,
-        "drawdown_from_252d_high_pct": -22.04,
-        "volatility_21d_annualized_pct": 55.1,
-        "currency": "USD"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "ACWI",
-          "name": "iShares MSCI ACWI ETF",
-          "ticker": "ACWI",
-          "currency": "USD",
-          "return_63d_pct": -7.3,
-          "excess_return_pp": 6.65,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "SPY",
-          "name": "SPDR S&P 500 ETF",
-          "ticker": "SPY",
-          "currency": "USD",
-          "return_63d_pct": -5.65,
-          "excess_return_pp": 5.0,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "QQQ",
-          "name": "Invesco Nasdaq-100 ETF",
-          "ticker": "QQQ",
-          "currency": "USD",
-          "return_63d_pct": -8.57,
-          "excess_return_pp": 7.92,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "discovery_date": "2026-11-09",
-      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-06",
-        "last_session": "2026-12-18",
-        "adjusted_return_pct": 12.07,
-        "benchmark_return_pct": -1.54,
-        "relative_to_benchmark_pp": 13.61,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
