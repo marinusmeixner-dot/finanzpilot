@@ -2,9 +2,45 @@
   "date": "2026-12-21",
   "updated_at": "2026-12-21",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "STMicroelectronics erweitert seine Photonik-Kompetenz; Übernahmen müssen sich in nachhaltigen Mittelzuflüssen niederschlagen.",
+  "intro": "Trane erweitert mit einem geplanten Milliardenkauf sein Kühltechnikangebot; STMicroelectronics hat den Photonik-Kauf vollzogen.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-21-tt-bac-agreement",
+      "title": "Trane plant Milliardenkauf: Kühltechnik für Rechenzentren muss Kapitalrendite liefern",
+      "published": "2026-12-21",
+      "date": "2026-12-21",
+      "category": "Unternehmen",
+      "symbols": [
+        "TT"
+      ],
+      "source": "Trane Technologies, SEC Form 8-K, Exhibit 99.1, 21.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tttoacquirebacpressrelease.htm",
+      "why": "Trane vereinbart die Übernahme von Baltimore Aircoil für 6,75 Mrd. USD; der Vollzug steht aus.",
+      "impact": "Erweiterte Kühltechnik eröffnet Absatzchancen, erhöht aber Kapitalbindung und Finanzierungsrisiko.",
+      "article": {
+        "lead": "Trane Technologies (NYSE: TT) hat den Kauf von Baltimore Aircoil Company vereinbart. Der erwartete Abschluss liegt gegen Ende des zweiten Quartals 2027 und setzt unter anderem regulatorische Genehmigungen voraus.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Nachfrage",
+            "text": "Trane verkauft Klima-, Kälte- und Steuerungstechnik an Gewerbe- und Industriekunden. Baltimore Aircoil ergänzt Systeme zur Wärmeabgabe an die Umgebung. Rechenzentren benötigen nicht nur Serverkühlung, sondern auch eine zuverlässige Abfuhr der Wärme aus dem Gebäude. Ein integriertes Angebot kann Schnittstellen reduzieren und zusätzliche Systemaufträge ermöglichen; daraus folgt noch kein garantierter Marktanteilsgewinn."
+          },
+          {
+            "heading": "Kaufpreis und Cashflow",
+            "text": "Der angekündigte Preis beträgt 6,75 Mrd. USD beziehungsweise 6,23 Mrd. USD nach erwarteten Steuervorteilen. Letzterer entspricht laut Management dem 16,3-Fachen des erwarteten bereinigten EBITDA 2027. Rechnerisch impliziert das rund 382 Mio. USD EBITDA, nicht freien Cashflow. Investitionen, Betriebskapital und Steuern mindern die verfügbaren Mittel. Die Finanzierung aus Barmitteln und Schulden verändert zusätzlich die Mittelzuflüsse an Aktionäre."
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Ein schwächerer Ausbau von Rechenzentren, Preiswettbewerb oder Integrationsprobleme könnten die Rendite des Kaufpreises drücken. Die Gegenhypothese ist, dass kombinierte Systeme mehr Aufträge und niedrigere Schnittstellenkosten ermöglichen. Prüfpunkte nach Vollzug sind organisches Wachstum, Auftragsumsetzung, Investitionsbedarf, Verschuldung und tatsächlich erzielte zusätzliche Cashflows. Eine erwartete Steigerung des bereinigten Gewinns je Aktie ist kein Beweis für Wertschaffung."
+          },
+          {
+            "heading": "Bewertungsgrenzen und Alternativen",
+            "text": "Das Transaktionsmultiple ist weder ein Börsen-KGV noch ein fairer Aktienkurs. Für eine Bewertung fehlen normalisierte zusätzliche Cashflows, Integrationskosten, belastbare Kapitalkosten und ein geprüfter Aktienkursstichtag. Carrier und Vertiv sind mögliche Vergleichsunternehmen mit unterschiedlichem Produktmix. Ein USD-notierter Welt-ETF oder Abwarten auf Vollzugs- und Finanzdaten sind Vergleichsmöglichkeiten; ohne gleiche Kurszeiträume wird keine relative Rendite behauptet."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum reichen 382 Mio. USD erwartetes EBITDA bei 6,23 Mrd. USD Nettokaufpreis nicht für eine Kapitalrendite? EBITDA ist vor Abschreibungen, Zinsen und Steuern; Investitionen und Betriebskapital fehlen ebenfalls. Für eine Renditeberechnung sind zeitlich zugeordnete freie Cashflows und Kapitalkosten nötig."
+      }
+    },
     {
       "id": "2026-12-21-stm-picadvanced-close",
       "title": "STMicroelectronics schließt PICadvanced-Kauf ab: Optikkompetenz trifft Investitionsrisiko",
@@ -2722,6 +2758,6 @@
       }
     }
   ],
-  "learning_note": "Lernfrage: Bei hypothetischen 7 Mio. USD nachhaltigem jährlichem zusätzlichem Cashflow vor Finanzierung entspräche der einfache Quotient aus Cashflow und Kaufpreis rund 10 %. Warum ist das keine interne Rendite? Zeitverlauf, Restwert, Integration und Finanzierung fehlen.",
+  "learning_note": "Lernfrage: Warum reichen 382 Mio. USD erwartetes EBITDA bei 6,23 Mrd. USD Nettokaufpreis nicht für eine Kapitalrendite? EBITDA ist vor Abschreibungen, Zinsen und Steuern; Investitionen und Betriebskapital fehlen ebenfalls. Für eine Renditeberechnung sind zeitlich zugeordnete freie Cashflows und Kapitalkosten nötig.",
   "important": "Quellen sind kostenlos zugängliche Behörden- oder Unternehmensseiten. Eigene Einordnung ist keine Anlageempfehlung."
 }
