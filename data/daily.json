@@ -1,10 +1,47 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Vistra bindet bestehenden Atomstrom langfristig und prüft neue Reaktoren; Trane plant einen Milliardenkauf in der Kühltechnik.",
+  "intro": "Capital One plant den Kauf von Cars.com; Vistra bindet Atomstrom langfristig und Trane plant einen Kühltechnikkauf.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-21-cof-cars-merger",
+      "title": "Capital One plant Cars.com-Kauf: Finanzierung trifft Fahrzeugplattform",
+      "published": "2026-12-21",
+      "date": "2026-12-21",
+      "category": "Unternehmen",
+      "symbols": [
+        "COF",
+        "CARS"
+      ],
+      "source": "Capital One und Cars.com, SEC Form 8-K und Exhibit 99.1, 21.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/d193636dex991.htm",
+      "why": "Capital One vereinbart einen Barkauf von Cars.com für 17 USD je Aktie beziehungsweise rund 993 Mio. USD Eigenkapitalwert.",
+      "impact": "Die Verbindung von Fahrzeugvermittlung und Kreditvergabe könnte zusätzliche Kunden gewinnen; Vollzug und wirtschaftlicher Nutzen sind nicht gesichert.",
+      "article": {
+        "lead": "Die an der NYSE notierten Unternehmen Capital One (COF) und Cars.com (CARS) kündigten am 21. Dezember einen am Vortag unterzeichneten Übernahmevertrag an. Der Kauf ist noch nicht abgeschlossen.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und strategischer Zusammenhang",
+            "text": "Cars.com vermittelt Kontakte zwischen Autokäufern und Händlern und bietet digitale Händlerwerkzeuge sowie Werbung an. Capital One verdient im Autokreditgeschäft insbesondere an der Differenz zwischen Kreditzinsen und Finanzierungskosten nach Kreditausfällen. Die Integration könnte den Weg von der Fahrzeugsuche zur Finanzierung verkürzen. Entscheidend ist, ob zusätzliche qualifizierte Kontakte tatsächlich zu profitablen Krediten führen, ohne bestehende Händlerbeziehungen zu beschädigen."
+          },
+          {
+            "heading": "Transaktionsstruktur und Vollzugsbedingungen",
+            "text": "Der vereinbarte Barpreis beträgt 17 USD pro Aktie; die Unternehmen beziffern den Eigenkapitalwert auf rund 993 Mio. USD. Das Angebot war bei Bekanntgabe noch nicht gestartet. Der erwartete Abschluss im ersten Quartal 2027 setzt unter anderem die erforderlichen US-amerikanischen und kanadischen Wettbewerbsfreigaben beziehungsweise Fristabläufe sowie die Annahme durch eine Aktienmehrheit voraus. Vertragsquelle: https://www.sec.gov/Archives/edgar/data/1683606/000119312526504359/d157020d8k.htm . Der Angebotspreis ist weder ein aktueller Börsenkurs noch eine garantierte Auszahlung."
+          },
+          {
+            "heading": "Cashflow und Gegenhypothese",
+            "text": "Der Barkauf bindet Kapital. Zusätzliche Vermittlungsumsätze und Kreditmargen könnten den Mittelabfluss langfristig kompensieren. Dem stehen Integrationskosten, Refinanzierung, Kreditausfälle und mögliche Kundenabwanderung gegenüber. Die Gegenhypothese lautet, dass Händler eine weniger neutrale Plattform meiden oder neue Kreditkunden höhere Verluste verursachen. Nach Vollzug wären Händlerbindung, Abschlussquoten, risikobereinigte Kreditmargen und Integrationskosten wichtige Prüfgrößen. Die Ankündigung liefert keine belastbare quantifizierte Synergieprognose."
+          },
+          {
+            "heading": "Bewertung und Alternativen",
+            "text": "993 Mio. USD sind Eigenkapitalwert, nicht automatisch Unternehmenswert; hierfür wären insbesondere Nettoschulden und weitere Ansprüche zu berücksichtigen. Eine Renditeberechnung benötigt normalisierte Mittelzuflüsse, Integrationskosten, Kapitalbedarf und Kapitalkosten. Bei einer Bank sind regulatorisches Eigenkapital und ausschüttungsfähige Mittel besonders relevant. Ally Financial bietet einen möglichen Vergleich im Autokreditgeschäft, jedoch keinen identischen Geschäftsmodellmix. Ein USD-Welt-ETF oder Abwarten auf weitere Berichte sind Vergleichsalternativen; ohne geprüfte Kurse und periodengleiche Daten wird keine relative Rendite oder Unterbewertung behauptet."
+          }
+        ],
+        "conclusion": "Lernfrage: Warum ist ein hypothetischer jährlicher zusätzlicher Mittelzufluss von 80 Mio. USD geteilt durch 993 Mio. USD (rund 8,1 %) noch keine belastbare Übernahmerendite? Der Nenner erfasst nur den Eigenkapitalwert, während Integrationskosten, Kapitalbindung, zeitlicher Anlauf und Risiken im Modell fehlen."
+      }
+    },
     {
       "id": "2026-12-21-vst-beaver-valley",
       "title": "Vistra: langfristiger Atomstromvertrag und separate Reaktoroption",
