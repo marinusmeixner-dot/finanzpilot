@@ -1,10 +1,46 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T20:57:36+01:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21",
   "editor": "ChatGPT: Primärquellen verifizierte FinanzPilot-Redaktion",
-  "intro": "Progressive, Madison Air und ICE: Übernahmen binden Kapital und verändern künftige Mittelzuflüsse.",
+  "intro": "Scholastic, Progressive und Madison Air: Übernahmen müssen sich in nachhaltige Mittelzuflüsse übersetzen.",
   "lesson_id": "valuation",
   "stories": [
+    {
+      "id": "2026-12-18-schl-cottage-door-close",
+      "title": "Scholastic schließt Kinderbuch-Übernahme ab: Wachstum muss sich in Cashflow übersetzen",
+      "published": "2026-12-18",
+      "date": "2026-12-18",
+      "category": "Unternehmen",
+      "symbols": [
+        "SCHL"
+      ],
+      "source": "Scholastic, SEC Form 8-K und 10-Q, 18.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/866729/000119312526503438/d207526d8k.htm",
+      "why": "Scholastic hat Cottage Door Press für rund 69,9 Mio. USD übernommen; die Jahresprognose bleibt unverändert.",
+      "impact": "Der Ausbau des Kinderbuchgeschäfts bindet Kapital und erhöht die Bedeutung von Integration, Lagerumschlag und Finanzierung.",
+      "article": {
+        "lead": "Scholastic (Nasdaq: SCHL) hat den im September angekündigten Kauf am 18. Dezember vollzogen. Die elektronische Spielzeuglinie Luna StoryTime gehört nicht zum erworbenen Geschäft.",
+        "sections": [
+          {
+            "heading": "Geschäftsmodell und Vertrieb",
+            "text": "Scholastic erzielt Erlöse mit Kinderbüchern, Schulbuchmessen, Bildungsangeboten und Medienproduktionen. Cottage Door ergänzt das Angebot für jüngere Kinder. Der wirtschaftliche Hebel liegt darin, zusätzliche Titel über vorhandene Vertriebskanäle zu verkaufen, ohne die Kosten proportional auszuweiten. Ob dies gelingt, hängt auch von Lizenzrechten und Nachfrage ab."
+          },
+          {
+            "heading": "Kapitalbindung und Mittelzuflüsse",
+            "text": "Der Kaufpreis von 69,9 Mio. USD wurde laut Quartalsbericht aus Barmitteln und Krediten finanziert. Die übernommenen Ergebnisse werden ab dem dritten Geschäftsquartal im Kinderbuchsegment erfasst. Mehr Umsatz bedeutet nicht automatisch mehr freie Mittel: Druckkosten, Vorräte, Forderungen, Investitionen und Zinsen können zusätzliche Einnahmen aufzehren. Quelle: https://www.sec.gov/Archives/edgar/data/866729/000086672926000032/schl-20261130.htm"
+          },
+          {
+            "heading": "Risiken und Gegenhypothese",
+            "text": "Die unveränderte Jahresprognose ist kein Nachweis zusätzlicher Gewinne. Schwächere Nachfrage oder höhere Lagerbestände könnten den Nutzen begrenzen. Die Gegenhypothese lautet, dass der vorhandene Vertrieb die Reichweite der neuen Titel erhöht und gemeinsame Beschaffung die Stückkosten senkt. Zu prüfen sind Segmentmarge, Vorratsentwicklung, operativer Cashflow und tatsächliche Integrationskosten."
+          },
+          {
+            "heading": "Bewertung und Vergleich",
+            "text": "Die September-Mitteilung nennt rund 45 Mio. USD historischen Jahresumsatz für Cottage Door. Der Quotient aus Kaufpreis und diesem Umsatz beträgt etwa 1,55; wegen der ausgegliederten Spielzeuglinie ist die Vergleichbarkeit des Umsatzumfangs zu prüfen. Das ist kein belastbares EV/Umsatz-Multiple und kein Fair Value. Ohne normalisierte freie Cashflows, Nettoschulden und Kapitalkosten bleibt die Rendite offen. Alternativen für eine spätere Analyse sind andere Verlage oder ein breit gestreuter USD-Welt-ETF bei identischen Kurszeiträumen; auch Abwarten auf Segmentberichte ist eine Vergleichsoption. Quelle: https://www.scholastic.com/newsroom/all-news/press-release/scholastic-to-acquire-cottage-door-press--a-leading--fast-growin.html"
+          }
+        ],
+        "conclusion": "Lernfrage: Bei hypothetischen 7 Mio. USD nachhaltigem jährlichem zusätzlichem Cashflow vor Finanzierung entspräche der einfache Quotient aus Cashflow und Kaufpreis rund 10 %. Warum ist das keine interne Rendite? Zeitverlauf, Restwert, Integration und Finanzierung fehlen."
+      }
+    },
     {
       "id": "2026-12-18-pgr-fetch-agreement",
       "title": "Progressive plant Fetch-Übernahme: Kundenbindung muss Kapitalbedarf rechtfertigen",
@@ -2650,6 +2686,6 @@
       }
     }
   ],
-  "learning_note": "Lernfrage: Bei hypothetischen zusätzlichen Schulden von 2 Mrd. USD zu 5 % entstehen jährlich 100 Mio. USD Zinsen. Warum wäre damit eine erwartete Kosteneinsparung gleicher Höhe noch kein Beleg für einen positiven zusätzlichen freien Cashflow? Berücksichtige Steuern, Integration und Investitionen.",
+  "learning_note": "Lernfrage: Bei hypothetischen 7 Mio. USD nachhaltigem jährlichem zusätzlichem Cashflow vor Finanzierung entspräche der einfache Quotient aus Cashflow und Kaufpreis rund 10 %. Warum ist das keine interne Rendite? Zeitverlauf, Restwert, Integration und Finanzierung fehlen.",
   "important": "Quellen sind kostenlos zugängliche Behörden- oder Unternehmensseiten. Eigene Einordnung ist keine Anlageempfehlung."
 }
