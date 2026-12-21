@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T11:58:54.096596Z",
+  "updated_at": "2026-12-21T15:13:00.796542Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-0d034858956e6fc8eb",
+      "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
+      "published_at": "2026-12-21T14:53:47Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a48d3864c7545db5e1",
+      "title": "Telekom plant riesiges KI-Rechenzentrum",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+      "published_at": "2026-12-21T13:45:06Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-8b548314b3432fbaff",
       "title": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
@@ -325,69 +343,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
       "published_at": "2026-12-17T17:11:04Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-e0afc1a296d0e85b1f",
-      "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-      "published_at": "2026-12-17T14:30:01Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d665e77a86b653d4ce",
-      "title": "So schlagen Tages- und Festgeld die Inflation",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
-      "published_at": "2026-12-17T13:36:49Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a92ca40a636c2a87fa",
-      "title": "EZB hebt Leitzins zum dritten Mal an",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
-      "published_at": "2026-12-17T13:17:24Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-1fc480edd107c2ac5e",
-      "title": "2026 sind laut IW weniger Wohnungen neu gebaut worden.",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-wohnungen-bauen-zinsen-100.html",
-      "published_at": "2026-12-17T13:01:17Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d52fde4290e6001f85",
-      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-      "published_at": "2026-12-17T12:52:34Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-acdfb5a080718f35aa",
-      "title": "Bundestag beschließt Beschleunigung desGlasfaserausbaus",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/glasfaserausbau-internet-mobilfunk-reform-100.html",
-      "published_at": "2026-12-17T12:48:15Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5242d5b0a62a759e6e",
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "published_at": "2026-12-17T12:00:01Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
