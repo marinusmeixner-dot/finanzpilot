@@ -4,10 +4,10 @@
   "methodology_version": 1,
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
-  "total_issuers": 127,
-  "with_price_history": 124,
+  "total_issuers": 129,
+  "with_price_history": 125,
   "research_priority_count": 1,
-  "missing_quote_count": 3,
+  "missing_quote_count": 4,
   "front_page_candidate_ids": [
     "amazon",
     "index-exr",
@@ -32,7 +32,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-18",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -44,7 +44,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-18",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -56,7 +56,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-18",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -68,7 +68,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-17",
-      "sessions": 252,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -80,7 +80,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-17",
-      "sessions": 253,
+      "sessions": 251,
       "source": "Yahoo Finance (über yfinance)"
     }
   ],
@@ -101,7 +101,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 264.38,
         "return_21d_pct": -1.25,
         "return_63d_pct": 2.29,
@@ -187,7 +187,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 155.89,
         "return_21d_pct": 0.31,
         "return_63d_pct": 14.6,
@@ -266,7 +266,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 578.2,
         "return_21d_pct": 0.59,
         "return_63d_pct": 15.23,
@@ -336,7 +336,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 1041.02,
         "return_21d_pct": -2.4,
         "return_63d_pct": 19.3,
@@ -415,7 +415,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 654.8,
         "return_21d_pct": 1.78,
         "return_63d_pct": 15.53,
@@ -494,7 +494,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 428.21,
         "return_21d_pct": 3.13,
         "return_63d_pct": 15.96,
@@ -573,7 +573,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 190.57,
         "return_21d_pct": 4.96,
         "return_63d_pct": 12.64,
@@ -652,7 +652,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 775.7,
         "return_21d_pct": 11.03,
         "return_63d_pct": 32.65,
@@ -731,7 +731,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 68.42,
         "return_21d_pct": 4.25,
         "return_63d_pct": 5.6,
@@ -810,7 +810,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 18.83,
         "return_21d_pct": 1.7,
         "return_63d_pct": 7.78,
@@ -887,7 +887,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 188.2,
         "return_21d_pct": 8.53,
         "return_63d_pct": 7.47,
@@ -966,7 +966,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 184.37,
         "return_21d_pct": 2.31,
         "return_63d_pct": 10.51,
@@ -1045,7 +1045,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 463.1,
         "return_21d_pct": 1.22,
         "return_63d_pct": 7.65,
@@ -1115,7 +1115,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 212.88,
         "return_21d_pct": 12.38,
         "return_63d_pct": 11.79,
@@ -1194,7 +1194,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 54.4,
         "return_21d_pct": -0.51,
         "return_63d_pct": 9.79,
@@ -1271,7 +1271,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 253.02,
         "return_21d_pct": 9.97,
         "return_63d_pct": 51.06,
@@ -1350,7 +1350,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 27.95,
         "return_21d_pct": 7.33,
         "return_63d_pct": 3.1,
@@ -1424,7 +1424,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 305.66,
         "return_21d_pct": 5.34,
         "return_63d_pct": 6.06,
@@ -1503,7 +1503,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 15.59,
         "return_21d_pct": 15.57,
         "return_63d_pct": 26.13,
@@ -1582,7 +1582,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 88.56,
         "return_21d_pct": 2.41,
         "return_63d_pct": -0.32,
@@ -1661,7 +1661,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 79.66,
         "return_21d_pct": 10.98,
         "return_63d_pct": 18.58,
@@ -1740,7 +1740,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 151.14,
         "return_21d_pct": 6.11,
         "return_63d_pct": 34.55,
@@ -1823,7 +1823,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 128.29,
         "return_21d_pct": 1.36,
         "return_63d_pct": 2.41,
@@ -1902,7 +1902,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 491.71,
         "return_21d_pct": 25.79,
         "return_63d_pct": 48.93,
@@ -1981,7 +1981,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 391.05,
         "return_21d_pct": 10.45,
         "return_63d_pct": 7.83,
@@ -2060,7 +2060,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 0.2,
         "return_21d_pct": 20.48,
         "return_63d_pct": 52.67,
@@ -2137,7 +2137,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 133.66,
         "return_21d_pct": 32.68,
         "return_63d_pct": 17.6,
@@ -2216,7 +2216,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 240.76,
         "return_21d_pct": 22.34,
         "return_63d_pct": 39.22,
@@ -2295,7 +2295,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 223.88,
         "return_21d_pct": 14.45,
         "return_63d_pct": 17.01,
@@ -2374,7 +2374,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 204.26,
         "return_21d_pct": 30.38,
         "return_63d_pct": 11.56,
@@ -2453,7 +2453,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 487.45,
         "return_21d_pct": 43.4,
         "return_63d_pct": 31.12,
@@ -2532,7 +2532,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 256,
+        "sessions": 254,
         "adjusted_close": 199.48,
         "return_21d_pct": 0.68,
         "return_63d_pct": 2.51,
@@ -2602,7 +2602,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 273.67,
         "return_21d_pct": 4.16,
         "return_63d_pct": 4.57,
@@ -2681,7 +2681,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 59.04,
         "return_21d_pct": 3.25,
         "return_63d_pct": -2.22,
@@ -2758,7 +2758,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 393.33,
         "return_21d_pct": 2.5,
         "return_63d_pct": 4.8,
@@ -2837,7 +2837,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 255.14,
         "return_21d_pct": 7.64,
         "return_63d_pct": 2.32,
@@ -2916,7 +2916,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 14.72,
         "return_21d_pct": 7.37,
         "return_63d_pct": 14.22,
@@ -2995,7 +2995,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 121.78,
         "return_21d_pct": -4.19,
         "return_63d_pct": 13.57,
@@ -3074,7 +3074,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 1315.0,
         "return_21d_pct": -4.9,
         "return_63d_pct": 13.02,
@@ -3153,7 +3153,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 233.47,
         "return_21d_pct": 11.17,
         "return_63d_pct": -2.24,
@@ -3232,7 +3232,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 255.04,
         "return_21d_pct": -7.65,
         "return_63d_pct": 8.81,
@@ -3311,7 +3311,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 77.92,
         "return_21d_pct": -6.86,
         "return_63d_pct": 20.3,
@@ -3390,7 +3390,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 33.32,
         "return_21d_pct": -4.83,
         "return_63d_pct": 9.61,
@@ -3469,7 +3469,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 712.46,
         "return_21d_pct": 15.68,
         "return_63d_pct": -3.81,
@@ -3548,7 +3548,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 65.38,
         "return_21d_pct": -2.05,
         "return_63d_pct": 5.08,
@@ -3627,7 +3627,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 139.86,
         "return_21d_pct": 11.37,
         "return_63d_pct": -0.65,
@@ -3713,7 +3713,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 102.04,
         "return_21d_pct": 5.28,
         "return_63d_pct": 7.01,
@@ -3792,7 +3792,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 239.33,
         "return_21d_pct": -4.39,
         "return_63d_pct": 11.13,
@@ -3871,7 +3871,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 270.53,
         "return_21d_pct": -2.41,
         "return_63d_pct": 3.53,
@@ -3950,7 +3950,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 376.83,
         "return_21d_pct": -6.73,
         "return_63d_pct": 4.23,
@@ -4029,7 +4029,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 18.49,
         "return_21d_pct": 1.32,
         "return_63d_pct": 2.84,
@@ -4106,7 +4106,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 337.76,
         "return_21d_pct": -4.17,
         "return_63d_pct": -0.28,
@@ -4192,7 +4192,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 58.54,
         "return_21d_pct": 7.73,
         "return_63d_pct": -1.75,
@@ -4269,7 +4269,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 254.11,
         "return_21d_pct": -6.35,
         "return_63d_pct": -5.23,
@@ -4348,7 +4348,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 187.2,
         "return_21d_pct": 0.1,
         "return_63d_pct": 2.68,
@@ -4418,7 +4418,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 246.47,
         "return_21d_pct": 0.67,
         "return_63d_pct": -5.35,
@@ -4497,7 +4497,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 512.84,
         "return_21d_pct": -3.26,
         "return_63d_pct": -16.68,
@@ -4576,7 +4576,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 162.99,
         "return_21d_pct": -4.43,
         "return_63d_pct": 3.65,
@@ -4655,7 +4655,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 81.52,
         "return_21d_pct": -5.71,
         "return_63d_pct": 3.72,
@@ -4734,7 +4734,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 82.24,
         "return_21d_pct": -2.28,
         "return_63d_pct": 4.04,
@@ -4813,7 +4813,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 27.08,
         "return_21d_pct": 2.42,
         "return_63d_pct": 1.13,
@@ -4892,7 +4892,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 96.89,
         "return_21d_pct": 0.26,
         "return_63d_pct": 0.2,
@@ -4971,7 +4971,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 117.0,
         "return_21d_pct": 1.33,
         "return_63d_pct": -0.24,
@@ -5050,7 +5050,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 622.73,
         "return_21d_pct": -3.42,
         "return_63d_pct": -8.84,
@@ -5129,7 +5129,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 120.46,
         "return_21d_pct": 5.77,
         "return_63d_pct": -18.62,
@@ -5215,7 +5215,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 23.48,
         "return_21d_pct": -1.84,
         "return_63d_pct": -0.45,
@@ -5294,7 +5294,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 293.34,
         "return_21d_pct": 37.82,
         "return_63d_pct": -8.76,
@@ -5373,7 +5373,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 452.15,
         "return_21d_pct": -10.87,
         "return_63d_pct": -9.69,
@@ -5459,7 +5459,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 81.37,
         "return_21d_pct": 6.64,
         "return_63d_pct": -12.54,
@@ -5538,7 +5538,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 228.61,
         "return_21d_pct": -5.92,
         "return_63d_pct": -4.07,
@@ -5617,7 +5617,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 40.55,
         "return_21d_pct": -5.82,
         "return_63d_pct": -2.35,
@@ -5696,7 +5696,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 30.46,
         "return_21d_pct": 1.87,
         "return_63d_pct": 4.89,
@@ -5775,7 +5775,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 817.66,
         "return_21d_pct": 5.88,
         "return_63d_pct": -13.54,
@@ -5854,7 +5854,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 131.04,
         "return_21d_pct": 3.43,
         "return_63d_pct": -10.16,
@@ -5931,7 +5931,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 210.01,
         "return_21d_pct": -3.05,
         "return_63d_pct": 0.04,
@@ -6017,7 +6017,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 137.76,
         "return_21d_pct": -1.59,
         "return_63d_pct": -1.97,
@@ -6096,7 +6096,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 26.27,
         "return_21d_pct": 5.42,
         "return_63d_pct": -3.7,
@@ -6182,7 +6182,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 83.0,
         "return_21d_pct": -1.74,
         "return_63d_pct": -4.69,
@@ -6261,7 +6261,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 49.44,
         "return_21d_pct": -2.45,
         "return_63d_pct": -4.54,
@@ -6338,7 +6338,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 85.83,
         "return_21d_pct": -7.29,
         "return_63d_pct": -1.09,
@@ -6424,7 +6424,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 347.28,
         "return_21d_pct": -0.11,
         "return_63d_pct": -7.43,
@@ -6503,7 +6503,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 31.93,
         "return_21d_pct": -1.78,
         "return_63d_pct": -12.26,
@@ -6573,7 +6573,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 46.93,
         "return_21d_pct": -7.42,
         "return_63d_pct": -6.09,
@@ -6652,7 +6652,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 73.85,
         "return_21d_pct": -6.53,
         "return_63d_pct": -5.21,
@@ -6731,7 +6731,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 25.62,
         "return_21d_pct": -14.65,
         "return_63d_pct": -8.31,
@@ -6810,7 +6810,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 88.81,
         "return_21d_pct": 18.67,
         "return_63d_pct": -20.43,
@@ -6889,7 +6889,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 435.4,
         "return_21d_pct": 2.45,
         "return_63d_pct": -4.49,
@@ -6968,7 +6968,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 75.7,
         "return_21d_pct": -9.45,
         "return_63d_pct": -5.65,
@@ -7047,7 +7047,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 169.85,
         "return_21d_pct": -2.56,
         "return_63d_pct": -9.67,
@@ -7126,7 +7126,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 50.0,
         "return_21d_pct": 1.33,
         "return_63d_pct": -16.85,
@@ -7196,7 +7196,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 256,
+        "sessions": 254,
         "adjusted_close": 368.05,
         "return_21d_pct": -4.76,
         "return_63d_pct": -7.14,
@@ -7266,7 +7266,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 212.87,
         "return_21d_pct": 24.5,
         "return_63d_pct": -21.99,
@@ -7345,7 +7345,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 304.23,
         "return_21d_pct": -6.13,
         "return_63d_pct": -13.15,
@@ -7409,6 +7409,85 @@
       }
     },
     {
+      "id": "index-lite",
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "sector": "Information Technology",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 20,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 250,
+        "adjusted_close": 691.19,
+        "return_21d_pct": 25.43,
+        "return_63d_pct": -27.59,
+        "return_126d_pct": -22.68,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": -20.29,
+        "ma50": 674.5511,
+        "ma200": 809.7901,
+        "above_ma50": true,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -39.02,
+        "volatility_21d_annualized_pct": 114.4,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": -20.29,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": -21.94,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": -19.02,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-22",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-18",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-bx",
       "ticker": "BX",
       "company": "Blackstone Inc.",
@@ -7424,7 +7503,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 113.67,
         "return_21d_pct": -1.76,
         "return_63d_pct": -9.22,
@@ -7503,7 +7582,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 214.01,
         "return_21d_pct": -3.9,
         "return_63d_pct": -6.73,
@@ -7582,7 +7661,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 255.75,
         "return_21d_pct": -4.18,
         "return_63d_pct": -6.61,
@@ -7659,7 +7738,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 59.83,
         "return_21d_pct": -12.99,
         "return_63d_pct": -15.54,
@@ -7738,7 +7817,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 171.67,
         "return_21d_pct": 2.92,
         "return_63d_pct": -11.43,
@@ -7817,7 +7896,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 90.66,
         "return_21d_pct": -18.16,
         "return_63d_pct": -10.5,
@@ -7896,7 +7975,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 182.16,
         "return_21d_pct": -29.96,
         "return_63d_pct": -19.57,
@@ -7979,7 +8058,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 205.09,
         "return_21d_pct": -9.33,
         "return_63d_pct": -17.81,
@@ -8058,7 +8137,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 47.2,
         "return_21d_pct": -0.21,
         "return_63d_pct": -17.99,
@@ -8137,7 +8216,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 38.15,
         "return_21d_pct": -5.41,
         "return_63d_pct": -15.1,
@@ -8216,7 +8295,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 29.66,
         "return_21d_pct": -5.48,
         "return_63d_pct": -28.6,
@@ -8286,7 +8365,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 157.66,
         "return_21d_pct": -16.96,
         "return_63d_pct": -33.13,
@@ -8365,7 +8444,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 256,
+        "sessions": 254,
         "adjusted_close": 1322.6,
         "return_21d_pct": 2.67,
         "return_63d_pct": -12.14,
@@ -8435,7 +8514,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 282.49,
         "return_21d_pct": 0.09,
         "return_63d_pct": -20.36,
@@ -8521,7 +8600,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 141.22,
         "return_21d_pct": -6.3,
         "return_63d_pct": -37.79,
@@ -8607,7 +8686,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 107.84,
         "return_21d_pct": 14.61,
         "return_63d_pct": -32.06,
@@ -8693,7 +8772,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 5.08,
         "return_21d_pct": -2.12,
         "return_63d_pct": -28.75,
@@ -8770,7 +8849,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 81.28,
         "return_21d_pct": -4.82,
         "return_63d_pct": -27.66,
@@ -8849,7 +8928,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 87.03,
         "return_21d_pct": -6.61,
         "return_63d_pct": -22.15,
@@ -8928,7 +9007,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 203.12,
         "return_21d_pct": 21.55,
         "return_63d_pct": -17.11,
@@ -9007,7 +9086,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 254,
+        "sessions": 252,
         "adjusted_close": 776.4,
         "return_21d_pct": 7.0,
         "return_63d_pct": -21.69,
@@ -9077,7 +9156,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 272.98,
         "return_21d_pct": -4.3,
         "return_63d_pct": -25.41,
@@ -9156,7 +9235,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 571.11,
         "return_21d_pct": 2.21,
         "return_63d_pct": -29.89,
@@ -9235,7 +9314,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 49.33,
         "return_21d_pct": 0.59,
         "return_63d_pct": -20.28,
@@ -9314,7 +9393,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 355.06,
         "return_21d_pct": -1.78,
         "return_63d_pct": -19.99,
@@ -9393,7 +9472,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 168.91,
         "return_21d_pct": -13.79,
         "return_63d_pct": -36.51,
@@ -9472,7 +9551,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 328.26,
         "return_21d_pct": -6.68,
         "return_63d_pct": -29.18,
@@ -9551,7 +9630,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 335.34,
         "return_21d_pct": -0.89,
         "return_63d_pct": -22.75,
@@ -9630,7 +9709,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 175.2,
         "return_21d_pct": 20.38,
         "return_63d_pct": -31.91,
@@ -9709,7 +9788,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 73.14,
         "return_21d_pct": 5.74,
         "return_63d_pct": -40.68,
@@ -9788,7 +9867,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-18",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 191.81,
         "return_21d_pct": -1.32,
         "return_63d_pct": -23.5,
@@ -9886,6 +9965,37 @@
       "discovery_source_url": null,
       "discovery_date": null,
       "issuer_identity_status": "published_profile_needs_ticker_recheck",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": null
+    },
+    {
+      "id": "index-fdxf",
+      "ticker": "FDXF",
+      "company": "FedEx Freight",
+      "sector": "Industrials",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_pending",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "insufficient_data",
+      "technical_research_score": null,
+      "signals": {
+        "status": "needs_price_history",
+        "available_sessions": 144,
+        "asof": "2026-12-18",
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [],
+      "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-22",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": null
     },

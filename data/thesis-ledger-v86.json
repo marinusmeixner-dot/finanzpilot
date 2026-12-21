@@ -5419,6 +5419,24 @@
       "evidence_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-81e64ca63056dff",
+      "ticker": "LITE",
+      "company": "Lumentum",
+      "date": "2026-12-18",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 691.19,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -7.3,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }
