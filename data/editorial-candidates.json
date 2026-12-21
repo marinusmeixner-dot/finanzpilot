@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:50:11.721618Z",
+  "updated_at": "2026-12-21T20:01:27.521369Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-a7c9876f06c7e9256a",
+      "title": "Christmas tree indicator points to cautious consumer spending",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "published_at": "2026-12-21T18:50:52Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-909ce2343743c1cf5b",
       "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
@@ -325,42 +334,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
       "published_at": "2026-12-18T05:08:12Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8f98b0b71fd6144c5d",
-      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "published_at": "2026-12-17T19:40:59Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-82bf6527de8e3751d3",
-      "title": "Wirtschaft vor acht vom 15.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1703242.html",
-      "published_at": "2026-12-17T18:49:56Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a8c1e7a593026ccf20",
-      "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
-      "published_at": "2026-12-17T17:52:20Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8280908488d62e50c9",
-      "title": "Marktbericht: DAX auf Erholungskurs",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-      "published_at": "2026-12-17T17:11:04Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
