@@ -1,15 +1,33 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T15:13:00.796542Z",
+  "updated_at": "2026-12-21T15:50:11.721618Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-909ce2343743c1cf5b",
+      "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
+      "published_at": "2026-12-21T15:29:36Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-0d034858956e6fc8eb",
       "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
       "published_at": "2026-12-21T14:53:47Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-268a6edfba3e7bc899",
+      "title": "Capital One to buy Cars.com for about $993 million",
+      "source": "CNBC Markets",
+      "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "published_at": "2026-12-21T14:43:00Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
