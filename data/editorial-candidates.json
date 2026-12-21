@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T23:32:13.378532Z",
+  "updated_at": "2026-12-21T05:36:30.524751Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-aef09f6bd61cf48815",
+      "title": "Steigende Kurse sind nicht selbstverständlich",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
+      "published_at": "2026-12-21T04:40:55Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-7079e73dcd21e4e6b5",
       "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
@@ -424,33 +433,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
       "published_at": "2026-12-17T05:58:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-e426d4842711c86700",
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "published_at": "2026-12-17T05:07:40Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-2d39b9f6a5cde50168",
-      "title": "Missbrauch von Kassenleistungen: Teure Geschenke",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/investigativ/ndr-wdr/pflegeboxen-krankenkassen-100.html",
-      "published_at": "2026-12-17T05:00:47Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-ba84e69b05a446afb5",
-      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-      "published_at": "2026-12-17T05:00:28Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
