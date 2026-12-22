@@ -4,8 +4,8 @@
   "methodology_version": 1,
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
-  "total_issuers": 129,
-  "with_price_history": 125,
+  "total_issuers": 131,
+  "with_price_history": 127,
   "research_priority_count": 1,
   "missing_quote_count": 4,
   "front_page_candidate_ids": [
@@ -13,14 +13,14 @@
     "index-exr",
     "munichre",
     "costco",
+    "index-dpz",
     "mastercard",
     "visa",
     "index-lyv",
     "index-casy",
     "index-foxa",
     "profile-eoan-de",
-    "index-sbac",
-    "index-abnb"
+    "index-sbac"
   ],
   "benchmark_universe": [
     {
@@ -124,7 +124,7 @@
         "source": "Vistra, SEC Form 8-K, 21.12.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 0,
+      "editorial_age_days": 1,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -395,6 +395,85 @@
         "adjusted_return_pct": -0.52,
         "benchmark_return_pct": -5.33,
         "relative_to_benchmark_pp": 4.81,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
+      "id": "index-dpz",
+      "ticker": "DPZ",
+      "company": "Domino's",
+      "sector": "Consumer Discretionary",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 78,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 250,
+        "adjusted_close": 368.28,
+        "return_21d_pct": 4.74,
+        "return_63d_pct": 25.12,
+        "return_126d_pct": 26.25,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": 32.42,
+        "ma50": 335.8625,
+        "ma200": 330.5791,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -11.94,
+        "volatility_21d_annualized_pct": 18.6,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": 32.42,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": 30.77,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": 33.69,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-22",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-18",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -833,7 +912,7 @@
         "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 50,
+      "editorial_age_days": 51,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -1217,7 +1296,7 @@
         "source": "Bayer AG – Quartalsmitteilung Q3 2026, 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 48,
+      "editorial_age_days": 49,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -1725,6 +1804,85 @@
       }
     },
     {
+      "id": "index-crl",
+      "ticker": "CRL",
+      "company": "Charles River Laboratories",
+      "sector": "Health Care",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 68,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-18",
+        "sessions": 250,
+        "adjusted_close": 345.66,
+        "return_21d_pct": 3.72,
+        "return_63d_pct": 23.89,
+        "return_126d_pct": 90.38,
+        "benchmark_63d_pct": -7.3,
+        "relative_63d_pp": 31.19,
+        "ma50": 335.6704,
+        "ma200": 246.9353,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -8.09,
+        "volatility_21d_annualized_pct": 49.0,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -7.3,
+          "excess_return_pp": 31.19,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -5.65,
+          "excess_return_pp": 29.54,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.57,
+          "excess_return_pp": 32.46,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-22",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-18",
+        "last_session": "2026-12-18",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-dltr",
       "ticker": "DLTR",
       "company": "Dollar Tree",
@@ -1982,14 +2140,14 @@
         "status": "history_available",
         "asof": "2026-12-18",
         "sessions": 250,
-        "adjusted_close": 391.05,
+        "adjusted_close": 390.33,
         "return_21d_pct": 10.45,
         "return_63d_pct": 7.83,
         "return_126d_pct": -0.09,
         "benchmark_63d_pct": -7.3,
         "relative_63d_pp": 15.13,
-        "ma50": 334.775,
-        "ma200": 367.5132,
+        "ma50": 334.1586,
+        "ma200": 366.8365,
         "above_ma50": true,
         "above_ma200": true,
         "drawdown_from_252d_high_pct": -18.52,
@@ -2037,9 +2195,9 @@
       "since_first_screen": {
         "first_seen": "2026-11-04",
         "last_session": "2026-12-18",
-        "adjusted_return_pct": 20.15,
+        "adjusted_return_pct": 19.92,
         "benchmark_return_pct": -5.33,
-        "relative_to_benchmark_pp": 25.48,
+        "relative_to_benchmark_pp": 25.25,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "iShares MSCI ACWI ETF"
       }
@@ -2083,7 +2241,7 @@
         "source": "Corero Network Security, Unternehmensmitteilung vom 04.11.2026; Geschäftsbericht 2025 vom 24.03.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 40,
+      "editorial_age_days": 41,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -2704,7 +2862,7 @@
         "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 50,
+      "editorial_age_days": 51,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3650,7 +3808,7 @@
         "source": "Vistra, SEC Form 8-K, 21.12.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 0,
+      "editorial_age_days": 1,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -4052,7 +4210,7 @@
         "source": "Evonik Industries AG – Ad-hoc-Stellungnahme des Vorstands vom 30. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 52,
+      "editorial_age_days": 53,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -4129,7 +4287,7 @@
         "source": "Apple Inc., Pressemitteilung zu Q4 des Geschäftsjahres 2026, 2. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 49,
+      "editorial_age_days": 50,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -4215,7 +4373,7 @@
         "source": "BMW Group – Pressemitteilung zur Quartalsmitteilung vom 4. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 47,
+      "editorial_age_days": 48,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5152,7 +5310,7 @@
         "source": "Oracle, SEC Exhibit 99.1, 14.12.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 7,
+      "editorial_age_days": 8,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5396,7 +5554,7 @@
         "source": "Microsoft Service Health, Statusabfrage 13.11.2026; Microsoft-Statusmeldungen zum Vorfall EX1550543/MO1550821",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 38,
+      "editorial_age_days": 39,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5877,7 +6035,7 @@
         "source": "Siemens Energy, Ergebnisveröffentlichung Q4/GJ 2026 vom 11.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 40,
+      "editorial_age_days": 41,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5954,7 +6112,7 @@
         "source": "Take-Two Interactive / Rockstar Games, Originalmitteilung vom 20.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 31,
+      "editorial_age_days": 32,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6119,7 +6277,7 @@
         "source": "Europäische Kommission – Vertretung in Deutschland, Pressemitteilung vom 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 48,
+      "editorial_age_days": 49,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6284,7 +6442,7 @@
         "source": "Evonik Industries AG – Ad-hoc-Stellungnahme des Vorstands vom 30. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 52,
+      "editorial_age_days": 53,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6361,7 +6519,7 @@
         "source": "CRH plc – Q3-2026-Ergebnisbericht vom 29. Oktober 2026, bei der SEC eingereicht",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 45,
+      "editorial_age_days": 46,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -7475,7 +7633,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-22",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-12-18",
@@ -7684,7 +7842,7 @@
         "source": "Siemens AG, Jahresergebnisse und Ausblick, 12.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 39,
+      "editorial_age_days": 40,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -8537,7 +8695,7 @@
         "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 50,
+      "editorial_age_days": 51,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -8623,7 +8781,7 @@
         "source": "NVIDIA Newsroom, offizielle Mitteilung vom 23.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 28,
+      "editorial_age_days": 29,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -8709,7 +8867,7 @@
         "source": "Reddit Inc., Q3-2026-Ergebnisveröffentlichung vom 29. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 45,
+      "editorial_age_days": 46,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -8795,7 +8953,7 @@
         "source": "Schaeffler Gruppe – Pressemitteilung vom 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 48,
+      "editorial_age_days": 49,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -9957,7 +10115,7 @@
         "source": "BayWa AG – Ad-hoc-Mitteilung vom 16. September 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 96,
+      "editorial_age_days": 97,
       "unverified_discovery_hint": null,
       "benchmarks": [],
       "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
@@ -9975,7 +10133,7 @@
       "sector": "Industrials",
       "country": "US",
       "currency": "USD",
-      "origin": "secondary_index_quote_pending",
+      "origin": "secondary_index_quote_crosscheck",
       "curated_id": null,
       "has_curated_dossier": false,
       "lifecycle": "active",
@@ -9995,7 +10153,7 @@
       "risks": null,
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
       "discovery_date": "2026-12-22",
-      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "issuer_identity_status": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": null
     },

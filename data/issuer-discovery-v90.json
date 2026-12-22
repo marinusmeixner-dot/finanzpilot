@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "FDXF",
-      "company": "FedEx Freight",
-      "sector": "Industrials",
-      "cik": "0002082247"
+      "ticker": "CRL",
+      "company": "Charles River Laboratories",
+      "sector": "Health Care",
+      "cik": "0001100682"
     },
     {
-      "ticker": "LITE",
-      "company": "Lumentum",
-      "sector": "Information Technology",
-      "cik": "0001633978"
+      "ticker": "DPZ",
+      "company": "Domino's",
+      "sector": "Consumer Discretionary",
+      "cik": "0001286681"
     }
   ],
-  "already_known": 120,
-  "total_universe": 122,
-  "quote_checks": 8,
+  "already_known": 122,
+  "total_universe": 124,
+  "quote_checks": 2,
   "quote_failures": [
-    "FDXF",
-    "LITE",
-    "COIN",
-    "APO",
-    "KKR",
-    "ACGL",
-    "FDS",
-    "BRO"
+    "CRL",
+    "DPZ"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "FDXF",
+    "LITE"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
