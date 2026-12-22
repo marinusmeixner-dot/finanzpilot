@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T11:33:35.932987Z",
+  "updated_at": "2026-12-22T14:23:17.883031Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-5ef3f2ba2947413c8d",
+      "title": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
+      "published_at": "2026-12-22T13:19:58Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-c4029be37efac3c02f",
       "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
@@ -307,24 +316,6 @@
       "source": "Google News: EU/Deutschland",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21oSUFEVVZ6N2hGclVPa0JfT2xOR01qaGI2dlRKbWVFUXdFYUE5U2VaMFdKdGJIMnpmMXNXSnE3Sl9YMlNqXzU2Q21OVHRENTZHck1sSG5TVk15emJOTzN4WTRwazZTTDE0ZU11MVctV2xDS2RjVURTSWRuUHA4MzNHZElfVE4zdE4xTFA3UzVLZVQ5T0E?oc=5",
       "published_at": "2026-12-18T15:13:18Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-37588cfe93d6906cd5",
-      "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-      "published_at": "2026-12-18T14:09:48Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9fbb497e0dadb7e361",
-      "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
-      "published_at": "2026-12-18T13:15:30Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
