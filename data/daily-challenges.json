@@ -1,63 +1,63 @@
 {
   "schema_version": 1,
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20",
+  "date": "2026-12-22",
+  "updated_at": "2026-12-22",
   "editor": "FinanzPilot Tagesredaktion – Primärquellen und hypothetische Rechenfälle",
   "explanation": "Drei offene Aufgaben mit Originalquellen; Modellannahmen sind ausdrücklich gekennzeichnet.",
   "tasks": [
     {
       "kind": "market",
-      "id": "2026-12-20:market:power-contract",
-      "title": "Stromvertrag und Auslastungsrisiko",
-      "context": "Constellation meldete einen 20-jährigen Vertrag über 270 MW. Hypothetisch: 80 % Auslastung, 70 USD/MWh Erlös, 8760 Stunden pro Jahr.",
-      "question": "Berechne Jahresenergie und Jahresumsatz; erläutere, warum dies keine Umsatzprognose ist.",
+      "id": "2026-12-22:market:freight-margin",
+      "title": "Berichtete und bereinigte Margen",
+      "context": "FedEx Freight erwartet für Juni bis Dezember 2026 operatives Ergebnis von 465–485 Mio. USD und bereinigtes von 695–715 Mio. USD; Umsatz 5,58–5,65 Mrd. USD.",
+      "question": "Berechne beide Margen anhand der Bandmitten und die Ergebnisdifferenz. Welche Belege braucht eine nachhaltige Gewinnschätzung?",
       "rubric": [
-        "270 × 8760 × 0,8 = 1.892.160 MWh",
-        "× 70 = 132.451.200 USD pro Jahr",
-        "Vertrag umfasst auch Kapazität und nukleare Attribute; tatsächliche Preise und Lieferprofil unbekannt",
-        "Gegenhypothese: feste Kapazitätszahlungen oder Ausfallregelungen verändern Erlösrisiko; Vertragsdetails prüfen"
+        "Umsatzmitte 5.615 Mio. USD; Ergebnis 475 bzw. 705 Mio. USD",
+        "Margen 8,46 % und 12,56 %; Differenz 230 Mio. USD bzw. 4,10 Prozentpunkte",
+        "Prognose statt Ist-Wert; Überleitung und Zahlungswirksamkeit ausgeschlossener Kosten prüfen",
+        "Gegenhypothese: wiederkehrende Trennungskosten könnten bereinigte Marge als Normalwert ungeeignet machen"
       ],
-      "date": "2026-12-20",
-      "source": "Constellation Energy, SEC Exhibit 99.1",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
-      "source_date": "2026-11-09",
-      "symbol": "CEG"
+      "date": "2026-12-22",
+      "source": "FedEx Freight, Ergebnisbericht für die vier Monate bis 30.09.2026",
+      "source_url": "https://ir.fedexfreight.com/news-events/press-releases/detail/190/fedex-freight-reports-solid-financial-results-for-the-four-month-transition-period-ended-september-30-2026",
+      "source_date": "2026-09-30",
+      "symbol": "FDXF"
     },
     {
       "kind": "research",
-      "id": "2026-12-20:research:nuclear-funding",
-      "title": "Kreditrahmen und Investitionsrisiko",
-      "context": "Constellation meldete eine bedingte staatliche Kreditzusage bis 5 Mrd. USD. Modell: 3 Mrd. USD tatsächlich gezogen, 4 % Zins, 0,2 Mrd. USD jährlicher zusätzlicher operativer Mittelzufluss vor Zinsen.",
-      "question": "Berechne Zinslast und verbleibenden Mittelzufluss; welche Voraussetzungen fehlen für eine Bewertung?",
+      "id": "2026-12-22:research:freight-capital",
+      "title": "Liquidität ist nicht gleich freies Kapital",
+      "context": "FedEx Freight meldete zum 30.09.2026 388 Mio. USD Zahlungsmittel und 1,6 Mrd. USD Gesamtliquidität. Hypothetischer Stressfall: 200 Mio. USD Mittelabfluss und 100 Mio. USD fällige Tilgung ohne neue Finanzierung.",
+      "question": "Berechne verbleibende Zahlungsmittel. Warum ist Gesamtliquidität nicht vollständig ausschüttbar? Welche Angaben aus dem Schuldenanhang fehlen?",
       "rubric": [
-        "3 Mrd. × 4 % = 120 Mio. USD Zinsen jährlich",
-        "200 − 120 = 80 Mio. USD vor Tilgung, Steuern und weiteren Investitionen",
-        "Bedingte Zusage ist keine Auszahlung; tatsächliche Konditionen und Projektkosten prüfen",
-        "Gegenhypothese: Verzögerung oder Kostenüberschreitung kann den Überschuss aufzehren; Baufortschritt und Vertragsbedingungen prüfen"
+        "388 − 200 − 100 = 88 Mio. USD",
+        "Gesamtliquidität kann ungezogene Kreditlinien enthalten",
+        "Fälligkeiten, Kreditbedingungen und Verfügbarkeit prüfen",
+        "Gegenhypothese: operative Zuflüsse oder Refinanzierung könnten Stress mildern; keine tatsächliche Prognose"
       ],
-      "date": "2026-12-20",
-      "source": "Constellation Energy, SEC Exhibit 99.1",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
-      "source_date": "2026-11-09",
-      "symbol": "CEG"
+      "date": "2026-12-22",
+      "source": "FedEx Freight, Ergebnisbericht für die vier Monate bis 30.09.2026",
+      "source_url": "https://ir.fedexfreight.com/news-events/press-releases/detail/190/fedex-freight-reports-solid-financial-results-for-the-four-month-transition-period-ended-september-30-2026",
+      "source_date": "2026-09-30",
+      "symbol": "FDXF"
     },
     {
       "kind": "learning",
-      "id": "2026-12-20:learning:eps-quality",
-      "title": "Gewinnwachstum und Bewertungsgrenzen",
-      "context": "Constellation meldete bereinigtes Quartalsergebnis je Aktie von 5,06 USD nach 3,04 USD; Jahresprognose 12,50–12,80 USD bereinigt. Hypothetischer Aktienkurs 250 USD.",
-      "question": "Berechne Gewinnwachstum und modellhaftes KGV anhand der Mitte der Jahresprognose; erkläre die Grenzen.",
+      "id": "2026-12-22:learning:freight-cashflow",
+      "title": "Investitionsbedarf und freier Cashflow",
+      "context": "FedEx Freight meldete 151 Mio. USD Investitionen in vier Monaten und erwartet rund 365 Mio. USD für Juni bis Dezember. Hypothetischer operativer Cashflow im gesamten Übergangszeitraum: 500 Mio. USD.",
+      "question": "Berechne verbleibenden geplanten Investitionsbedarf und modellhaften freien Cashflow. Was passiert bei 20 % Mehrkosten auf den verbleibenden Bedarf?",
       "rubric": [
-        "5,06/3,04 − 1 ≈ 66,4 %",
-        "Prognosemitte 12,65 USD; 250/12,65 ≈ 19,8",
-        "Hypothetischer Kurs, bereinigte Prognose statt realisiertem GAAP-Gewinn; kein aktuelles KGV",
-        "Gegenhypothese: Übernahmeeffekte und hoher Investitionsbedarf können Gewinnwachstum ohne entsprechendes Wachstum des freien Cashflows erzeugen"
+        "365 − 151 = 214 Mio. USD",
+        "500 − 365 = 135 Mio. USD vereinfachter FCF",
+        "214 × 20 % = 42,8 Mio. USD Mehrkosten; FCF 92,2 Mio. USD",
+        "Gegenhypothese: höhere Investitionen könnten Effizienzgewinne ermöglichen; Erhaltungs- und Wachstumsinvestitionen trennen; kein tatsächlicher FCF"
       ],
-      "date": "2026-12-20",
-      "source": "Constellation Energy, SEC Exhibit 99.1",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
-      "source_date": "2026-11-09",
-      "symbol": "CEG"
+      "date": "2026-12-22",
+      "source": "FedEx Freight, Ergebnisbericht für die vier Monate bis 30.09.2026",
+      "source_url": "https://ir.fedexfreight.com/news-events/press-releases/detail/190/fedex-freight-reports-solid-financial-results-for-the-four-month-transition-period-ended-september-30-2026",
+      "source_date": "2026-09-30",
+      "symbol": "FDXF"
     }
   ]
 }
