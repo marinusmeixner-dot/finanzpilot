@@ -1,9 +1,72 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:55:44.290322Z",
+  "updated_at": "2026-12-22T11:33:35.932987Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-c4029be37efac3c02f",
+      "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+      "published_at": "2026-12-22T09:02:41Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-0541b25ec3758d327f",
+      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+      "published_at": "2026-12-22T08:30:37Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-4cb8f9e848986f14f7",
+      "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
+      "published_at": "2026-12-22T08:17:52Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a5458345b71fa4f148",
+      "title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
+      "published_at": "2026-12-22T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-6f1f6a812f176b6c8f",
+      "title": "Öffentliche Schulden im 3. Quartal 2026 um 1,9 % höher als im Vorquartal",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html",
+      "published_at": "2026-12-22T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-41c592122660c83dc3",
+      "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
+      "published_at": "2026-12-22T07:00:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a755110714d3d4811a",
+      "title": "Wirtschaft vor acht vom 21.12.2026",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/video/video-1705268.html",
+      "published_at": "2026-12-22T06:38:43Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-9ba8e74655b78b4a09",
       "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
@@ -19,6 +82,15 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
       "published_at": "2026-12-22T01:08:17Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-8636abf1e086a5286c",
+      "title": "1 459 Babys werden im Schnitt an Heiligabend geboren",
+      "source": "Destatis",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_52_p002.html",
+      "published_at": "2026-12-21T23:00:00Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
@@ -253,105 +325,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
       "published_at": "2026-12-18T13:15:30Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-756eb7a63304963433",
-      "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-      "published_at": "2026-12-18T11:30:51Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-3187989c047a759a0d",
-      "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
-      "published_at": "2026-12-18T10:23:08Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d396846c4c61ede873",
-      "title": "Update Wirtschaft vom 18.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
-      "published_at": "2026-12-18T09:08:15Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-4bb5970893f3b4a89b",
-      "title": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
-      "published_at": "2026-12-18T08:13:42Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5d5760bf28dd386b21",
-      "title": "Inflation: Großhandelspreise +8,0 % im Jahr, –0,4 % im Monat – Reicht das der EZB? - AktienCheck.de",
-      "source": "Google News: EU/Deutschland",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWFFnZ0pYTlRrWFVCclM2VGFreWstVHNsTG5VV0xNZWpzbi1IanhMS2I2Ui1QUE1Sa1FGMC1PakpVOVBlZF9VTUhsWnVPbVhqMVBOS2JvTG1aY1Q5d25uWWtrcXRGeTR3SnFScWF6ZzkyYXQ5STZ2NVktUmJBY0p1endQblZPSnBGQUVQMGpLVEZudVdZOW0xdnFaTlluT19fZmdB?oc=5",
-      "published_at": "2026-12-18T07:19:44Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-f7fa9d0e5f2d3a5b36",
-      "title": "Erzeugerpreise im November 2026: +8,5 % gegenüber November 2025",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_447_61241.html",
-      "published_at": "2026-12-18T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-cbc9fe81892641657c",
-      "title": "Gastgewerbeumsatz im Oktober 2026 real 0,8 % niedriger als im Vormonat",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_449_47414.html",
-      "published_at": "2026-12-18T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-779c6af4964a9df685",
-      "title": "Baugenehmigungen für Wohnungen im Oktober 2026: +13,5 % zum Vorjahresmonat",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_450_3111.html",
-      "published_at": "2026-12-18T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-2aef723301fb6f1491",
-      "title": "Außenhandel mit Kanada steigt von Januar bis Oktober 2026 um 12,6 % zum Vorjahreszeitraum",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_446_51.html",
-      "published_at": "2026-12-18T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-28078a9a820bf101e2",
-      "title": "Erzeugerpreise für Dienstleistungen im 3. Quartal 2026: +3,9 % zum Vorjahresquartal",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_448_61311.html",
-      "published_at": "2026-12-18T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-4af8fc440ab7e4c1ed",
-      "title": "Börsenskandale: Was können die Anleger daraus lernen?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
-      "published_at": "2026-12-18T05:08:12Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
