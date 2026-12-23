@@ -5653,6 +5653,24 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-3f2f03aad06bf9c",
+      "ticker": "BMW.DE",
+      "company": "BMW",
+      "date": "2026-12-22",
+      "event_type": "priority_changed",
+      "signal_signature": "B_watchlist|2026-11-04-bmw-q3-guidance-realignment|active",
+      "from_priority": "C_screen_only",
+      "priority": "B_watchlist",
+      "adjusted_close": 61.3,
+      "currency": "EUR",
+      "benchmark_id": "VWCE",
+      "benchmark_adjusted_return_63d_pct": 0.18,
+      "editorial_story_id": "2026-11-04-bmw-q3-guidance-realignment",
+      "evidence_url": "https://newsroom.bmwgroup.com/global/de/bmw-group-beschleunigt-neuausrichtung/",
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }
