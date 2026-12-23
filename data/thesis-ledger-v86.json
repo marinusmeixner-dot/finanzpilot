@@ -5581,6 +5581,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-69fd1857338b911",
+      "ticker": "TMUS",
+      "company": "T-Mobile US",
+      "date": "2026-12-21",
+      "event_type": "entered_radar",
+      "signal_signature": "B_watchlist||active",
+      "from_priority": null,
+      "priority": "B_watchlist",
+      "adjusted_close": 168.55,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -6.8,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-a1fb019da95d936",
+      "ticker": "COIN",
+      "company": "Coinbase",
+      "date": "2026-12-21",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 96.83,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -6.8,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }
