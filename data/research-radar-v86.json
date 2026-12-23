@@ -2080,7 +2080,11 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-5242d5b0a62a759e6e",
+        "date": "2026-12-23",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "ACWI",
@@ -7084,7 +7088,11 @@
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
       "editorial_age_days": 54,
-      "unverified_discovery_hint": null,
+      "unverified_discovery_hint": {
+        "id": "rss-d13a4016e013d4c306",
+        "date": "2026-12-23",
+        "status": "unverified_headline_only"
+      },
       "benchmarks": [
         {
           "benchmark_id": "VWCE",
