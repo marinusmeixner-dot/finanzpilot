@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "COIN",
-      "company": "Coinbase",
-      "sector": "Financials",
-      "cik": "0001679788"
+      "ticker": "LNG",
+      "company": "Cheniere Energy",
+      "sector": "Energy",
+      "cik": "0000003570"
     },
     {
-      "ticker": "TMUS",
-      "company": "T-Mobile US",
-      "sector": "Communication Services",
-      "cik": "0001283699"
+      "ticker": "AWK",
+      "company": "American Water Works",
+      "sector": "Utilities",
+      "cik": "0001410636"
     }
   ],
-  "already_known": 124,
-  "total_universe": 126,
-  "quote_checks": 8,
+  "already_known": 126,
+  "total_universe": 128,
+  "quote_checks": 2,
   "quote_failures": [
-    "COIN",
-    "TMUS",
-    "ARE",
-    "SRE",
-    "REG",
-    "LNT",
-    "DLR",
-    "UDR"
+    "LNG",
+    "AWK"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "COIN",
+    "TMUS"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
