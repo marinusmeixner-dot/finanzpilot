@@ -2154,14 +2154,15 @@
       "country": "US",
       "market": "US",
       "benchmark_id": "ACWI",
-      "discovery_class": "secondary_index_quote_pending",
-      "verification": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "quote_crosschecked": false,
+      "discovery_class": "secondary_index_quote_crosscheck",
+      "verification": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "quote_crosschecked": true,
       "cik": "0000031462",
       "index_added": "1989-01-31",
       "discovery_date": "2026-12-24",
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "editorial_status": "new_screening_only"
+      "editorial_status": "new_screening_only",
+      "quote_verified_asof": "2026-12-23"
     },
     {
       "id": "index-roiv",
@@ -2172,14 +2173,15 @@
       "country": "US",
       "market": "US",
       "benchmark_id": "ACWI",
-      "discovery_class": "secondary_index_quote_pending",
-      "verification": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
-      "quote_crosschecked": false,
+      "discovery_class": "secondary_index_quote_crosscheck",
+      "verification": "S&P 500 membership catalogue with matching SEC CIK and secondary completed historical prices; fundamental thesis NOT audited",
+      "quote_crosschecked": true,
       "cik": "0001635088",
       "index_added": "2026-12-21",
       "discovery_date": "2026-12-24",
       "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
-      "editorial_status": "new_screening_only"
+      "editorial_status": "new_screening_only",
+      "quote_verified_asof": "2026-12-23"
     }
   ],
   "benchmarks": [

@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T08:49:48.160779Z",
+  "updated_at": "2026-12-24T14:06:56.487261Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-c30c90093fc55cd859",
+      "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
+      "published_at": "2026-12-24T10:15:40Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-2098a496600bf14dc1",
       "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
@@ -406,24 +415,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
       "published_at": "2026-12-20T14:23:16Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-cbef44712d45dc17af",
-      "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
-      "published_at": "2026-12-20T12:21:16Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-f6c43dfe2227a20e3b",
-      "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
-      "published_at": "2026-12-20T10:42:44Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
