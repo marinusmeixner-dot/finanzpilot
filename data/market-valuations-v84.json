@@ -10,14 +10,14 @@
       "ticker": "MSFT",
       "name": "Microsoft",
       "quote": {
-        "close": 458.76001,
+        "close": 458.91,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/MSFT/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "MSFT",
         "exchange_verified_by_operator": false
       },
@@ -55,14 +55,14 @@
       "ticker": "NVDA",
       "name": "NVIDIA",
       "quote": {
-        "close": 141.44,
+        "close": 134.92999,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/NVDA/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "NVDA",
         "exchange_verified_by_operator": false
       },
@@ -95,14 +95,14 @@
       "ticker": "AMZN",
       "name": "Amazon",
       "quote": {
-        "close": 269.62,
+        "close": 272.82999,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/AMZN/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "AMZN",
         "exchange_verified_by_operator": false
       },
@@ -135,14 +135,14 @@
       "ticker": "META",
       "name": "Meta Platforms",
       "quote": {
-        "close": 722.48999,
+        "close": 732.03998,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/META/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "META",
         "exchange_verified_by_operator": false
       },
@@ -177,14 +177,14 @@
       "ticker": "GOOGL",
       "name": "Alphabet (Class A)",
       "quote": {
-        "close": 290.16,
+        "close": 289.92001,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/GOOGL/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "GOOGL",
         "exchange_verified_by_operator": false
       },
@@ -217,14 +217,14 @@
       "ticker": "CGNX",
       "name": "Cognex",
       "quote": {
-        "close": 50.24,
+        "close": 48.64,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/CGNX/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "CGNX",
         "exchange_verified_by_operator": false
       },
@@ -350,14 +350,14 @@
       "ticker": "AAPL",
       "name": "Apple",
       "quote": {
-        "close": 342.01001,
+        "close": 341.54001,
         "exchange": "NASDAQ",
         "currency": "USD",
         "price_type": "regular_session_close",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "source_url": "https://finance.yahoo.com/quote/AAPL/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-22T11:33:55.587210Z",
+        "observed_at": "2026-12-24T01:28:11.910402Z",
         "provider_ticker": "AAPL",
         "exchange_verified_by_operator": false
       },
@@ -390,5 +390,5 @@
       }
     }
   ],
-  "last_quote_refresh_at": "2026-12-23T14:04:51.380757Z"
+  "last_quote_refresh_at": "2026-12-24T01:28:11.910402Z"
 }
