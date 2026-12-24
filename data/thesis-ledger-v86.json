@@ -5779,6 +5779,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-b354bcdd585cd33",
+      "ticker": "ECL",
+      "company": "Ecolab",
+      "date": "2026-12-23",
+      "event_type": "entered_radar",
+      "signal_signature": "B_watchlist||active",
+      "from_priority": null,
+      "priority": "B_watchlist",
+      "adjusted_close": 304.65,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -5.18,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-3e9500bc434634a",
+      "ticker": "ROIV",
+      "company": "Roivant Sciences",
+      "date": "2026-12-23",
+      "event_type": "entered_radar",
+      "signal_signature": "B_watchlist||active",
+      "from_priority": null,
+      "priority": "B_watchlist",
+      "adjusted_close": 43.24,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -5.18,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }
