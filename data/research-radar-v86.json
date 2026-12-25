@@ -4,8 +4,8 @@
   "methodology_version": 1,
   "methodology": "Openes Startuniversum + veröffentlichte Unternehmensprofile/Artikel; technisches Suchsignal aus 50/200-Tage-Trend, 63-Tage-Relativperformance, 21-Tage-Volatilität und maximal 35 Tage alten redaktionellen Anlässen (RSS nie als Beleg). A/B/C = RESEARCHPRIORITÄT, niemals Renditeprognose oder Kaufrating. Vor Annahme einer Investmentthese: Cashflow, Bilanz, Bewertung und Primärquellen separat prüfen.",
   "quote_method": "Anbieterbereinigte Tageskurse nur zum Vergleich der Performance. Nicht mit regulären Schlusskursen aus data/market-valuations-v84.json oder anderen Handelsplätzen vermischen. Währungsgleiche Vergleichspaare; FX-Effekt und ETF-Kosten gesondert zu bewerten.",
-  "total_issuers": 139,
-  "with_price_history": 135,
+  "total_issuers": 141,
+  "with_price_history": 137,
   "research_priority_count": 2,
   "missing_quote_count": 4,
   "front_page_candidate_ids": [
@@ -19,8 +19,8 @@
     "index-lyv",
     "mastercard",
     "munichre",
-    "allianz",
-    "costco"
+    "costco",
+    "visa"
   ],
   "benchmark_universe": [
     {
@@ -32,7 +32,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-23",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -44,7 +44,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-23",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -56,7 +56,7 @@
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
       "last_price_date": "2026-12-23",
-      "sessions": 251,
+      "sessions": 250,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -67,8 +67,8 @@
       "description": "Global equities, EUR",
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
-      "last_price_date": "2026-12-22",
-      "sessions": 250,
+      "last_price_date": "2026-12-23",
+      "sessions": 251,
       "source": "Yahoo Finance (über yfinance)"
     },
     {
@@ -79,8 +79,8 @@
       "description": "Europe equities, EUR",
       "asset_type": "ETF",
       "provider_status": "historical_prices_only",
-      "last_price_date": "2026-12-22",
-      "sessions": 251,
+      "last_price_date": "2026-12-23",
+      "sessions": 252,
       "source": "Yahoo Finance (über yfinance)"
     }
   ],
@@ -101,7 +101,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 273.24,
         "return_21d_pct": 6.99,
         "return_63d_pct": 9.57,
@@ -124,7 +124,7 @@
         "source": "Vistra, SEC Form 8-K, 21.12.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 3,
+      "editorial_age_days": 4,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -187,7 +187,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 147.92,
         "return_21d_pct": 19.6,
         "return_63d_pct": 7.4,
@@ -210,7 +210,7 @@
         "source": "Vistra, SEC Form 8-K, 21.12.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 3,
+      "editorial_age_days": 4,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -273,7 +273,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 110.19,
         "return_21d_pct": -0.61,
         "return_63d_pct": 15.91,
@@ -352,7 +352,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 157.73,
         "return_21d_pct": 1.41,
         "return_63d_pct": 20.54,
@@ -431,7 +431,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 152.28,
         "return_21d_pct": 3.41,
         "return_63d_pct": 16.47,
@@ -510,7 +510,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 372.15,
         "return_21d_pct": 5.33,
         "return_63d_pct": 27.69,
@@ -589,7 +589,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 304.65,
         "return_21d_pct": -0.14,
         "return_63d_pct": 10.94,
@@ -668,7 +668,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 195.89,
         "return_21d_pct": 8.3,
         "return_63d_pct": 14.52,
@@ -747,7 +747,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 673.37,
         "return_21d_pct": 5.96,
         "return_63d_pct": 19.13,
@@ -831,8 +831,8 @@
         "return_21d_pct": 1.53,
         "return_63d_pct": 16.73,
         "return_126d_pct": 21.97,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 17.04,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 16.36,
         "ma50": 573.936,
         "ma200": 520.6059,
         "above_ma50": true,
@@ -850,8 +850,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 17.04,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 16.36,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -859,8 +859,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 14.41,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 13.46,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -874,78 +874,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": 1.95,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 2.33,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
-      "id": "allianz",
-      "ticker": "ALV.DE",
-      "company": "Allianz",
-      "sector": "Insurance",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "B_watchlist",
-      "technical_research_score": 78,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 482.6,
-        "return_21d_pct": 6.0,
-        "return_63d_pct": 13.96,
-        "return_126d_pct": 16.54,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 14.27,
-        "ma50": 454.936,
-        "ma200": 415.7705,
-        "above_ma50": true,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": 0.0,
-        "volatility_21d_annualized_pct": 18.1,
-        "currency": "EUR"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 14.27,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 11.64,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": 5.28,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 5.66,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 1.66,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -966,7 +896,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 1046.57,
         "return_21d_pct": -2.0,
         "return_63d_pct": 20.2,
@@ -1045,7 +975,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 66.64,
         "return_21d_pct": 0.74,
         "return_63d_pct": 11.4,
@@ -1124,7 +1054,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 440.76,
         "return_21d_pct": 7.66,
         "return_63d_pct": 20.0,
@@ -1188,13 +1118,13 @@
       }
     },
     {
-      "id": "profile-eoan-de",
-      "ticker": "EOAN.DE",
-      "company": "E.ON SE",
-      "sector": "Energienetze und Kundenlösungen",
-      "country": "EU",
+      "id": "allianz",
+      "ticker": "ALV.DE",
+      "company": "Allianz",
+      "sector": "Insurance",
+      "country": "DE",
       "currency": "EUR",
-      "origin": "published_business_profile",
+      "origin": "liquid_research_universe",
       "curated_id": null,
       "has_curated_dossier": false,
       "lifecycle": "active",
@@ -1204,29 +1134,22 @@
         "status": "history_available",
         "asof": "2026-12-23",
         "sessions": 254,
-        "adjusted_close": 19.21,
-        "return_21d_pct": 3.34,
-        "return_63d_pct": 11.78,
-        "return_126d_pct": 6.57,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 12.09,
-        "ma50": 18.8273,
-        "ma200": 18.371,
+        "adjusted_close": 482.6,
+        "return_21d_pct": 6.0,
+        "return_63d_pct": 13.96,
+        "return_126d_pct": 16.54,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 13.59,
+        "ma50": 454.936,
+        "ma200": 415.7705,
         "above_ma50": true,
         "above_ma200": true,
-        "drawdown_from_252d_high_pct": -2.5,
-        "volatility_21d_annualized_pct": 15.5,
+        "drawdown_from_252d_high_pct": 0.0,
+        "volatility_21d_annualized_pct": 18.1,
         "currency": "EUR"
       },
-      "editorial_evidence": {
-        "id": "gas-storage-winter-2026",
-        "title": "Deutsche Gasspeicher starten mit niedrigem Füllstand in den Winter",
-        "date": "2026-11-01",
-        "url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
-        "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 53,
+      "editorial_evidence": null,
+      "editorial_age_days": null,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -1234,8 +1157,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 12.09,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 13.59,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -1243,8 +1166,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 9.46,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 10.69,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -1252,14 +1175,14 @@
       "risks": null,
       "discovery_source_url": null,
       "discovery_date": null,
-      "issuer_identity_status": "published_profile_needs_ticker_recheck",
+      "issuer_identity_status": "ticker_from_editorial_universe",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
-        "adjusted_return_pct": 1.75,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 2.13,
+        "adjusted_return_pct": 5.28,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 4.99,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -1280,7 +1203,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 72.78,
         "return_21d_pct": 13.7,
         "return_63d_pct": 14.0,
@@ -1359,7 +1282,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 79.06,
         "return_21d_pct": -2.77,
         "return_63d_pct": 19.17,
@@ -1423,6 +1346,83 @@
       }
     },
     {
+      "id": "profile-eoan-de",
+      "ticker": "EOAN.DE",
+      "company": "E.ON SE",
+      "sector": "Energienetze und Kundenlösungen",
+      "country": "EU",
+      "currency": "EUR",
+      "origin": "published_business_profile",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 76,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
+        "adjusted_close": 19.21,
+        "return_21d_pct": 3.34,
+        "return_63d_pct": 11.78,
+        "return_126d_pct": 6.57,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 11.41,
+        "ma50": 18.8273,
+        "ma200": 18.371,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -2.5,
+        "volatility_21d_annualized_pct": 15.5,
+        "currency": "EUR"
+      },
+      "editorial_evidence": {
+        "id": "gas-storage-winter-2026",
+        "title": "Deutsche Gasspeicher starten mit niedrigem Füllstand in den Winter",
+        "date": "2026-11-01",
+        "url": "https://www.reuters.com/business/energy/germany-must-do-more-boost-gas-reserves-storage-levels-hit-record-low-lobby-2026-11-01/",
+        "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 54,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 11.41,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 8.51,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "published_profile_needs_ticker_recheck",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": 1.75,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 1.46,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "index-casy",
       "ticker": "CASY",
       "company": "Casey's",
@@ -1438,7 +1438,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 792.37,
         "return_21d_pct": 15.51,
         "return_63d_pct": 32.44,
@@ -1517,7 +1517,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 309.48,
         "return_21d_pct": 4.75,
         "return_63d_pct": 12.27,
@@ -1596,7 +1596,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 27.75,
         "return_21d_pct": 4.13,
         "return_63d_pct": 4.72,
@@ -1675,7 +1675,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 189.05,
         "return_21d_pct": 10.56,
         "return_63d_pct": 14.56,
@@ -1754,7 +1754,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 223.87,
         "return_21d_pct": 21.36,
         "return_63d_pct": 21.42,
@@ -1833,7 +1833,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 183.6,
         "return_21d_pct": 5.54,
         "return_63d_pct": 21.28,
@@ -1916,7 +1916,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 81.49,
         "return_21d_pct": 20.17,
         "return_63d_pct": 26.97,
@@ -1980,80 +1980,6 @@
       }
     },
     {
-      "id": "telekom",
-      "ticker": "DTE.DE",
-      "company": "Deutsche Telekom",
-      "sector": "Telecom",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "B_watchlist",
-      "technical_research_score": 73,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 29.17,
-        "return_21d_pct": 8.76,
-        "return_63d_pct": 8.04,
-        "return_126d_pct": 22.31,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 8.35,
-        "ma50": 26.6126,
-        "ma200": 27.6376,
-        "above_ma50": true,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -11.66,
-        "volatility_21d_annualized_pct": 16.0,
-        "currency": "EUR"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-a48d3864c7545db5e1",
-        "date": "2026-12-21",
-        "status": "unverified_headline_only"
-      },
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 8.35,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 5.72,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": 9.01,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 9.39,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "index-dltr",
       "ticker": "DLTR",
       "company": "Dollar Tree",
@@ -2069,7 +1995,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 148.06,
         "return_21d_pct": 6.44,
         "return_63d_pct": 30.45,
@@ -2152,7 +2078,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 43.24,
         "return_21d_pct": 9.11,
         "return_63d_pct": 19.68,
@@ -2231,7 +2157,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 311.17,
         "return_21d_pct": 12.23,
         "return_63d_pct": 10.34,
@@ -2310,7 +2236,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 130.69,
         "return_21d_pct": 1.74,
         "return_63d_pct": 10.02,
@@ -2374,10 +2300,10 @@
       }
     },
     {
-      "id": "bayer",
-      "ticker": "BAYN.DE",
-      "company": "Bayer",
-      "sector": "Healthcare & Agriculture",
+      "id": "telekom",
+      "ticker": "DTE.DE",
+      "company": "Deutsche Telekom",
+      "sector": "Telecom",
       "country": "DE",
       "currency": "EUR",
       "origin": "liquid_research_universe",
@@ -2390,12 +2316,86 @@
         "status": "history_available",
         "asof": "2026-12-23",
         "sessions": 254,
+        "adjusted_close": 29.17,
+        "return_21d_pct": 8.76,
+        "return_63d_pct": 8.04,
+        "return_126d_pct": 22.31,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 7.67,
+        "ma50": 26.6126,
+        "ma200": 27.6376,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -11.66,
+        "volatility_21d_annualized_pct": 16.0,
+        "currency": "EUR"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": {
+        "id": "rss-a48d3864c7545db5e1",
+        "date": "2026-12-21",
+        "status": "unverified_headline_only"
+      },
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 7.67,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 4.77,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": 9.01,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 8.72,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
+      "id": "bayer",
+      "ticker": "BAYN.DE",
+      "company": "Bayer",
+      "sector": "Healthcare & Agriculture",
+      "country": "DE",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 71,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
         "adjusted_close": 55.84,
         "return_21d_pct": 7.3,
         "return_63d_pct": 11.64,
         "return_126d_pct": 15.35,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 11.95,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 11.27,
         "ma50": 52.385,
         "ma200": 45.7284,
         "above_ma50": true,
@@ -2412,7 +2412,7 @@
         "source": "Bayer AG – Quartalsmitteilung Q3 2026, 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 51,
+      "editorial_age_days": 52,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -2420,8 +2420,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 11.95,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 11.27,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -2429,8 +2429,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 9.32,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 8.37,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -2444,8 +2444,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": 2.95,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 3.33,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 2.66,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -2466,7 +2466,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 352.73,
         "return_21d_pct": 4.28,
         "return_63d_pct": 19.8,
@@ -2545,7 +2545,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 244.66,
         "return_21d_pct": 8.56,
         "return_63d_pct": 38.27,
@@ -2609,76 +2609,6 @@
       }
     },
     {
-      "id": "airbus",
-      "ticker": "AIR.PA",
-      "company": "Airbus",
-      "sector": "Aerospace",
-      "country": "FR",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "B_watchlist",
-      "technical_research_score": 69,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 255,
-        "adjusted_close": 210.35,
-        "return_21d_pct": 8.63,
-        "return_63d_pct": 9.33,
-        "return_126d_pct": 8.13,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 9.64,
-        "ma50": 198.5518,
-        "ma200": 189.8748,
-        "above_ma50": true,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -2.71,
-        "volatility_21d_annualized_pct": 31.1,
-        "currency": "EUR"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 9.64,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 7.01,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": 5.12,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 5.5,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "index-rkt",
       "ticker": "RKT",
       "company": "Rocket Companies",
@@ -2694,7 +2624,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 15.36,
         "return_21d_pct": 10.58,
         "return_63d_pct": 28.75,
@@ -2762,6 +2692,76 @@
       }
     },
     {
+      "id": "airbus",
+      "ticker": "AIR.PA",
+      "company": "Airbus",
+      "sector": "Aerospace",
+      "country": "FR",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 68,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 255,
+        "adjusted_close": 210.35,
+        "return_21d_pct": 8.63,
+        "return_63d_pct": 9.33,
+        "return_126d_pct": 8.13,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 8.96,
+        "ma50": 198.5518,
+        "ma200": 189.8748,
+        "above_ma50": true,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -2.71,
+        "volatility_21d_annualized_pct": 31.1,
+        "currency": "EUR"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 8.96,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 6.06,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": 5.12,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 4.83,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "index-solv",
       "ticker": "SOLV",
       "company": "Solventum",
@@ -2777,7 +2777,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 88.77,
         "return_21d_pct": 3.95,
         "return_63d_pct": 0.2,
@@ -2856,7 +2856,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 207.83,
         "return_21d_pct": 30.42,
         "return_63d_pct": 7.91,
@@ -2935,7 +2935,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 496.49,
         "return_21d_pct": 32.78,
         "return_63d_pct": 58.89,
@@ -2946,7 +2946,7 @@
         "ma200": 403.9076,
         "above_ma50": true,
         "above_ma200": true,
-        "drawdown_from_252d_high_pct": -31.75,
+        "drawdown_from_252d_high_pct": -30.49,
         "volatility_21d_annualized_pct": 60.3,
         "currency": "USD"
       },
@@ -3014,7 +3014,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 399.65,
         "return_21d_pct": 27.69,
         "return_63d_pct": 14.28,
@@ -3093,7 +3093,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 281.66,
         "return_21d_pct": 11.89,
         "return_63d_pct": 7.82,
@@ -3195,7 +3195,7 @@
         "source": "Corero Network Security, Unternehmensmitteilung vom 04.11.2026; Geschäftsbericht 2025 vom 24.03.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 43,
+      "editorial_age_days": 44,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3203,8 +3203,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 78.64,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 77.96,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -3212,8 +3212,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 76.01,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 75.06,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -3227,8 +3227,8 @@
         "first_seen": "2026-11-09",
         "last_session": "2026-12-23",
         "adjusted_return_pct": 29.7,
-        "benchmark_return_pct": 1.08,
-        "relative_to_benchmark_pp": 28.62,
+        "benchmark_return_pct": 1.76,
+        "relative_to_benchmark_pp": 27.94,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -3249,7 +3249,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 139.19,
         "return_21d_pct": 37.8,
         "return_63d_pct": 14.2,
@@ -3328,7 +3328,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 252.12,
         "return_21d_pct": 18.88,
         "return_63d_pct": 29.41,
@@ -3407,7 +3407,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 231.07,
         "return_21d_pct": 12.02,
         "return_63d_pct": 11.82,
@@ -3486,7 +3486,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 496.6,
         "return_21d_pct": 40.51,
         "return_63d_pct": 27.36,
@@ -3570,8 +3570,8 @@
         "return_21d_pct": 6.21,
         "return_63d_pct": 1.85,
         "return_126d_pct": 6.85,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 2.16,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 1.48,
         "ma50": 58.2244,
         "ma200": 57.5919,
         "above_ma50": true,
@@ -3588,7 +3588,7 @@
         "source": "FinanzPilot-Redaktion · auf Basis der Branchenmeldung von INES und Reuters",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 53,
+      "editorial_age_days": 54,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -3596,8 +3596,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 2.16,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 1.48,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -3605,8 +3605,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -0.47,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -1.42,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -3620,8 +3620,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": 5.58,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 5.96,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 5.29,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -3642,7 +3642,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 83.53,
         "return_21d_pct": 0.21,
         "return_63d_pct": 11.27,
@@ -3721,7 +3721,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 100.18,
         "return_21d_pct": 5.67,
         "return_63d_pct": 5.11,
@@ -3800,7 +3800,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 121.38,
         "return_21d_pct": 7.24,
         "return_63d_pct": 4.9,
@@ -3879,7 +3879,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 394.02,
         "return_21d_pct": 2.22,
         "return_63d_pct": 4.25,
@@ -3890,7 +3890,7 @@
         "ma200": 378.9891,
         "above_ma50": true,
         "above_ma200": true,
-        "drawdown_from_252d_high_pct": -18.83,
+        "drawdown_from_252d_high_pct": -17.08,
         "volatility_21d_annualized_pct": 55.5,
         "currency": "USD"
       },
@@ -3962,7 +3962,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 103.05,
         "return_21d_pct": 16.77,
         "return_63d_pct": 14.02,
@@ -4041,7 +4041,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 14.79,
         "return_21d_pct": 5.04,
         "return_63d_pct": 20.54,
@@ -4120,7 +4120,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 123.35,
         "return_21d_pct": -4.62,
         "return_63d_pct": 14.88,
@@ -4184,83 +4184,6 @@
       }
     },
     {
-      "id": "bmw",
-      "ticker": "BMW.DE",
-      "company": "BMW",
-      "sector": "Automotive",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "B_watchlist",
-      "technical_research_score": 58,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 62.7,
-        "return_21d_pct": 17.72,
-        "return_63d_pct": 12.53,
-        "return_126d_pct": 9.5,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 12.84,
-        "ma50": 57.5936,
-        "ma200": 63.4991,
-        "above_ma50": true,
-        "above_ma200": false,
-        "drawdown_from_252d_high_pct": -31.15,
-        "volatility_21d_annualized_pct": 29.4,
-        "currency": "EUR"
-      },
-      "editorial_evidence": {
-        "id": "2026-11-04-bmw-q3-guidance-realignment",
-        "title": "BMW senkt Margenausblick trotz robustem Quartalsgewinn: Wie teuer wird der Umbau?",
-        "date": "2026-11-04",
-        "url": "https://newsroom.bmwgroup.com/global/de/bmw-group-beschleunigt-neuausrichtung/",
-        "source": "BMW Group – Pressemitteilung zur Quartalsmitteilung vom 4. November 2026",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 50,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 12.84,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": 10.21,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": 2.82,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 3.2,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "lilly",
       "ticker": "LLY",
       "company": "Eli Lilly",
@@ -4276,7 +4199,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 1329.23,
         "return_21d_pct": -2.59,
         "return_63d_pct": 12.6,
@@ -4355,7 +4278,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 83.8,
         "return_21d_pct": -3.68,
         "return_63d_pct": 8.82,
@@ -4419,6 +4342,83 @@
       }
     },
     {
+      "id": "bmw",
+      "ticker": "BMW.DE",
+      "company": "BMW",
+      "sector": "Automotive",
+      "country": "DE",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "B_watchlist",
+      "technical_research_score": 57,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
+        "adjusted_close": 62.7,
+        "return_21d_pct": 17.72,
+        "return_63d_pct": 12.53,
+        "return_126d_pct": 9.5,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 12.16,
+        "ma50": 57.5936,
+        "ma200": 63.4991,
+        "above_ma50": true,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -31.15,
+        "volatility_21d_annualized_pct": 29.4,
+        "currency": "EUR"
+      },
+      "editorial_evidence": {
+        "id": "2026-11-04-bmw-q3-guidance-realignment",
+        "title": "BMW senkt Margenausblick trotz robustem Quartalsgewinn: Wie teuer wird der Umbau?",
+        "date": "2026-11-04",
+        "url": "https://newsroom.bmwgroup.com/global/de/bmw-group-beschleunigt-neuausrichtung/",
+        "source": "BMW Group – Pressemitteilung zur Quartalsmitteilung vom 4. November 2026",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 51,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 12.16,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": 9.26,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": 2.82,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 2.53,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "index-erie",
       "ticker": "ERIE",
       "company": "Erie Indemnity",
@@ -4434,7 +4434,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 250.84,
         "return_21d_pct": -6.62,
         "return_63d_pct": 15.32,
@@ -4513,7 +4513,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 730.22,
         "return_21d_pct": 22.29,
         "return_63d_pct": -6.02,
@@ -4592,7 +4592,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 33.16,
         "return_21d_pct": -6.41,
         "return_63d_pct": 8.16,
@@ -4671,7 +4671,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 257.07,
         "return_21d_pct": 23.02,
         "return_63d_pct": -1.0,
@@ -4750,7 +4750,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 241.35,
         "return_21d_pct": -4.53,
         "return_63d_pct": 10.02,
@@ -4829,7 +4829,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 169.48,
         "return_21d_pct": 2.59,
         "return_63d_pct": 3.22,
@@ -4908,7 +4908,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 26.96,
         "return_21d_pct": 6.52,
         "return_63d_pct": 0.79,
@@ -4931,7 +4931,7 @@
         "source": "Europäische Kommission – Vertretung in Deutschland, Pressemitteilung vom 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 51,
+      "editorial_age_days": 52,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -4994,7 +4994,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 342.43,
         "return_21d_pct": -1.91,
         "return_63d_pct": 2.02,
@@ -5017,7 +5017,7 @@
         "source": "Apple Inc., Pressemitteilung zu Q4 des Geschäftsjahres 2026, 2. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 52,
+      "editorial_age_days": 53,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5080,7 +5080,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 378.84,
         "return_21d_pct": -5.12,
         "return_63d_pct": 1.47,
@@ -5159,7 +5159,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 272.27,
         "return_21d_pct": 1.35,
         "return_63d_pct": -0.94,
@@ -5238,7 +5238,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 251.76,
         "return_21d_pct": 6.13,
         "return_63d_pct": -1.1,
@@ -5317,7 +5317,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 443.03,
         "return_21d_pct": 2.27,
         "return_63d_pct": -4.57,
@@ -5396,7 +5396,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 231.91,
         "return_21d_pct": 12.97,
         "return_63d_pct": -15.33,
@@ -5475,7 +5475,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 256.17,
         "return_21d_pct": -4.67,
         "return_63d_pct": -4.89,
@@ -5539,76 +5539,6 @@
       }
     },
     {
-      "id": "sap",
-      "ticker": "SAP.DE",
-      "company": "SAP SE",
-      "sector": "Enterprise Software",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 43,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 189.72,
-        "return_21d_pct": -0.19,
-        "return_63d_pct": 2.04,
-        "return_126d_pct": 41.58,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": 2.35,
-        "ma50": 198.5006,
-        "ma200": 168.9398,
-        "above_ma50": false,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -12.06,
-        "volatility_21d_annualized_pct": 27.8,
-        "currency": "EUR"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": 2.35,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -0.28,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": -11.47,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -11.09,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "index-ato",
       "ticker": "ATO",
       "company": "Atmos Energy",
@@ -5624,7 +5554,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 165.46,
         "return_21d_pct": -2.26,
         "return_63d_pct": 6.47,
@@ -5688,6 +5618,76 @@
       }
     },
     {
+      "id": "sap",
+      "ticker": "SAP.DE",
+      "company": "SAP SE",
+      "sector": "Enterprise Software",
+      "country": "DE",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 42,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
+        "adjusted_close": 189.72,
+        "return_21d_pct": -0.19,
+        "return_63d_pct": 2.04,
+        "return_126d_pct": 41.58,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": 1.67,
+        "ma50": 198.5006,
+        "ma200": 168.9398,
+        "above_ma50": false,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -12.06,
+        "volatility_21d_annualized_pct": 27.8,
+        "currency": "EUR"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": 1.67,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -1.23,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": -11.47,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -11.76,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "profile-evk-de",
       "ticker": "EVK.DE",
       "company": "Evonik Industries AG",
@@ -5699,7 +5699,7 @@
       "has_curated_dossier": false,
       "lifecycle": "active",
       "research_priority": "C_screen_only",
-      "technical_research_score": 42,
+      "technical_research_score": 41,
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
@@ -5708,8 +5708,8 @@
         "return_21d_pct": 1.41,
         "return_63d_pct": -3.41,
         "return_126d_pct": 17.82,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -3.1,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -3.78,
         "ma50": 19.913,
         "ma200": 17.729,
         "above_ma50": false,
@@ -5726,7 +5726,7 @@
         "source": "Evonik Industries AG – Ad-hoc-Stellungnahme des Vorstands vom 30. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 55,
+      "editorial_age_days": 56,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5734,8 +5734,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -3.1,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -3.78,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -5743,8 +5743,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -5.73,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -6.68,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -5758,8 +5758,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": -12.41,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -12.03,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -12.7,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -5780,7 +5780,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 23.77,
         "return_21d_pct": 0.32,
         "return_63d_pct": 4.15,
@@ -5859,7 +5859,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 82.13,
         "return_21d_pct": 7.61,
         "return_63d_pct": -8.39,
@@ -5943,8 +5943,8 @@
         "return_21d_pct": 16.08,
         "return_63d_pct": -4.04,
         "return_126d_pct": -17.47,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -3.73,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -4.41,
         "ma50": 126.624,
         "ma200": 148.944,
         "above_ma50": true,
@@ -5961,7 +5961,7 @@
         "source": "Siemens Energy, Ergebnisveröffentlichung Q4/GJ 2026 vom 11.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 43,
+      "editorial_age_days": 44,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -5969,8 +5969,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -3.73,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -4.41,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -5978,8 +5978,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -6.36,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -7.31,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -5993,8 +5993,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": 14.55,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": 14.93,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": 14.26,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -6015,7 +6015,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 117.82,
         "return_21d_pct": 3.64,
         "return_63d_pct": -15.25,
@@ -6038,7 +6038,7 @@
         "source": "Oracle, SEC Exhibit 99.1, 14.12.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 10,
+      "editorial_age_days": 11,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6101,7 +6101,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 638.08,
         "return_21d_pct": 0.8,
         "return_63d_pct": -7.96,
@@ -6180,7 +6180,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 72.95,
         "return_21d_pct": 0.02,
         "return_63d_pct": 1.13,
@@ -6244,83 +6244,6 @@
       }
     },
     {
-      "id": "siemens",
-      "ticker": "SIE.DE",
-      "company": "Siemens AG",
-      "sector": "Industrial Automation",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": "siemens",
-      "has_curated_dossier": true,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 36,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 263.55,
-        "return_21d_pct": 3.49,
-        "return_63d_pct": -5.3,
-        "return_126d_pct": -6.26,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -4.99,
-        "ma50": 263.939,
-        "ma200": 263.1247,
-        "above_ma50": false,
-        "above_ma200": true,
-        "drawdown_from_252d_high_pct": -9.07,
-        "volatility_21d_annualized_pct": 27.0,
-        "currency": "EUR"
-      },
-      "editorial_evidence": {
-        "id": "2026-11-12-siemens-fy2026-orders-digital-cashflow",
-        "title": "Siemens: Rekordaufträge und 12,1 Milliarden Euro Cashflow – wie belastbar ist das KI-Wachstum?",
-        "date": "2026-11-12",
-        "url": "https://press.siemens.com/global/de/pressemitteilung/herausragende-leistung-im-geschaeftsjahr-2026-industrielle-ki-als-motor-fuer",
-        "source": "Siemens AG, Jahresergebnisse und Ausblick, 12.11.2026",
-        "evidence_status": "published_editorial_not_independent_primary_audit"
-      },
-      "editorial_age_days": 42,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -4.99,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -7.62,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Anstehende FY26-Geschäftszahlen, Cashflow und Konzern-EBIT separat auditieren.",
-      "risks": "Zyklische Fabrikinvestitionen und ein komplexes Portfolio; Umsatz und Ergebnis industrielles Geschäft sind nicht dieselbe Margenbasis.",
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": -4.39,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -4.01,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "amd",
       "ticker": "AMD",
       "company": "AMD",
@@ -6336,7 +6259,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 487.62,
         "return_21d_pct": 7.53,
         "return_63d_pct": -22.51,
@@ -6415,7 +6338,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 460.21,
         "return_21d_pct": -6.56,
         "return_63d_pct": -7.4,
@@ -6438,7 +6361,7 @@
         "source": "Microsoft Service Health, Statusabfrage 13.11.2026; Microsoft-Statusmeldungen zum Vorfall EX1550543/MO1550821",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 41,
+      "editorial_age_days": 42,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6486,6 +6409,83 @@
       }
     },
     {
+      "id": "siemens",
+      "ticker": "SIE.DE",
+      "company": "Siemens AG",
+      "sector": "Industrial Automation",
+      "country": "DE",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": "siemens",
+      "has_curated_dossier": true,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 35,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
+        "adjusted_close": 263.55,
+        "return_21d_pct": 3.49,
+        "return_63d_pct": -5.3,
+        "return_126d_pct": -6.26,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -5.67,
+        "ma50": 263.939,
+        "ma200": 263.1247,
+        "above_ma50": false,
+        "above_ma200": true,
+        "drawdown_from_252d_high_pct": -9.07,
+        "volatility_21d_annualized_pct": 27.0,
+        "currency": "EUR"
+      },
+      "editorial_evidence": {
+        "id": "2026-11-12-siemens-fy2026-orders-digital-cashflow",
+        "title": "Siemens: Rekordaufträge und 12,1 Milliarden Euro Cashflow – wie belastbar ist das KI-Wachstum?",
+        "date": "2026-11-12",
+        "url": "https://press.siemens.com/global/de/pressemitteilung/herausragende-leistung-im-geschaeftsjahr-2026-industrielle-ki-als-motor-fuer",
+        "source": "Siemens AG, Jahresergebnisse und Ausblick, 12.11.2026",
+        "evidence_status": "published_editorial_not_independent_primary_audit"
+      },
+      "editorial_age_days": 43,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -5.67,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -8.57,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Anstehende FY26-Geschäftszahlen, Cashflow und Konzern-EBIT separat auditieren.",
+      "risks": "Zyklische Fabrikinvestitionen und ein komplexes Portfolio; Umsatz und Ergebnis industrielles Geschäft sind nicht dieselbe Margenbasis.",
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": -4.39,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -4.68,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "index-podd",
       "ticker": "PODD",
       "company": "Insulet Corporation",
@@ -6501,7 +6501,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 141.85,
         "return_21d_pct": 6.02,
         "return_63d_pct": 4.47,
@@ -6580,7 +6580,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 211.3,
         "return_21d_pct": 0.93,
         "return_63d_pct": 4.1,
@@ -6603,7 +6603,7 @@
         "source": "Take-Two Interactive / Rockstar Games, Originalmitteilung vom 20.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 34,
+      "editorial_age_days": 35,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6666,7 +6666,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 41.01,
         "return_21d_pct": -4.22,
         "return_63d_pct": -1.13,
@@ -6745,7 +6745,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 87.7,
         "return_21d_pct": -4.95,
         "return_63d_pct": 4.89,
@@ -6768,7 +6768,7 @@
         "source": "CRH plc – Q3-2026-Ergebnisbericht vom 29. Oktober 2026, bei der SEC eingereicht",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 48,
+      "editorial_age_days": 49,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -6831,7 +6831,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 31.36,
         "return_21d_pct": 3.84,
         "return_63d_pct": 12.56,
@@ -6910,7 +6910,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 261.73,
         "return_21d_pct": 21.28,
         "return_63d_pct": -9.94,
@@ -6989,7 +6989,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 230.23,
         "return_21d_pct": -3.21,
         "return_63d_pct": -3.31,
@@ -7053,76 +7053,6 @@
       }
     },
     {
-      "id": "infineon",
-      "ticker": "IFX.DE",
-      "company": "Infineon",
-      "sector": "Semiconductors",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": null,
-      "has_curated_dossier": false,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 29,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 49.22,
-        "return_21d_pct": 12.54,
-        "return_63d_pct": -13.21,
-        "return_126d_pct": -39.73,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -12.9,
-        "ma50": 48.4,
-        "ma200": 57.9963,
-        "above_ma50": true,
-        "above_ma200": false,
-        "drawdown_from_252d_high_pct": -44.07,
-        "volatility_21d_annualized_pct": 37.9,
-        "currency": "EUR"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -12.9,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -15.53,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
-      "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": -2.03,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -1.65,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "basf",
       "ticker": "BAS.DE",
       "company": "BASF",
@@ -7143,8 +7073,8 @@
         "return_21d_pct": 2.03,
         "return_63d_pct": -0.54,
         "return_126d_pct": 7.2,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -0.23,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -0.91,
         "ma50": 51.7808,
         "ma200": 50.7798,
         "above_ma50": false,
@@ -7161,7 +7091,7 @@
         "source": "Evonik Industries AG – Ad-hoc-Stellungnahme des Vorstands vom 30. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 55,
+      "editorial_age_days": 56,
       "unverified_discovery_hint": {
         "id": "rss-d13a4016e013d4c306",
         "date": "2026-12-23",
@@ -7173,8 +7103,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -0.23,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -0.91,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -7182,8 +7112,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -2.86,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -3.81,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -7197,8 +7127,78 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": -7.64,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -7.26,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -7.93,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
+      "id": "infineon",
+      "ticker": "IFX.DE",
+      "company": "Infineon",
+      "sector": "Semiconductors",
+      "country": "DE",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 28,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
+        "adjusted_close": 49.22,
+        "return_21d_pct": 12.54,
+        "return_63d_pct": -13.21,
+        "return_126d_pct": -39.73,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -13.58,
+        "ma50": 48.4,
+        "ma200": 57.9963,
+        "above_ma50": true,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -44.07,
+        "volatility_21d_annualized_pct": 37.9,
+        "currency": "EUR"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -13.58,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -16.48,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": -2.03,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -2.32,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -7219,7 +7219,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 115.46,
         "return_21d_pct": 30.08,
         "return_63d_pct": -24.4,
@@ -7242,7 +7242,7 @@
         "source": "Reddit Inc., Q3-2026-Ergebnisveröffentlichung vom 29. Oktober 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 48,
+      "editorial_age_days": 49,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -7305,7 +7305,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 113.54,
         "return_21d_pct": -2.0,
         "return_63d_pct": -2.21,
@@ -7389,8 +7389,8 @@
         "return_21d_pct": 10.89,
         "return_63d_pct": -17.8,
         "return_126d_pct": -35.73,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -17.49,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -18.17,
         "ma50": 5.4156,
         "ma200": 7.2897,
         "above_ma50": true,
@@ -7407,7 +7407,7 @@
         "source": "Schaeffler Gruppe – Pressemitteilung vom 3. November 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 51,
+      "editorial_age_days": 52,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -7415,8 +7415,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -17.49,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -18.17,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -7424,8 +7424,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -20.12,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -21.07,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -7439,8 +7439,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": -3.88,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -3.5,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -4.17,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -7461,7 +7461,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 73.88,
         "return_21d_pct": 0.87,
         "return_63d_pct": -3.73,
@@ -7540,7 +7540,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 814.77,
         "return_21d_pct": 7.67,
         "return_63d_pct": -14.64,
@@ -7619,7 +7619,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 85.2,
         "return_21d_pct": 5.46,
         "return_63d_pct": -3.23,
@@ -7698,7 +7698,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 346.31,
         "return_21d_pct": 3.71,
         "return_63d_pct": -7.06,
@@ -7777,7 +7777,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 308.99,
         "return_21d_pct": -2.42,
         "return_63d_pct": -8.28,
@@ -7856,7 +7856,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 75.37,
         "return_21d_pct": -7.57,
         "return_63d_pct": -4.21,
@@ -7935,7 +7935,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 217.51,
         "return_21d_pct": 29.35,
         "return_63d_pct": -18.43,
@@ -7999,13 +7999,13 @@
       }
     },
     {
-      "id": "lvmh",
-      "ticker": "MC.PA",
-      "company": "LVMH",
-      "sector": "Luxury",
-      "country": "FR",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
+      "id": "index-fix",
+      "ticker": "FIX",
+      "company": "Comfort Systems USA",
+      "sector": "Industrials",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
       "curated_id": null,
       "has_curated_dossier": false,
       "lifecycle": "active",
@@ -8014,58 +8014,67 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 255,
-        "adjusted_close": 372.3,
-        "return_21d_pct": -4.35,
-        "return_63d_pct": -4.86,
-        "return_126d_pct": -22.01,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -4.55,
-        "ma50": 387.3419,
-        "ma200": 435.6494,
-        "above_ma50": false,
+        "sessions": 250,
+        "adjusted_close": 1207.88,
+        "return_21d_pct": 4.26,
+        "return_63d_pct": -26.44,
+        "return_126d_pct": -40.05,
+        "benchmark_63d_pct": -5.18,
+        "relative_63d_pp": -21.26,
+        "ma50": 1194.7478,
+        "ma200": 1578.1789,
+        "above_ma50": true,
         "above_ma200": false,
-        "drawdown_from_252d_high_pct": -41.16,
-        "volatility_21d_annualized_pct": 24.9,
-        "currency": "EUR"
+        "drawdown_from_252d_high_pct": -41.47,
+        "volatility_21d_annualized_pct": 52.1,
+        "currency": "USD"
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -4.55,
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -5.18,
+          "excess_return_pp": -21.26,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -7.18,
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -3.96,
+          "excess_return_pp": -22.48,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.45,
+          "excess_return_pp": -17.99,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
       "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
       "risks": null,
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-25",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
       "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
       "since_first_screen": {
-        "first_seen": "2026-11-04",
+        "first_seen": "2026-12-23",
         "last_session": "2026-12-23",
-        "adjusted_return_pct": -10.56,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -10.18,
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+        "benchmark_name": "iShares MSCI ACWI ETF"
       }
     },
     {
@@ -8084,7 +8093,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 172.18,
         "return_21d_pct": -0.59,
         "return_63d_pct": -8.31,
@@ -8163,7 +8172,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 48.24,
         "return_21d_pct": -0.37,
         "return_63d_pct": -6.71,
@@ -8227,6 +8236,76 @@
       }
     },
     {
+      "id": "lvmh",
+      "ticker": "MC.PA",
+      "company": "LVMH",
+      "sector": "Luxury",
+      "country": "FR",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 21,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 255,
+        "adjusted_close": 372.3,
+        "return_21d_pct": -4.35,
+        "return_63d_pct": -4.86,
+        "return_126d_pct": -22.01,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -5.23,
+        "ma50": 387.3419,
+        "ma200": 435.6494,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -41.16,
+        "volatility_21d_annualized_pct": 24.9,
+        "currency": "EUR"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -5.23,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -8.13,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": -10.56,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -10.85,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
       "id": "index-stld",
       "ticker": "STLD",
       "company": "Steel Dynamics",
@@ -8242,7 +8321,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 222.39,
         "return_21d_pct": 3.19,
         "return_63d_pct": -5.22,
@@ -8321,7 +8400,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 174.54,
         "return_21d_pct": 8.17,
         "return_63d_pct": -6.93,
@@ -8400,7 +8479,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 25.73,
         "return_21d_pct": -8.98,
         "return_63d_pct": -8.85,
@@ -8479,7 +8558,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 85.27,
         "return_21d_pct": 15.32,
         "return_63d_pct": -24.14,
@@ -8558,7 +8637,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 61.22,
         "return_21d_pct": -4.45,
         "return_63d_pct": -11.56,
@@ -8637,7 +8716,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 95.47,
         "return_21d_pct": -8.75,
         "return_63d_pct": -6.07,
@@ -8716,7 +8795,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 205.06,
         "return_21d_pct": -8.45,
         "return_63d_pct": -14.18,
@@ -8795,7 +8874,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 48.28,
         "return_21d_pct": 4.87,
         "return_63d_pct": -15.33,
@@ -8874,7 +8953,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 289.42,
         "return_21d_pct": 2.67,
         "return_63d_pct": -15.4,
@@ -8897,7 +8976,7 @@
         "source": "FinanzPilot-Redaktion · Amazon und Microsoft Investor Relations",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 53,
+      "editorial_age_days": 54,
       "unverified_discovery_hint": null,
       "benchmarks": [
         {
@@ -8960,7 +9039,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 48.68,
         "return_21d_pct": 0.43,
         "return_63d_pct": -15.48,
@@ -9039,7 +9118,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 177.42,
         "return_21d_pct": -16.36,
         "return_63d_pct": -22.17,
@@ -9118,7 +9197,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 87.41,
         "return_21d_pct": -4.96,
         "return_63d_pct": -20.11,
@@ -9197,7 +9276,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 153.8,
         "return_21d_pct": -16.84,
         "return_63d_pct": -35.26,
@@ -9276,7 +9355,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 38.33,
         "return_21d_pct": -3.08,
         "return_63d_pct": -15.79,
@@ -9360,8 +9439,8 @@
         "return_21d_pct": 5.85,
         "return_63d_pct": -19.4,
         "return_126d_pct": -17.93,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -19.09,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -19.77,
         "ma50": 32.2812,
         "ma200": 39.4857,
         "above_ma50": false,
@@ -9379,8 +9458,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -19.09,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -19.77,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -9388,8 +9467,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -21.72,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -22.67,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -9403,8 +9482,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": -8.93,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -8.55,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -9.22,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -9425,7 +9504,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 275.78,
         "return_21d_pct": 7.1,
         "return_63d_pct": -18.29,
@@ -9489,76 +9568,6 @@
       }
     },
     {
-      "id": "aixtron",
-      "ticker": "AIXA.DE",
-      "company": "AIXTRON SE",
-      "sector": "Semiconductor Equipment",
-      "country": "DE",
-      "currency": "EUR",
-      "origin": "liquid_research_universe",
-      "curated_id": "aixtron",
-      "has_curated_dossier": true,
-      "lifecycle": "active",
-      "research_priority": "C_screen_only",
-      "technical_research_score": 7,
-      "signals": {
-        "status": "history_available",
-        "asof": "2026-12-23",
-        "sessions": 254,
-        "adjusted_close": 30.12,
-        "return_21d_pct": 12.35,
-        "return_63d_pct": -13.45,
-        "return_126d_pct": -42.76,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -13.14,
-        "ma50": 30.3576,
-        "ma200": 39.7839,
-        "above_ma50": false,
-        "above_ma200": false,
-        "drawdown_from_252d_high_pct": -50.15,
-        "volatility_21d_annualized_pct": 42.1,
-        "currency": "EUR"
-      },
-      "editorial_evidence": null,
-      "editorial_age_days": null,
-      "unverified_discovery_hint": null,
-      "benchmarks": [
-        {
-          "benchmark_id": "VWCE",
-          "name": "Vanguard FTSE All-World UCITS ETF",
-          "ticker": "VWCE.DE",
-          "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -13.14,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        },
-        {
-          "benchmark_id": "EXSA",
-          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
-          "ticker": "EXSA.DE",
-          "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -15.77,
-          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
-        }
-      ],
-      "next_review": "Backlog in Umsatz und FCF überführen, Margen und Kundenmix prüfen; danach DCF- und Multiples-Modell.",
-      "risks": "Zyklischer Anlagenabsatz, hohe Kundenzentrierung und mögliche Verschiebungen von Auslieferungen; Auftragseingang ist nicht sofort Umsatz oder Cashflow.",
-      "discovery_source_url": null,
-      "discovery_date": null,
-      "issuer_identity_status": "ticker_from_editorial_universe",
-      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
-      "since_first_screen": {
-        "first_seen": "2026-11-04",
-        "last_session": "2026-12-23",
-        "adjusted_return_pct": -5.85,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -5.47,
-        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
-        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
-      }
-    },
-    {
       "id": "asml",
       "ticker": "ASML.AS",
       "company": "ASML",
@@ -9579,8 +9588,8 @@
         "return_21d_pct": 5.08,
         "return_63d_pct": -16.99,
         "return_126d_pct": -26.49,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -16.68,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -17.36,
         "ma50": 1309.7631,
         "ma200": 1400.4931,
         "above_ma50": false,
@@ -9598,8 +9607,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -16.68,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -17.36,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -9607,8 +9616,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -19.31,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -20.26,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -9622,8 +9631,78 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": -5.64,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -5.26,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -5.93,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
+      }
+    },
+    {
+      "id": "aixtron",
+      "ticker": "AIXA.DE",
+      "company": "AIXTRON SE",
+      "sector": "Semiconductor Equipment",
+      "country": "DE",
+      "currency": "EUR",
+      "origin": "liquid_research_universe",
+      "curated_id": "aixtron",
+      "has_curated_dossier": true,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 6,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 254,
+        "adjusted_close": 30.12,
+        "return_21d_pct": 12.35,
+        "return_63d_pct": -13.45,
+        "return_126d_pct": -42.76,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -13.82,
+        "ma50": 30.3576,
+        "ma200": 39.7839,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -50.15,
+        "volatility_21d_annualized_pct": 42.1,
+        "currency": "EUR"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "VWCE",
+          "name": "Vanguard FTSE All-World UCITS ETF",
+          "ticker": "VWCE.DE",
+          "currency": "EUR",
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -13.82,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "EXSA",
+          "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
+          "ticker": "EXSA.DE",
+          "currency": "EUR",
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -16.72,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Backlog in Umsatz und FCF überführen, Margen und Kundenmix prüfen; danach DCF- und Multiples-Modell.",
+      "risks": "Zyklischer Anlagenabsatz, hohe Kundenzentrierung und mögliche Verschiebungen von Auslieferungen; Auftragseingang ist nicht sofort Umsatz oder Cashflow.",
+      "discovery_source_url": null,
+      "discovery_date": null,
+      "issuer_identity_status": "ticker_from_editorial_universe",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-11-04",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": -5.85,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -6.14,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -9644,7 +9723,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 82.54,
         "return_21d_pct": 0.45,
         "return_63d_pct": -23.37,
@@ -9723,7 +9802,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 140.81,
         "return_21d_pct": -14.55,
         "return_63d_pct": -37.2,
@@ -9746,7 +9825,7 @@
         "source": "NVIDIA Newsroom, offizielle Mitteilung vom 23.11.2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 31,
+      "editorial_age_days": 32,
       "unverified_discovery_hint": {
         "id": "rss-a07b1aebb58a9a7a52",
         "date": "2026-12-23",
@@ -9818,8 +9897,8 @@
         "return_21d_pct": 12.23,
         "return_63d_pct": -16.09,
         "return_126d_pct": -16.78,
-        "benchmark_63d_pct": -0.31,
-        "relative_63d_pp": -15.78,
+        "benchmark_63d_pct": 0.37,
+        "relative_63d_pp": -16.46,
         "ma50": 856.432,
         "ma200": 1098.9594,
         "above_ma50": false,
@@ -9837,8 +9916,8 @@
           "name": "Vanguard FTSE All-World UCITS ETF",
           "ticker": "VWCE.DE",
           "currency": "EUR",
-          "return_63d_pct": -0.31,
-          "excess_return_pp": -15.78,
+          "return_63d_pct": 0.37,
+          "excess_return_pp": -16.46,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         },
         {
@@ -9846,8 +9925,8 @@
           "name": "iShares STOXX Europe 600 UCITS ETF (DE)",
           "ticker": "EXSA.DE",
           "currency": "EUR",
-          "return_63d_pct": 2.32,
-          "excess_return_pp": -18.41,
+          "return_63d_pct": 3.27,
+          "excess_return_pp": -19.36,
           "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
         }
       ],
@@ -9861,8 +9940,8 @@
         "first_seen": "2026-11-04",
         "last_session": "2026-12-23",
         "adjusted_return_pct": -17.85,
-        "benchmark_return_pct": -0.38,
-        "relative_to_benchmark_pp": -17.47,
+        "benchmark_return_pct": 0.29,
+        "relative_to_benchmark_pp": -18.14,
         "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
         "benchmark_name": "Vanguard FTSE All-World UCITS ETF"
       }
@@ -9883,7 +9962,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 586.4,
         "return_21d_pct": 7.2,
         "return_63d_pct": -27.0,
@@ -9962,7 +10041,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 335.89,
         "return_21d_pct": -0.13,
         "return_63d_pct": -23.43,
@@ -10041,7 +10120,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 174.3,
         "return_21d_pct": -5.49,
         "return_63d_pct": -41.83,
@@ -10120,7 +10199,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 349.85,
         "return_21d_pct": -3.48,
         "return_63d_pct": -22.21,
@@ -10199,7 +10278,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 302.12,
         "return_21d_pct": -12.9,
         "return_63d_pct": -36.2,
@@ -10263,6 +10342,85 @@
       }
     },
     {
+      "id": "index-cien",
+      "ticker": "CIEN",
+      "company": "Ciena",
+      "sector": "Information Technology",
+      "country": "US",
+      "currency": "USD",
+      "origin": "secondary_index_quote_crosscheck",
+      "curated_id": null,
+      "has_curated_dossier": false,
+      "lifecycle": "active",
+      "research_priority": "C_screen_only",
+      "technical_research_score": 0,
+      "signals": {
+        "status": "history_available",
+        "asof": "2026-12-23",
+        "sessions": 250,
+        "adjusted_close": 274.38,
+        "return_21d_pct": 3.65,
+        "return_63d_pct": -23.45,
+        "return_126d_pct": -43.39,
+        "benchmark_63d_pct": -5.18,
+        "relative_63d_pp": -18.27,
+        "ma50": 288.1682,
+        "ma200": 400.9975,
+        "above_ma50": false,
+        "above_ma200": false,
+        "drawdown_from_252d_high_pct": -56.24,
+        "volatility_21d_annualized_pct": 88.3,
+        "currency": "USD"
+      },
+      "editorial_evidence": null,
+      "editorial_age_days": null,
+      "unverified_discovery_hint": null,
+      "benchmarks": [
+        {
+          "benchmark_id": "ACWI",
+          "name": "iShares MSCI ACWI ETF",
+          "ticker": "ACWI",
+          "currency": "USD",
+          "return_63d_pct": -5.18,
+          "excess_return_pp": -18.27,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "SPY",
+          "name": "SPDR S&P 500 ETF",
+          "ticker": "SPY",
+          "currency": "USD",
+          "return_63d_pct": -3.96,
+          "excess_return_pp": -19.49,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        },
+        {
+          "benchmark_id": "QQQ",
+          "name": "Invesco Nasdaq-100 ETF",
+          "ticker": "QQQ",
+          "currency": "USD",
+          "return_63d_pct": -8.45,
+          "excess_return_pp": -15.0,
+          "source": "Split-/Ausschüttungs-bereinigte Historie desselben Datenanbieters, keine direkte Kaufvergleichsstudie"
+        }
+      ],
+      "next_review": "Originalbericht, belastbaren Gewinn/Cashflow, aktuelle Bewertung und Risiken prüfen.",
+      "risks": null,
+      "discovery_source_url": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
+      "discovery_date": "2026-12-25",
+      "issuer_identity_status": "S&P 500 secondary catalogue with SEC CIK ONLY; independent ticker quotation NOT confirmed, do not claim a live listing, liquidity, valuation or investment thesis",
+      "research_disclaimer": "Technische Suchpriorität, keine geprüfte Unterbewertung oder Kaufempfehlung.",
+      "since_first_screen": {
+        "first_seen": "2026-12-23",
+        "last_session": "2026-12-23",
+        "adjusted_return_pct": 0.0,
+        "benchmark_return_pct": 0.0,
+        "relative_to_benchmark_pp": 0.0,
+        "interpretation": "Beobachtungsperformance seit Erstaufnahme; kein Trade, keine Rendite auf einen realen Kaufkurs.",
+        "benchmark_name": "iShares MSCI ACWI ETF"
+      }
+    },
+    {
       "id": "index-coin",
       "ticker": "COIN",
       "company": "Coinbase",
@@ -10278,7 +10436,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 98.23,
         "return_21d_pct": -9.7,
         "return_63d_pct": -50.69,
@@ -10357,7 +10515,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 195.2,
         "return_21d_pct": 15.49,
         "return_63d_pct": -24.02,
@@ -10436,7 +10594,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 643.99,
         "return_21d_pct": 18.3,
         "return_63d_pct": -30.68,
@@ -10515,7 +10673,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 164.58,
         "return_21d_pct": 13.71,
         "return_63d_pct": -36.43,
@@ -10594,7 +10752,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 75.76,
         "return_21d_pct": 12.45,
         "return_63d_pct": -37.3,
@@ -10673,7 +10831,7 @@
       "signals": {
         "status": "history_available",
         "asof": "2026-12-23",
-        "sessions": 251,
+        "sessions": 250,
         "adjusted_close": 186.97,
         "return_21d_pct": 0.39,
         "return_63d_pct": -23.74,
@@ -10763,7 +10921,7 @@
         "source": "BayWa AG – Ad-hoc-Mitteilung vom 16. September 2026",
         "evidence_status": "published_editorial_not_independent_primary_audit"
       },
-      "editorial_age_days": 99,
+      "editorial_age_days": 100,
       "unverified_discovery_hint": null,
       "benchmarks": [],
       "next_review": "Historische Kursreihe und originalen Emittentenbericht für diesen Ticker prüfen.",
