@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "CIEN",
-      "company": "Ciena",
-      "sector": "Information Technology",
-      "cik": "0000936395"
+      "ticker": "LVS",
+      "company": "Las Vegas Sands",
+      "sector": "Consumer Discretionary",
+      "cik": "0001300514"
     },
     {
-      "ticker": "FIX",
-      "company": "Comfort Systems USA",
-      "sector": "Industrials",
-      "cik": "0001035983"
+      "ticker": "TROW",
+      "company": "T. Rowe Price",
+      "sector": "Financials",
+      "cik": "0001113169"
     }
   ],
-  "already_known": 132,
-  "total_universe": 134,
-  "quote_checks": 8,
+  "already_known": 134,
+  "total_universe": 136,
+  "quote_checks": 2,
   "quote_failures": [
-    "CIEN",
-    "FIX",
-    "APO",
-    "KKR",
-    "ACGL",
-    "FDS",
-    "BRO",
-    "WRB"
+    "LVS",
+    "TROW"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "CIEN",
+    "FIX"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
