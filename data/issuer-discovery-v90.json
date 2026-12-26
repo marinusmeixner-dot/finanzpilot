@@ -3,33 +3,14 @@
   "last_checked_date": "2026-12-26",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [
-    {
-      "ticker": "MLM",
-      "company": "Martin Marietta Materials",
-      "sector": "Materials",
-      "cik": "0000916076"
-    },
-    {
-      "ticker": "ESS",
-      "company": "Essex Property Trust",
-      "sector": "Real Estate",
-      "cik": "0000920522"
-    }
-  ],
-  "already_known": 138,
+  "new_companies": [],
+  "already_known": 140,
   "total_universe": 140,
-  "quote_checks": 2,
-  "quote_failures": [
-    "MLM",
-    "ESS"
-  ],
-  "quote_pending_promoted": [
-    "SRE",
-    "CHTR"
-  ],
+  "quote_checks": 0,
+  "quote_failures": [],
+  "quote_pending_promoted": [],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 2,
+  "quote_pending_added": 0,
   "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
