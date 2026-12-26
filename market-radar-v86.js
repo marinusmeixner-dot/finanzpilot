@@ -14,7 +14,8 @@ const priority={
  archived:'Archivierte These'
 };
 let candidates=[],ledger=[],benchmarkInfo=[],front=[],meta={},view='priority',loaded=false,busy=false,lastLoad=0,error='';
-let tracked=new Set();
+const PAGE_SIZE=50;
+let page=0,tracked=new Set();
 try{const x=JSON.parse(localStorage.getItem('fp86_tracked_v1')||'[]');if(Array.isArray(x))tracked=new Set(x.filter(y=>typeof y==='string').slice(0,300))}catch{}
 function saveTracked(){try{localStorage.setItem('fp86_tracked_v1',JSON.stringify([...tracked]))}catch{}}
 function get(id){return candidates.find(c=>c.id===id||c.curated_id===id||c.ticker===id)||null}
@@ -104,6 +105,17 @@ function rowsForView(){
  const selected=new Set(front);
  return candidates.filter(c=>selected.has(c.id)&&c.lifecycle!=='archived');
 }
+function renderCards(results){
+ if(!results.length){page=0;return '<p class="fp86-empty">In dieser Ansicht gibt es derzeit keine geprüften Einträge. Die Radarhistorie wird beim nächsten sachlichen Signalwechsel ergänzt.</p>'}
+ const pages=Math.ceil(results.length/PAGE_SIZE);
+ page=Math.max(0,Math.min(page,pages-1));
+ const start=page*PAGE_SIZE,end=Math.min(start+PAGE_SIZE,results.length);
+ const nav=position=>pages>1?'<nav class="fp86-page-nav" aria-label="Radar-Seiten '+position+'" tabindex="-1">'+
+ '<button type="button" '+(page>0?'data-fp86-page="'+(page-1)+'"':'disabled')+'>Zurück</button>'+
+ '<span aria-live="polite">'+(start+1)+'–'+end+' von '+results.length+' · Seite '+(page+1)+' / '+pages+'</span>'+
+ '<button type="button" '+(page<pages-1?'data-fp86-page="'+(page+1)+'"':'disabled')+'>Weiter</button></nav>':'';
+ return nav('oben')+'<div class="fp86-grid">'+results.slice(start,end).map(card).join('')+'</div>'+nav('unten');
+}
 function dashboard(){
  const results=rowsForView();
  const tabs=[['priority','Recherche-Chancen'],['new','Neu entdeckt'],['decision','Investmentprüfung'],['compare','Aktien vergleichen'],['all','Alle Unternehmen'],['tracked','Gemerkt'],['history','Thesenverlauf'],['archived','Archiv']];
@@ -117,7 +129,7 @@ function dashboard(){
  '<p class="fp86-date">Kursstand der Radarreihe: '+esc(meta.asof||'noch nicht verfügbar')+' · keine Realtime-Daten · Extern entdeckte Firmen: '+esc(meta.newly_discovered_count||0)+'</p></div>'+
  (view==='priority'?(window.FinanzPilotPriorities?.summary?.()||''):'')+
  '<div class="fp86-tabs" role="group" aria-label="Aktienradar durchsuchen">'+tabs.map(([k,label])=>'<button type="button" data-fp86-tab="'+k+'" aria-pressed="'+(view===k)+'">'+label+'</button>').join('')+'</div>'+
- (view==='history'?renderHistoryBoard():view==='decision'?(window.FinanzPilotDecisions?.board?.()||'<p>Investmentprüfung lädt …</p>'):view==='compare'?(window.FinanzPilotDecisions?.comparison?.()||'<p>Aktienvergleich lädt …</p>'):results.length?'<div class="fp86-grid">'+results.slice(0,view==='all'?120:50).map(card).join('')+'</div>':'<p class="fp86-empty">In dieser Ansicht gibt es derzeit keine geprüften Einträge. Die Radarhistorie wird beim nächsten sachlichen Signalwechsel ergänzt.</p>')+
+ (view==='history'?renderHistoryBoard():view==='decision'?(window.FinanzPilotDecisions?.board?.()||'<p>Investmentprüfung lädt …</p>'):view==='compare'?(window.FinanzPilotDecisions?.comparison?.()||'<p>Aktienvergleich lädt …</p>'):renderCards(results))+
  '<div class="fp86-method"><h3>Warum erscheint eine Aktie hier?</h3><p>Der Scanner berücksichtigt 50-/200-Tage-Trends, 63-Tage-Relative Performance, historische Schwankungen und – falls vorhanden – eine maximal 35 Tage alte, veröffentlichte, redaktionell eingeordnete Unternehmensmeldung. Eine A-Priorität heißt ausschließlich <strong>„zuerst recherchieren“</strong>, nicht „kaufen“. ETF-Alternativen, Cashflow, reale Verschuldung und Bewertung müssen separat geprüft werden.</p><p>Das Ausgangsuniversum ist offen: neue Unternehmen aus der gepflegten Unternehmensliste und veröffentlichten Berichten werden ergänzt. Bei fehlender Kursreihe zeigt die App bewusst keinen erfundenen Score.</p></div></section>';
 }
 function renderHistoryBoard(){
@@ -189,7 +201,14 @@ async function load(force=false){
 function bind(root=document){
  window.FinanzPilotDecisions?.bind?.(root);
  window.FinanzPilotPriorities?.bind?.(root);
- root.querySelectorAll('[data-fp86-tab]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.fp86Tab;window.render?.()}));
+ root.querySelectorAll('[data-fp86-tab]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.fp86Tab;page=0;window.render?.()}));
+ root.querySelectorAll('[data-fp86-page]').forEach(b=>b.addEventListener('click',()=>{
+  const target=Number(b.dataset.fp86Page);
+  if(!Number.isInteger(target)||target<0||target>=Math.ceil(rowsForView().length/PAGE_SIZE))return;
+  page=target;window.render?.();
+  const nav=document.querySelector?.('.fp86-page-nav');
+  nav?.focus?.({preventScroll:true});nav?.scrollIntoView?.({block:'start',behavior:'instant'});
+ }));
  root.querySelectorAll('[data-fp86-open]').forEach(b=>b.addEventListener('click',()=>window.FinanzPilotInsights?.openIdea?.(b.dataset.fp86Open)));
  root.querySelectorAll('[data-fp86-track]').forEach(b=>b.addEventListener('click',()=>{
   const id=b.dataset.fp86Track;

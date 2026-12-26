@@ -101,3 +101,8 @@
 .fp88-catalyst small{font-size:10px;line-height:1.4;color:#c1d4c7}
 .fp88-catalyst a{color:#a0e2bf;font-size:11px;text-decoration:underline;text-underline-offset:2px;justify-self:start}
 .fp88-catalyst-unchecked{background:rgba(91,74,36,.15);border-color:#847255}
+
+/* Paginated issuer lists retain every result without a hidden render cap. */
+.fp86-page-nav{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;scroll-margin-top:84px;font-size:12px;color:#c2dfcf}
+.fp86-page-nav button{min-height:40px;padding:8px 13px;border:1px solid #51776b;border-radius:9px;background:#1a3c42;color:#c2dfcf;cursor:pointer}
+.fp86-page-nav button:disabled{opacity:.45;cursor:default}
