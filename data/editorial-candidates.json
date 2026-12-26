@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:51:51.875143Z",
+  "updated_at": "2026-12-26T16:06:22.355577Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-975abc0c98132841d3",
+      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "published_at": "2026-12-26T07:31:31Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-cc9ba33d2b09273d94",
       "title": "Harry Potter kehrt zurück - diesmal als Serie",
@@ -208,123 +217,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/video/video-1705728.html",
       "published_at": "2026-12-22T18:56:54Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5ef3f2ba2947413c8d",
-      "title": "Marktbericht: US-Exportkontrollen sollen auch Europäer treffen",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
-      "published_at": "2026-12-22T13:19:58Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-2768cc63daf9e23ca7",
-      "title": "US-Exportkontrollen sollen auch Europäer treffen",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
-      "published_at": "2026-12-22T13:19:58Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-3bf27eda13d2072c02",
-      "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
-      "published_at": "2026-12-22T13:16:39Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-c4029be37efac3c02f",
-      "title": "Marktbericht: DAX steigt vor Weihnachtsfeiertagen weiter",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-      "published_at": "2026-12-22T09:02:41Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0541b25ec3758d327f",
-      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-      "published_at": "2026-12-22T08:30:37Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-4cb8f9e848986f14f7",
-      "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
-      "published_at": "2026-12-22T08:17:52Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a5458345b71fa4f148",
-      "title": "Herbstaussaat zur Ernte 2027: Anbau von Wintergetreide nahezu unverändert",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_454_41241.html",
-      "published_at": "2026-12-22T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-6f1f6a812f176b6c8f",
-      "title": "Öffentliche Schulden im 3. Quartal 2026 um 1,9 % höher als im Vorquartal",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_452_713.html",
-      "published_at": "2026-12-22T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-41c592122660c83dc3",
-      "title": "Potenzieller Treibhauseffekt verwendeter fluorierter Treibhausgase sinkt 2025 um 8,4 %",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_453_32421.html",
-      "published_at": "2026-12-22T07:00:00Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a755110714d3d4811a",
-      "title": "Wirtschaft vor acht vom 21.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1705268.html",
-      "published_at": "2026-12-22T06:38:43Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-9ba8e74655b78b4a09",
-      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "published_at": "2026-12-22T01:14:14Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-e426d4842711c86700",
-      "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-      "published_at": "2026-12-22T01:08:17Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8636abf1e086a5286c",
-      "title": "1 459 Babys werden im Schnitt an Heiligabend geboren",
-      "source": "Destatis",
-      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2026/PD26_52_p002.html",
-      "published_at": "2026-12-21T23:00:00Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
