@@ -5,34 +5,28 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "KHC",
-      "company": "Kraft Heinz",
-      "sector": "Consumer Staples",
-      "cik": "0001637459"
+      "ticker": "DELL",
+      "company": "Dell Technologies",
+      "sector": "Information Technology",
+      "cik": "0001571996"
     },
     {
-      "ticker": "KMI",
-      "company": "Kinder Morgan",
-      "sector": "Energy",
-      "cik": "0001506307"
+      "ticker": "KKR",
+      "company": "KKR & Co.",
+      "sector": "Financials",
+      "cik": "0001404912"
     }
   ],
-  "already_known": 140,
-  "total_universe": 142,
-  "quote_checks": 8,
+  "already_known": 142,
+  "total_universe": 144,
+  "quote_checks": 2,
   "quote_failures": [
-    "KHC",
-    "KMI",
-    "SNDK",
-    "Q",
-    "EME",
-    "APO",
-    "LII",
-    "WDAY"
+    "DELL",
+    "KKR"
   ],
   "quote_pending_promoted": [
-    "MLM",
-    "ESS"
+    "KHC",
+    "KMI"
   ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
