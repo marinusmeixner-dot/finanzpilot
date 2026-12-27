@@ -1,16 +1,41 @@
 {
   "schema_version": 1,
-  "last_checked_date": "2026-12-26",
+  "last_checked_date": "2026-12-27",
   "index_source": "https://raw.githubusercontent.com/datasets/s-and-p-500-companies/main/data/constituents.csv",
   "index_rows": 500,
-  "new_companies": [],
+  "new_companies": [
+    {
+      "ticker": "KHC",
+      "company": "Kraft Heinz",
+      "sector": "Consumer Staples",
+      "cik": "0001637459"
+    },
+    {
+      "ticker": "KMI",
+      "company": "Kinder Morgan",
+      "sector": "Energy",
+      "cik": "0001506307"
+    }
+  ],
   "already_known": 140,
-  "total_universe": 140,
-  "quote_checks": 0,
-  "quote_failures": [],
-  "quote_pending_promoted": [],
+  "total_universe": 142,
+  "quote_checks": 8,
+  "quote_failures": [
+    "KHC",
+    "KMI",
+    "SNDK",
+    "Q",
+    "EME",
+    "APO",
+    "LII",
+    "WDAY"
+  ],
+  "quote_pending_promoted": [
+    "MLM",
+    "ESS"
+  ],
   "quote_crosschecked_added": 0,
-  "quote_pending_added": 0,
+  "quote_pending_added": 2,
   "total_quote_pending": 2,
   "source_status": "secondary_index_with_explicit_quote_audit_status",
   "warning": "Sekundäre Indexmitgliedschaft und CIK belegen noch KEINEN unabhängig geprüften Börsenkurs. Ohne Preisprüfung nur unbewerteter Kandidat ohne Kaufurteil."
