@@ -1683,7 +1683,7 @@
         "benchmark_63d_pct": -5.0,
         "relative_63d_pp": 36.08,
         "ma50": 710.6956,
-        "ma200": 753.215,
+        "ma200": 753.2151,
         "above_ma50": true,
         "above_ma200": true,
         "drawdown_from_252d_high_pct": -14.32,
@@ -2870,11 +2870,7 @@
       },
       "editorial_evidence": null,
       "editorial_age_days": null,
-      "unverified_discovery_hint": {
-        "id": "rss-5242d5b0a62a759e6e",
-        "date": "2026-12-23",
-        "status": "unverified_headline_only"
-      },
+      "unverified_discovery_hint": null,
       "benchmarks": [
         {
           "benchmark_id": "ACWI",

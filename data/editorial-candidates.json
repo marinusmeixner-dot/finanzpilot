@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:32:25.838837Z",
+  "updated_at": "2026-12-27T19:44:12.177297Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-ec14e929f73c3bd5fd",
+      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
+      "published_at": "2026-12-27T16:28:14Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-bbc4a92460f9ca350d",
       "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
@@ -55,33 +64,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
       "published_at": "2026-12-24T07:31:18Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0505e21738bdd146ca",
-      "title": "Wirtschaft vor acht vom 23.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/video/video-1706374.html",
-      "published_at": "2026-12-23T19:39:24Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-496e8393388ad678e4",
-      "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
-      "published_at": "2026-12-23T15:56:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-5242d5b0a62a759e6e",
-      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "published_at": "2026-12-23T15:55:45Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
