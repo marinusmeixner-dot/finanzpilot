@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "EME",
-      "company": "Emcor",
-      "sector": "Industrials",
-      "cik": "0000105634"
+      "ticker": "ULTA",
+      "company": "Ulta Beauty",
+      "sector": "Consumer Discretionary",
+      "cik": "0001403568"
     },
     {
-      "ticker": "DXCM",
-      "company": "Dexcom",
-      "sector": "Health Care",
-      "cik": "0001093557"
+      "ticker": "UDR",
+      "company": "UDR, Inc.",
+      "sector": "Real Estate",
+      "cik": "0000074208"
     }
   ],
-  "already_known": 144,
-  "total_universe": 146,
-  "quote_checks": 8,
+  "already_known": 146,
+  "total_universe": 148,
+  "quote_checks": 2,
   "quote_failures": [
-    "EME",
-    "DXCM",
-    "NVR",
-    "NCLH",
-    "MGM",
-    "HLT",
-    "LNT",
-    "DLR"
+    "ULTA",
+    "UDR"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "EME",
+    "DXCM"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
