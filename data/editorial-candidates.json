@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:51:42.369640Z",
+  "updated_at": "2026-12-29T09:31:18.259930Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-8a33848d43c4dd9ad7",
+      "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
+      "published_at": "2026-12-29T09:16:03Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-a0b2b2f8b4f48e1c9b",
+      "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
+      "published_at": "2026-12-29T09:04:04Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-c14cd245f2681f717d",
+      "title": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
+      "published_at": "2026-12-29T06:31:28Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-168ef1354045fb12bb",
       "title": "Wirtschaft vor acht vom 28.12.2026",
@@ -64,6 +91,15 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
       "published_at": "2026-12-28T12:23:34Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-67cdb974a8ba6c0ff3",
+      "title": "Was ist beim Böllern erlaubt - und was nicht?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
+      "published_at": "2026-12-28T11:46:10Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     },
@@ -163,15 +199,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
       "published_at": "2026-12-26T07:31:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-cc9ba33d2b09273d94",
-      "title": "Harry Potter kehrt zurück - diesmal als Serie",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-      "published_at": "2026-12-25T07:17:33Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }

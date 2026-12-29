@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "LNT",
-      "company": "Alliant Energy",
-      "sector": "Utilities",
-      "cik": "0000352541"
+      "ticker": "OKE",
+      "company": "Oneok",
+      "sector": "Energy",
+      "cik": "0001039684"
     },
     {
-      "ticker": "NWS",
-      "company": "News Corp (Class B)",
-      "sector": "Communication Services",
-      "cik": "0001564708"
+      "ticker": "HRL",
+      "company": "Hormel Foods",
+      "sector": "Consumer Staples",
+      "cik": "0000048465"
     }
   ],
-  "already_known": 148,
-  "total_universe": 150,
-  "quote_checks": 8,
+  "already_known": 150,
+  "total_universe": 152,
+  "quote_checks": 2,
   "quote_failures": [
-    "LNT",
-    "NWS",
-    "DG",
-    "MDLZ",
-    "LYB",
-    "MNST",
-    "FCX",
-    "MPC"
+    "OKE",
+    "HRL"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "LNT",
+    "NWS"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
