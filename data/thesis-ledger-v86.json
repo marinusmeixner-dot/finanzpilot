@@ -6319,6 +6319,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-a312f62b2d5d366",
+      "ticker": "LYB",
+      "company": "LyondellBasell",
+      "date": "2026-12-28",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 47.48,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -4.61,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-e8c1964a8863be8",
+      "ticker": "SNDK",
+      "company": "Sandisk",
+      "date": "2026-12-28",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 87.7,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -4.61,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }
