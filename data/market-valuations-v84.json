@@ -248,14 +248,14 @@
       "ticker": "SIE",
       "name": "Siemens AG",
       "quote": {
-        "close": 264.89999,
+        "close": 264.54999,
         "exchange": "XETRA",
         "currency": "EUR",
         "price_type": "regular_session_close",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source_url": "https://finance.yahoo.com/quote/SIE.DE/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-29T01:52:09.694227Z",
+        "observed_at": "2026-12-30T14:33:14.322393Z",
         "provider_ticker": "SIE.DE",
         "exchange_verified_by_operator": false
       },
@@ -279,14 +279,14 @@
       "ticker": "AIXA",
       "name": "AIXTRON SE",
       "quote": {
-        "close": 30.48,
+        "close": 30.47,
         "exchange": "XETRA",
         "currency": "EUR",
         "price_type": "regular_session_close",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source_url": "https://finance.yahoo.com/quote/AIXA.DE/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-29T01:52:09.694227Z",
+        "observed_at": "2026-12-30T14:33:14.322393Z",
         "provider_ticker": "AIXA.DE",
         "exchange_verified_by_operator": false
       },
@@ -319,14 +319,14 @@
       "ticker": "KGX",
       "name": "KION Group AG",
       "quote": {
-        "close": 32.06,
+        "close": 32.31,
         "exchange": "XETRA",
         "currency": "EUR",
         "price_type": "regular_session_close",
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "source_url": "https://finance.yahoo.com/quote/KGX.DE/history/",
         "source_kind": "third_party_yahoo_unadjusted_close",
-        "observed_at": "2026-12-29T01:52:09.694227Z",
+        "observed_at": "2026-12-30T14:33:14.322393Z",
         "provider_ticker": "KGX.DE",
         "exchange_verified_by_operator": false
       },
@@ -390,5 +390,5 @@
       }
     }
   ],
-  "last_quote_refresh_at": "2026-12-30T06:19:43.525808Z"
+  "last_quote_refresh_at": "2026-12-30T14:33:14.322393Z"
 }

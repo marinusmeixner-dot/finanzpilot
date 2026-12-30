@@ -1,9 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T06:19:21.908758Z",
+  "updated_at": "2026-12-30T14:32:58.395982Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-be41330f516c6392e5",
+      "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+      "published_at": "2026-12-30T14:15:59Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-bd0d9f5cdc318e8310",
+      "title": "Inflation im neuen Jahr: Erstmal steigen die Preise - und dann?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-inflationsrate-ezb-prognose-100.html",
+      "published_at": "2026-12-30T12:14:26Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-dd71eada14117609bd",
+      "title": "DAX 2026: Die größten Gewinner und Verlierer des Jahres",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersenjahr-dax-verlierer-gewinner-100.html",
+      "published_at": "2026-12-30T11:18:37Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-1a0abd35fae7b3d25e",
+      "title": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+      "published_at": "2026-12-30T07:06:44Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-14e911974d08f68a24",
+      "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+      "published_at": "2026-12-30T07:05:29Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-31948cc4763395b959",
       "title": "Tankstellen rechnen mit Preissprung nach Silvester",
@@ -253,15 +298,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
       "published_at": "2026-12-27T13:59:27Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-975abc0c98132841d3",
-      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-      "published_at": "2026-12-26T07:31:31Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
