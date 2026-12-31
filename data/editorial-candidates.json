@@ -1,9 +1,18 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T14:44:34.511223Z",
+  "updated_at": "2026-12-31T18:42:58.215289Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-137ad1af61d1d357f5",
+      "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
+      "published_at": "2026-12-31T15:47:30Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-a3de0d7bf580cb27c2",
       "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
@@ -361,15 +370,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
       "published_at": "2026-12-28T02:17:21Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-ec14e929f73c3bd5fd",
-      "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/weihnachten-geschenke-umtausch-rueckgabe-weiterverkauf-100.html",
-      "published_at": "2026-12-27T16:28:14Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
