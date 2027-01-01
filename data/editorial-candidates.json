@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T08:15:31.069293Z",
+  "updated_at": "2027-01-01T15:10:31.003925Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-72668d0701db3aca9b",
+      "title": "Mindestlohn auf 14,60 Euro gestiegen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/mindestlohn-358.html",
+      "published_at": "2027-01-01T14:54:06Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-b2c475ab5cc96feb68",
+      "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html",
+      "published_at": "2027-01-01T13:16:06Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-6841af729aac5db453",
+      "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+      "published_at": "2027-01-01T09:10:58Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-00b693c206b9a68940",
       "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
@@ -289,60 +316,6 @@
       "source": "CNBC Markets",
       "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "published_at": "2026-12-28T16:16:31Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8d4de35f2492901c0e",
-      "title": "Flugbegleitende lehnen bisherigen Lufthansa-Tarifkompromiss ab",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
-      "published_at": "2026-12-28T14:28:32Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-500a34d39c73f3caeb",
-      "title": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-      "published_at": "2026-12-28T14:13:30Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-189c2d26c4c47be894",
-      "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
-      "published_at": "2026-12-28T12:23:34Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-67cdb974a8ba6c0ff3",
-      "title": "Was ist beim Böllern erlaubt - und was nicht?",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
-      "published_at": "2026-12-28T11:46:10Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-0557a37a098eb3badb",
-      "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
-      "published_at": "2026-12-28T10:09:19Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-970df4ed149048c0b1",
-      "title": "IW-Verbandsumfrage: Mehr Produktion erwartet - mit weniger Jobs",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
-      "published_at": "2026-12-28T09:01:33Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
