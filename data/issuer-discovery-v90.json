@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "GOOG",
-      "company": "Alphabet Inc. (Class C)",
-      "sector": "Communication Services",
-      "cik": "0001652044"
+      "ticker": "EOG",
+      "company": "EOG Resources",
+      "sector": "Energy",
+      "cik": "0000821189"
     },
     {
-      "ticker": "FCX",
-      "company": "Freeport-McMoRan",
-      "sector": "Materials",
-      "cik": "0000831259"
+      "ticker": "NI",
+      "company": "NiSource",
+      "sector": "Utilities",
+      "cik": "0001111711"
     }
   ],
-  "already_known": 160,
-  "total_universe": 162,
-  "quote_checks": 8,
+  "already_known": 162,
+  "total_universe": 164,
+  "quote_checks": 2,
   "quote_failures": [
-    "GOOG",
-    "FCX",
-    "MPC",
-    "NRG",
-    "ES",
-    "WEC",
-    "VLO",
-    "PPL"
+    "EOG",
+    "NI"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "GOOG",
+    "FCX"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,

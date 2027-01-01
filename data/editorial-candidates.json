@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T18:42:58.215289Z",
+  "updated_at": "2027-01-01T08:15:31.069293Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-00b693c206b9a68940",
+      "title": "Nach Auslaufen des \"Tankrabatts\" - Preise für Benzin und Diesel gestiegen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/benzin-preise-tankrabatt-ende-100.html",
+      "published_at": "2027-01-01T06:59:00Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-14c92b45b5aa87ffb2",
+      "title": "Wie Europas gemeinsame Währung zur Erfolgsgeschichte wurde",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
+      "published_at": "2027-01-01T06:42:01Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-62bf3458e4e135c6d6",
+      "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
+      "published_at": "2027-01-01T06:02:13Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-137ad1af61d1d357f5",
       "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
@@ -316,60 +343,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/konjunktur/iw-verbandsumfrage-100.html",
       "published_at": "2026-12-28T09:01:33Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a92b5957e31088b5bc",
-      "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
-      "published_at": "2026-12-28T07:54:52Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-644d789ada38db91f1",
-      "title": "Krankenhausreform aus Sicht der Kassen wirkungslos",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/krankenkassen-kritik-krankenhaus-reform-100.html",
-      "published_at": "2026-12-28T07:04:18Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-ce366239ba03550745",
-      "title": "Bahn rechnet mit zwei Jahren \"Geduldsprobe\" wegen Baustellen",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/deutsche-bahn-baustellen-100.html",
-      "published_at": "2026-12-28T06:46:58Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-574d0f58c9415e325e",
-      "title": "Marktbericht: Gewinne mit angezogener Handbremse",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-weihnachten-100.html",
-      "published_at": "2026-12-28T06:22:25Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-d946720bdbf4edabb3",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "CNBC Markets",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "published_at": "2026-12-28T02:29:02Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-707586809e40c352d4",
-      "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
-      "published_at": "2026-12-28T02:17:21Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }
