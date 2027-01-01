@@ -6679,6 +6679,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-5e597e637f60cb8",
+      "ticker": "GOOG",
+      "company": "Alphabet Inc. (Class C)",
+      "date": "2026-12-30",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only|2026-11-02-alphabet-q3-cloud-cashflow|active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 278.39,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -4.95,
+      "editorial_story_id": "2026-11-02-alphabet-q3-cloud-cashflow",
+      "evidence_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm",
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-5fec3f326cbdc81",
+      "ticker": "FCX",
+      "company": "Freeport-McMoRan",
+      "date": "2026-12-30",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 50.03,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -4.95,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }
