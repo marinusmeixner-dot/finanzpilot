@@ -1,9 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T22:44:18.212593Z",
+  "updated_at": "2027-01-02T11:27:39.005526Z",
   "editorial_status": "unverified_candidates_only",
   "note": "Not FinanzPilot articles. Verify issuer/regulator primary sources before writing and publishing full in-app editorial.",
   "candidates": [
+    {
+      "id": "rss-e0f456170109abfdb5",
+      "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+      "published_at": "2027-01-02T09:05:07Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-de02f1724dcf290333",
+      "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+      "published_at": "2027-01-02T07:59:46Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
+    {
+      "id": "rss-ecd62b69e3ecb0f080",
+      "title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+      "source": "Tagesschau Wirtschaft",
+      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+      "published_at": "2027-01-02T07:02:27Z",
+      "verification": "unverified_candidate",
+      "status": "needs_primary_source"
+    },
     {
       "id": "rss-72668d0701db3aca9b",
       "title": "Mindestlohn auf 14,60 Euro gestiegen",
@@ -244,42 +271,6 @@
       "source": "Tagesschau Wirtschaft",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
       "published_at": "2026-12-29T11:47:28Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-c9cf7ff9af4d160b90",
-      "title": "Arbeitsminister Schweitzer hält an abschlagsfreier Frührente fest",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-rente-reform-100.html",
-      "published_at": "2026-12-29T09:20:23Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-8a33848d43c4dd9ad7",
-      "title": "Marktbericht: Deutsche Aktien trotzen den Unsicherheiten",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-jahresendrally-100.html",
-      "published_at": "2026-12-29T09:16:03Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-a0b2b2f8b4f48e1c9b",
-      "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/singapur-nvidia-megaspeed-100.html",
-      "published_at": "2026-12-29T09:04:04Z",
-      "verification": "unverified_candidate",
-      "status": "needs_primary_source"
-    },
-    {
-      "id": "rss-c14cd245f2681f717d",
-      "title": "Verkauf von Feuerwerk für Silvester in Deutschland gestartet",
-      "source": "Tagesschau Wirtschaft",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
-      "published_at": "2026-12-29T06:31:28Z",
       "verification": "unverified_candidate",
       "status": "needs_primary_source"
     }

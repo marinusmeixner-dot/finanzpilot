@@ -6859,6 +6859,42 @@
       "evidence_url": null,
       "classification": "public_research_queue_change_not_investment_decision",
       "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-e1ac2693893c4fe",
+      "ticker": "IR",
+      "company": "Ingersoll Rand",
+      "date": "2026-12-31",
+      "event_type": "entered_radar",
+      "signal_signature": "B_watchlist||active",
+      "from_priority": null,
+      "priority": "B_watchlist",
+      "adjusted_close": 82.15,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -5.68,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
+    },
+    {
+      "id": "radar-bcd66a142d3ffe8",
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line Holdings",
+      "date": "2026-12-31",
+      "event_type": "entered_radar",
+      "signal_signature": "C_screen_only||active",
+      "from_priority": null,
+      "priority": "C_screen_only",
+      "adjusted_close": 17.06,
+      "currency": "USD",
+      "benchmark_id": "ACWI",
+      "benchmark_adjusted_return_63d_pct": -5.68,
+      "editorial_story_id": null,
+      "evidence_url": null,
+      "classification": "public_research_queue_change_not_investment_decision",
+      "note": "Automatically observed price/source-driven research priority. No personal portfolio change."
     }
   ]
 }

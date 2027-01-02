@@ -5,32 +5,29 @@
   "index_rows": 500,
   "new_companies": [
     {
-      "ticker": "Q",
-      "company": "Qnity Electronics",
-      "sector": "Information Technology",
-      "cik": "0002058873"
+      "ticker": "IR",
+      "company": "Ingersoll Rand",
+      "sector": "Industrials",
+      "cik": "0001699150"
     },
     {
-      "ticker": "APO",
-      "company": "Apollo Global Management",
-      "sector": "Financials",
-      "cik": "0001858681"
+      "ticker": "NCLH",
+      "company": "Norwegian Cruise Line Holdings",
+      "sector": "Consumer Discretionary",
+      "cik": "0001513761"
     }
   ],
-  "already_known": 164,
-  "total_universe": 166,
-  "quote_checks": 8,
+  "already_known": 166,
+  "total_universe": 168,
+  "quote_checks": 2,
   "quote_failures": [
-    "Q",
-    "APO",
-    "LII",
-    "VLTO",
-    "AXON",
-    "NDSN",
-    "CARR",
-    "OTIS"
+    "IR",
+    "NCLH"
   ],
-  "quote_pending_promoted": [],
+  "quote_pending_promoted": [
+    "Q",
+    "APO"
+  ],
   "quote_crosschecked_added": 0,
   "quote_pending_added": 2,
   "total_quote_pending": 2,
